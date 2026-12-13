@@ -1,6 +1,6 @@
 local THEME_DATA = {{["name"]="Dark",["backdrop"]={34,170,84},["panel"]={18,18,18},["panel_border"]={58,58,58},["surface"]={24,24,24},["group"]={26,26,26},["separator"]={46,46,46},["accent"]={180,174,255},["text"]={255,255,255},["muted"]={158,158,158},["hover"]={236,236,236},["on_accent"]={20,20,24},["icon"]={214,214,214},["icon_hover"]={255,255,255}},{["name"]="Light",["backdrop"]={214,218,226},["panel"]={246,247,249},["panel_border"]={186,190,200},["surface"]={255,255,255},["group"]={232,234,239},["separator"]={206,210,218},["accent"]={108,102,214},["text"]={28,28,34},["muted"]={108,112,126},["hover"]={48,48,58},["on_accent"]={255,255,255},["icon"]={72,76,90},["icon_hover"]={20,20,24}},{["name"]="Tokyo Night",["backdrop"]={26,27,38},["panel"]={36,40,59},["panel_border"]={65,72,104},["surface"]={31,35,53},["group"]={41,46,66},["separator"]={65,72,104},["accent"]={122,162,247},["text"]={192,202,245},["muted"]={122,136,176},["hover"]={220,226,250},["on_accent"]={26,27,38},["icon"]={169,177,214},["icon_hover"]={192,202,245}},{["name"]="Gamesense",["backdrop"]={10,12,10},["panel"]={12,12,12},["panel_border"]={46,78,40},["surface"]={16,18,16},["group"]={22,24,20},["separator"]={40,64,36},["accent"]={154,205,50},["text"]={230,232,226},["muted"]={150,160,140},["hover"]={236,240,220},["on_accent"]={16,20,10},["icon"]={198,208,186},["icon_hover"]={236,240,220}},{["name"]="Nord",["backdrop"]={46,52,64},["panel"]={59,66,82},["panel_border"]={76,86,106},["surface"]={67,76,94},["group"]={67,76,94},["separator"]={76,86,106},["accent"]={136,192,208},["text"]={236,239,244},["muted"]={176,186,200},["hover"]={236,239,244},["on_accent"]={46,52,64},["icon"]={216,222,232},["icon_hover"]={236,239,244}},{["name"]="Catppuccin",["backdrop"]={30,30,46},["panel"]={30,30,46},["panel_border"]={69,71,90},["surface"]={49,50,68},["group"]={36,39,58},["separator"]={69,71,90},["accent"]={203,166,247},["text"]={205,214,244},["muted"]={147,153,178},["hover"]={205,214,244},["on_accent"]={30,30,46},["icon"]={186,194,222},["icon_hover"]={205,214,244}},{["name"]="Dracula",["backdrop"]={40,42,54},["panel"]={40,42,54},["panel_border"]={68,71,90},["surface"]={47,50,64},["group"]={44,47,62},["separator"]={68,71,90},["accent"]={189,147,249},["text"]={248,248,242},["muted"]={150,154,176},["hover"]={248,248,242},["on_accent"]={40,42,54},["icon"]={210,212,224},["icon_hover"]={248,248,242}},{["name"]="Gruvbox",["backdrop"]={40,40,40},["panel"]={40,40,40},["panel_border"]={80,73,69},["surface"]={50,48,47},["group"]={60,56,54},["separator"]={80,73,69},["accent"]={250,189,47},["text"]={235,219,178},["muted"]={168,153,132},["hover"]={235,219,178},["on_accent"]={40,40,40},["icon"]={213,196,161},["icon_hover"]={235,219,178}},{["name"]="Rose Pine",["backdrop"]={25,23,36},["panel"]={25,23,36},["panel_border"]={56,52,82},["surface"]={31,29,46},["group"]={38,35,58},["separator"]={56,52,82},["accent"]={196,167,231},["text"]={224,222,244},["muted"]={110,106,134},["hover"]={224,222,244},["on_accent"]={25,23,36},["icon"]={168,164,196},["icon_hover"]={224,222,244}},{["name"]="One Dark",["backdrop"]={40,44,52},["panel"]={33,37,43},["panel_border"]={62,68,81},["surface"]={40,44,52},["group"]={47,52,63},["separator"]={62,68,81},["accent"]={97,175,239},["text"]={171,178,191},["muted"]={92,99,112},["hover"]={209,213,219},["on_accent"]={33,37,43},["icon"]={150,156,170},["icon_hover"]={220,223,228}},{["name"]="Solarized",["backdrop"]={0,43,54},["panel"]={0,43,54},["panel_border"]={88,110,117},["surface"]={7,54,66},["group"]={8,66,78},["separator"]={7,54,66},["accent"]={38,139,210},["text"]={147,161,161},["muted"]={88,110,117},["hover"]={238,232,213},["on_accent"]={0,43,54},["icon"]={131,148,150},["icon_hover"]={238,232,213}},{["name"]="Monokai",["backdrop"]={39,40,34},["panel"]={30,31,28},["panel_border"]={73,72,62},["surface"]={39,40,34},["group"]={49,50,44},["separator"]={73,72,62},["accent"]={166,226,46},["text"]={248,248,242},["muted"]={117,113,94},["hover"]={248,248,242},["on_accent"]={39,40,34},["icon"]={186,184,168},["icon_hover"]={248,248,242}},{["name"]="Ayu",["backdrop"]={11,14,20},["panel"]={15,19,26},["panel_border"]={35,40,49},["surface"]={19,23,32},["group"]={25,30,40},["separator"]={35,40,49},["accent"]={230,180,80},["text"]={191,189,182},["muted"]={100,105,114},["hover"]={230,225,210},["on_accent"]={15,19,26},["icon"]={140,145,155},["icon_hover"]={230,225,210}},{["name"]="Silk",["backdrop"]={16,18,28},["panel"]={20,22,32},["panel_border"]={48,52,72},["surface"]={26,28,40},["group"]={30,32,46},["separator"]={52,56,78},["accent"]={186,198,230},["text"]={236,238,246},["muted"]={140,148,170},["hover"]={236,238,246},["on_accent"]={16,18,28},["icon"]={176,182,204},["icon_hover"]={236,238,246}},{["name"]="Stars",["backdrop"]={6,8,18},["panel"]={8,10,22},["panel_border"]={32,36,64},["surface"]={12,14,28},["group"]={16,18,34},["separator"]={36,42,74},["accent"]={232,196,96},["text"]={236,232,214},["muted"]={140,136,110},["hover"]={236,232,214},["on_accent"]={8,10,18},["icon"]={186,178,140},["icon_hover"]={236,232,214}},{["name"]="Snow",["backdrop"]={14,18,26},["panel"]={16,20,28},["panel_border"]={48,58,74},["surface"]={22,28,38},["group"]={26,32,44},["separator"]={52,64,80},["accent"]={186,220,245},["text"]={236,242,248},["muted"]={140,156,176},["hover"]={236,242,248},["on_accent"]={16,22,30},["icon"]={176,190,210},["icon_hover"]={236,242,248}},{["name"]="Ocean",["backdrop"]={6,16,22},["panel"]={8,18,26},["panel_border"]={24,64,74},["surface"]={12,26,36},["group"]={14,32,42},["separator"]={28,70,80},["accent"]={64,210,196},["text"]={226,240,236},["muted"]={120,150,146},["hover"]={226,240,236},["on_accent"]={8,20,24},["icon"]={150,186,180},["icon_hover"]={226,240,236}},{["name"]="Rain",["backdrop"]={14,16,24},["panel"]={18,20,28},["panel_border"]={42,50,66},["surface"]={22,26,36},["group"]={26,30,40},["separator"]={48,56,72},["accent"]={148,176,206},["text"]={226,230,238},["muted"]={130,140,156},["hover"]={226,230,238},["on_accent"]={16,18,26},["icon"]={160,170,188},["icon_hover"]={226,230,238}},{["name"]="Aurora",["backdrop"]={8,12,16},["panel"]={10,14,20},["panel_border"]={28,48,44},["surface"]={14,20,26},["group"]={16,24,30},["separator"]={32,52,48},["accent"]={110,230,168},["text"]={226,240,232},["muted"]={120,150,136},["hover"]={226,240,232},["on_accent"]={10,16,18},["icon"]={150,190,170},["icon_hover"]={226,240,232}},{["name"]="Clouds",["backdrop"]={24,26,32},["panel"]={28,30,38},["panel_border"]={56,60,74},["surface"]={34,36,46},["group"]={38,40,50},["separator"]={60,64,78},["accent"]={214,218,232},["text"]={236,238,244},["muted"]={150,154,170},["hover"]={236,238,244},["on_accent"]={26,28,36},["icon"]={180,184,200},["icon_hover"]={236,238,244}},{["name"]="Nebula",["backdrop"]={14,8,22},["panel"]={18,10,26},["panel_border"]={52,28,68},["surface"]={24,14,34},["group"]={28,16,40},["separator"]={58,34,76},["accent"]={220,110,196},["text"]={240,226,238},["muted"]={150,120,150},["hover"]={240,226,238},["on_accent"]={16,10,22},["icon"]={190,150,180},["icon_hover"]={240,226,238}},{["name"]="Prism",["backdrop"]={12,10,22},["panel"]={16,14,26},["panel_border"]={46,40,72},["surface"]={20,18,34},["group"]={24,20,40},["separator"]={52,44,78},["accent"]={168,140,255},["text"]={232,228,246},["muted"]={140,132,170},["hover"]={232,228,246},["on_accent"]={14,12,24},["icon"]={176,168,210},["icon_hover"]={232,228,246}},{["name"]="Fireflies",["backdrop"]={12,14,8},["panel"]={16,18,10},["panel_border"]={46,52,24},["surface"]={20,24,12},["group"]={24,28,14},["separator"]={52,60,28},["accent"]={214,220,96},["text"]={236,236,214},["muted"]={140,146,100},["hover"]={236,236,214},["on_accent"]={14,16,8},["icon"]={180,186,130},["icon_hover"]={236,236,214}},{["name"]="Eclipse",["backdrop"]={10,8,8},["panel"]={14,10,10},["panel_border"]={48,32,24},["surface"]={18,14,12},["group"]={22,16,14},["separator"]={56,36,26},["accent"]={240,168,80},["text"]={242,230,214},["muted"]={150,130,110},["hover"]={242,230,214},["on_accent"]={12,8,8},["icon"]={190,160,130},["icon_hover"]={242,230,214}},{["name"]="Apple",["backdrop"]={16,16,18},["panel"]={22,22,24},["panel_border"]={48,48,54},["surface"]={26,26,30},["group"]={30,30,34},["separator"]={54,54,62},["accent"]={150,196,255},["text"]={240,240,244},["muted"]={140,140,150},["hover"]={240,240,244},["on_accent"]={18,18,20},["icon"]={170,170,184},["icon_hover"]={240,240,244}},{["name"]="Samsung",["backdrop"]={8,12,18},["panel"]={12,16,22},["panel_border"]={28,52,72},["surface"]={16,22,30},["group"]={18,26,36},["separator"]={32,56,78},["accent"]={72,186,255},["text"]={226,238,246},["muted"]={120,146,166},["hover"]={226,238,246},["on_accent"]={10,14,20},["icon"]={140,176,200},["icon_hover"]={226,238,246}},{["name"]="Ember",["backdrop"]={16,10,8},["panel"]={20,12,10},["panel_border"]={64,34,24},["surface"]={26,16,12},["group"]={30,18,14},["separator"]={72,40,28},["accent"]={255,122,64},["text"]={246,230,216},["muted"]={160,130,110},["hover"]={246,230,216},["on_accent"]={18,10,8},["icon"]={200,160,130},["icon_hover"]={246,230,216}},{["name"]="Dusk",["backdrop"]={16,12,20},["panel"]={20,14,24},["panel_border"]={52,36,64},["surface"]={26,18,32},["group"]={30,22,38},["separator"]={58,42,72},["accent"]={240,150,186},["text"]={244,228,236},["muted"]={156,130,150},["hover"]={244,228,236},["on_accent"]={18,12,20},["icon"]={196,160,180},["icon_hover"]={244,228,236}}}
 
-local Holy = {Version = "1.1.0", Themes = {}, Windows = {}}
+local Holy = {Version = "1.1.1", Themes = {}, Windows = {}}
 local Window, Container, Control = {}, {}, {}
 Window.__index, Container.__index, Control.__index = Window, Container, Control
 
@@ -551,6 +551,142 @@ local function makeDots(parent)
     return holder, dots
 end
 
+local function riskBadge(parent)
+    local badge = text(parent, "Risk", "RISKY", 0, -16, 48, 16, 11, 600)
+    badge.TextColor3 = C(255, 226, 204)
+    badge.BackgroundTransparency = 0
+    badge.BackgroundColor3 = C(132, 49, 32)
+    badge.TextXAlignment = Enum.TextXAlignment.Center
+    badge.ZIndex = 5
+    radius(badge, 3)
+    return badge
+end
+
+local function relayout(c)
+    local p = c.Parent
+    if p.Tab then p.Tab:Layout() else p:Layout() end
+end
+
+function Control:SetRisky(value)
+    self.Risky = value ~= false
+    if self.Risky and not self.Badge then self.Badge = riskBadge(self.Gui) end
+    if self.Badge then self.Badge.Visible = self.Risky end
+    relayout(self)
+    return self
+end
+
+local function optionsFor(list)
+    assert(type(list) == "table", "Expected dropdown options")
+    local values, labels, colors = {}, {}, {}
+    for i, item in ipairs(list) do
+        local record = type(item) == "table" and item or {Value = item}
+        local key = record.Value
+        assert(type(key) == "string" and not labels[key], "Expected a unique string value at option " .. i)
+        assert(record.Label == nil or type(record.Label) == "string", "Invalid dropdown label")
+        assert(record.Color == nil or typeof(record.Color) == "Color3", "Invalid dropdown color")
+        values[i], labels[key], colors[key] = key, record.Label or key, record.Color
+    end
+    return values, labels, colors
+end
+
+local function selection(values, labels, multi, value)
+    if not multi then
+        if value == nil then return values[1] end
+        if type(value) == "number" then value = values[value] end
+        assert(labels[value], "Dropdown option is not in its option list")
+        return value
+    end
+    local result, seen = {}, {}
+    for _, key in ipairs(type(value) == "table" and value or {value}) do
+        if labels[key] and not seen[key] then
+            seen[key] = true
+            table.insert(result, key)
+        end
+    end
+    return result
+end
+
+local function sameSelection(a, b)
+    if a == b then return true end
+    if type(a) ~= "table" or type(b) ~= "table" or #a ~= #b then return false end
+    for i, value in ipairs(a) do
+        if value ~= b[i] then return false end
+    end
+    return true
+end
+
+local function matches(rule)
+    if not rule then return true end
+    local source = rule.Source
+    if source.Destroyed then return false end
+    if type(rule.Test) == "function" then return rule.Test(source.Value, source) == true end
+    return source.Value == rule.Test
+end
+
+function Control:_cancelInput()
+    local w = self.Window
+    if w.Drag and w.Drag.Control == self then w.Drag = nil end
+    if w.Binding == self then w.Binding, self.Waiting = nil, false end
+    if self.Popup then self.Popup:Close() end
+    if self.ExtrasPopup then self.ExtrasPopup:Close() end
+    if self.Input then self.Input:ReleaseFocus() end
+    if self.Editor then self.Editor:ReleaseFocus() end
+end
+
+function Control:_release()
+    if self.PressedKey then
+        self.PressedKey = nil
+        callback(self.Window, self.TriggerHandler, false, self)
+    end
+    if self.Hotkey and self.Hotkey.Held then
+        self.Hotkey.Held = nil
+        self:Set(false)
+    end
+end
+
+function Control:_conditions()
+    local visible = self.ManualVisible ~= false and matches(self.VisibilityRule)
+    local disabled = self.ManualDisabled == true or not matches(self.EnableRule)
+    if self.Visible ~= visible then
+        self.Visible, self.Gui.Visible = visible, visible
+        if not visible then self:_cancelInput() end
+        relayout(self)
+    end
+    if self.Disabled ~= disabled then
+        self.Disabled = disabled
+        self.Hit.Active, self.Hit.Interactable = not disabled, not disabled
+        if self.Input then self.Input.TextEditable = not disabled end
+        if self.Editor then self.Editor.TextEditable = not disabled end
+        if self.SwatchHit then self.SwatchHit.Interactable = not disabled end
+        if self.DotsHit then self.DotsHit.Interactable = not disabled end
+        if disabled then self:_cancelInput(); self:_release() end
+    end
+    return self
+end
+
+local function setRule(c, field, source, test)
+    if source then
+        assert(source ~= c and source.Window == c.Window, "Condition needs another control in this window")
+        if test == nil then test = true end
+        c[field] = {Source = source, Test = test}
+    else
+        c[field] = nil
+    end
+    return c:_conditions()
+end
+
+function Control:VisibleWhen(source, test) return setRule(self, "VisibilityRule", source, test) end
+function Control:EnabledWhen(source, test) return setRule(self, "EnableRule", source, test) end
+
+function Window:_syncControls()
+    for _, c in ipairs(self.Order) do
+        if c.Flag and not sameSelection(c.Flag.Table[c.Flag.Key], c.Value) then
+            c:Set(c.Flag.Table[c.Flag.Key], true)
+        end
+        if c.Mirrored and c.Mirrored.Key ~= c.Value and not c.Waiting then c:Set(c.Mirrored.Key, true) end
+    end
+end
+
 function Control:Get()
     if self.Kind == "ColorToggle" then return self.Value, self.Color end
     return self.Value
@@ -563,10 +699,18 @@ end
 function Control:_emit(silent)
     self.Window.Flags[self.Id] = self.Value
     if self.Flag then self.Flag.Table[self.Flag.Key] = self.Value end
+    for _, c in ipairs(self.Window.Order) do
+        if (c.VisibilityRule and c.VisibilityRule.Source == self) or (c.EnableRule and c.EnableRule.Source == self) then
+            c:_conditions()
+        end
+    end
     if silent then return end
     for _, fn in ipairs(self.Callbacks) do callback(self.Window, fn, self.Value, self.Color, self) end
     for _, fn in ipairs(self.Window.ChangeCallbacks) do callback(self.Window, fn, self.Id, self.Value, self.Color, self) end
-    if self.Window.AutoSave and self.Window.CurrentConfig then self.Window.SaveDue = os.clock() + 0.3 end
+    local w = self.Window
+    if not self.Transient and not w.Applying and w.AutoSave and w.CurrentConfig then
+        w.SaveDue, w.SaveTarget = os.clock() + 0.3, w.CurrentConfig
+    end
 end
 function Control:GetColor() return self.Color end
 function Control:SetHotkey(k, mode) return self:BindHotkey(k, mode) end
@@ -575,29 +719,27 @@ function Control:Set(v, silent)
     if self.Kind == "Toggle" or self.Kind == "ColorToggle" then
         v = v == true
     elseif self.Kind == "Slider" then
-        v = clamp(assert(tonumber(v), "Slider value must be numeric"), self.Min, self.Max)
+        v = tonumber(v)
+        assert(v and math.abs(v) < math.huge, "Slider value must be finite")
+        v = clamp(v, self.Min, self.Max)
         v = self.Step > 0 and self.Min + round((v - self.Min) / self.Step) * self.Step or v
         v = clamp(v, self.Min, self.Max)
     elseif self.Kind == "Dropdown" then
-        if self.Multi then
-            local selected = {}
-            for _, x in ipairs(type(v) == "table" and v or {v}) do
-                if table.find(self.Options, x) then selected[#selected + 1] = x end
-            end
-            v = selected
-        else
-            if type(v) == "number" then v = self.Options[v] end
-            assert(table.find(self.Options, v), "Dropdown option is not in its option list")
-        end
+        v = selection(self.Options, self.OptionLabels, self.Multi, v)
     elseif self.Kind == "Keybind" then
         v = keystring(v)
     elseif self.Kind == "TextField" or self.Kind == "Label" then
         v = tostring(v or "")
     end
-    local changed = self.Value ~= v
+    local changed = not sameSelection(self.Value, v)
+    if not changed and self.Multi then return self end
+    if changed and self.Kind == "Keybind" then self:_release() end
     self.Value = v
     if self.Kind == "TextField" and self.Input.Text ~= v then self.Input.Text = v end
-    if self.Mirrored then self.Mirrored.Key = v end
+    if self.Mirrored then
+        if self.Mirrored.Control and self.Mirrored.Key ~= v then self.Mirrored.Control:_release() end
+        self.Mirrored.Key = v
+    end
     if changed then self:_emit(silent) end
     return self
 end
@@ -609,24 +751,12 @@ function Control:SetColor(color, silent)
     return self
 end
 function Control:SetVisible(v)
-    self.Visible = v ~= false
-    self.Gui.Visible = self.Visible
-    if self.Parent.Tab then
-        self.Parent.Tab:Layout()
-    elseif self.Parent.Layout then
-        self.Parent:Layout()
-    end
-    if not self.Visible and self.Popup then self.Popup:Close() end
-    return self
+    self.ManualVisible = v ~= false
+    return self:_conditions()
 end
 function Control:SetDisabled(v)
-    self.Disabled = v == true
-    self.Hit.Active = not self.Disabled
-    self.Hit.Interactable = not self.Disabled
-    if self.Input then self.Input.TextEditable = not self.Disabled end
-    if self.SwatchHit then self.SwatchHit.Interactable = not self.Disabled end
-    if self.DotsHit then self.DotsHit.Interactable = not self.Disabled end
-    return self
+    self.ManualDisabled = v == true
+    return self:_conditions()
 end
 function Control:BindFlag(t, k)
     assert(type(t) == "table")
@@ -639,6 +769,7 @@ function Control:BindHotkey(k, mode)
         self.Hotkey = {Control = self, Label = self.Label, Shown = 0, Mode = mode or "Toggle"}
         self.Window.Hotkeys[#self.Window.Hotkeys + 1] = self.Hotkey
     end
+    if self.Hotkey.Key ~= keystring(k) or (mode and mode ~= self.Hotkey.Mode) then self:_release() end
     self.Hotkey.Key = keystring(k)
     self.Hotkey.Mode = mode or self.Hotkey.Mode
     if not self.DefaultHotkey then
@@ -654,7 +785,12 @@ function Control:Mirror(other)
 end
 function Control:Destroy()
     if self.Destroyed then return end
+    self:_cancelInput()
+    self:_release()
     self.Destroyed = true
+    for _, c in ipairs(self.Window.Order) do
+        if (c.VisibilityRule and c.VisibilityRule.Source == self) or (c.EnableRule and c.EnableRule.Source == self) then c:_conditions() end
+    end
     self.Gui:Destroy()
     if self.Popup then self.Popup:Destroy() end
     if self.ExtrasPopup then self.ExtrasPopup:Destroy() end
@@ -667,16 +803,19 @@ function Control:Destroy()
     for i, c in ipairs(self.Parent.Controls) do
         if c == self then table.remove(self.Parent.Controls, i); break end
     end
-    if self.Parent.Layout then self.Parent:Layout() end
+    relayout(self)
 end
-function Control:SetOptions(options, value)
+function Control:SetOptions(options, value, silent)
     assert(self.Kind == "Dropdown")
-    self.Options = table.clone(options)
-    self:Set(value or options[1] or {}, true)
+    local values, labels, colors = optionsFor(options)
+    if value == nil and (self.Multi or labels[self.Value]) then value = self.Value end
+    local selected = selection(values, labels, self.Multi, value)
+    self.Options, self.OptionLabels, self.RecordColors = values, labels, colors
     if self.Popup then self.Popup:Destroy(); self.Popup = nil end
-    return self
+    return self:Set(selected, silent)
 end
-function Control:Press(index)
+
+function Control:Press(index: number?)
     assert(self.Kind == "ButtonRow")
     index = index or 1
     assert(self.Buttons[index])
@@ -878,6 +1017,7 @@ function Window:SetVisible(v)
         if self.Binding then self.Binding.Waiting = false; self.Binding = nil end
         for _, c in pairs(self.Controls) do
             if c.Kind == "TextField" then c.Input:ReleaseFocus() end
+            if c.Editor then c.Editor:ReleaseFocus() end
         end
     end
     return self
@@ -891,6 +1031,7 @@ end
 function Window:Destroy()
     if self.Destroyed then return end
     self.Destroyed = true
+    for _, c in ipairs(self.Order) do c:_release() end
     if self._shiftGuardAction then pcall(CAS.UnbindAction, CAS, self._shiftGuardAction) end
     if self._inputSinkAction then pcall(CAS.UnbindAction, CAS, self._inputSinkAction) end
     self:_restoreShiftLockKeys()
@@ -944,6 +1085,15 @@ function Popup:Show()
 end
 function Popup:Close()
     self.Open = false
+    if self.Search then self.Search:ReleaseFocus() end
+    local container = self.ExtrasContainer or self.Container
+    if container then
+        for _, c in ipairs(container.Controls) do
+            if c.Editor then c.Editor:ReleaseFocus() end
+            if c.Input then c.Input:ReleaseFocus() end
+            if self.Window.Binding == c then self.Window.Binding, c.Waiting = nil, false end
+        end
+    end
     for _, p in ipairs(self.Window.Popups) do
         if p.Owner == self then p:Close() end
     end
@@ -1022,7 +1172,7 @@ local function header(window, parent, label, icon, width, height, opts)
     local mark = image(parent, icon or "Folder", 0, (h - kIcon) * 0.5, kIcon, kIcon)
     local rule = frame(parent, "Rule", pad, h - 0.5, width - pad * 2, 2, window.Theme.separator)
     local data = {Title = title, Icon = mark, Rule = rule}
-    function data:Update(theme, w, surface)
+    function data:Update(theme, w, surface, leftInset, rightInset)
         title.TextColor3 = small and theme.text or theme.muted:Lerp(theme.text, 0.25)
         mark.ImageColor3 = theme.accent
         local tw = title.TextBounds.X
@@ -1036,8 +1186,14 @@ local function header(window, parent, label, icon, width, height, opts)
             iconX = round((w - lockup) * 0.5 + shiftX)
             textX = iconX + kIcon + 8 + textNudge
         end
+        if leftInset then
+            iconX = math.max(iconX, leftInset)
+            textX = iconX + kIcon + 6
+            title.TextTruncate = Enum.TextTruncate.AtEnd
+            mark.Visible = textX < w - rightInset
+        end
         size(mark, iconX, (h - kIcon) * 0.5, kIcon, kIcon)
-        size(title, textX, 0, math.max(tw + 4, w - textX), h)
+        size(title, textX, 0, rightInset and w - textX - rightInset or math.max(tw + 4, w - textX), h)
         size(rule, pad, h - 0.5, w - pad * 2, 2)
         rule.BackgroundColor3 = (surface or theme.group):Lerp(theme.separator, 0.8)
     end
@@ -1072,6 +1228,13 @@ function Window:SelectTab(value)
         end
     end
     assert(index and self.Tabs[index], "Unknown tab")
+    if self.ActiveTab ~= index then
+        if self.Binding then self.Binding.Waiting = false; self.Binding = nil end
+        for _, c in ipairs(self.Order) do
+            if c.Editor then c.Editor:ReleaseFocus() end
+            if c.Input then c.Input:ReleaseFocus() end
+        end
+    end
     self.ActiveTab = index
     self:ClosePopups()
     for i, t in ipairs(self.Tabs) do
@@ -1081,16 +1244,53 @@ function Window:SelectTab(value)
     return self
 end
 
-function Container:AddGroup(title, icon, column)
+function Container:SetRisky(value)
+    assert(self.Header, "Expected a group")
+    self.Risky = value ~= false
+    if self.Risky and not self.Badge then
+        self.Badge = riskBadge(self.Gui)
+        size(self.Badge, 10, 10, 48, 16)
+    end
+    if self.Badge then self.Badge.Visible = self.Risky end
+    return self
+end
+
+function Container:SetCollapsed(value)
+    assert(self.Tab, "Expected a group")
+    self.Collapsed = value == true
+    self.View.Visible = not self.Collapsed
+    self.Arrow.Rotation = self.Collapsed and -90 or 0
+    if self.Collapsed then
+        self.Window:ClosePopups()
+        for _, c in ipairs(self.Controls) do c:_cancelInput() end
+    end
+    self.Tab:Layout()
+    return self
+end
+
+function Container:ToggleCollapsed() return self:SetCollapsed(not self.Collapsed) end
+
+function Container:AddGroup(title, icon, column, opts)
+    opts = opts or {}
     local w = self.Window
     local g = setmetatable({
         Window = w, Tab = self, Title = title, Icon = icon or "Folder", Column = column or "Left",
         Controls = {}, Scroll = 0, ScrollTarget = 0, MaxScroll = 0, ThumbShown = 0,
     }, Container)
-    g.Gui = frame(self.Gui, "Group_" .. title, 0, 0, 278, 200, w.Theme.group, 3)
+    self.Columns = self.Columns or {}
+    assert(g.Column == "Left" or g.Column == "Right", "Invalid group column")
+    if not self.Columns[g.Column] then
+        self.Columns[g.Column] = instance("ScrollingFrame", {
+            Name = g.Column, BackgroundTransparency = 1, BorderSizePixel = 0, CanvasSize = U(0, 0),
+            ScrollingDirection = Enum.ScrollingDirection.Y, ScrollBarThickness = 0,
+            ElasticBehavior = Enum.ElasticBehavior.Never, ScrollingEnabled = false,
+        }, self.Gui)
+    end
+    local holder = self.Columns[g.Column]
+    g.Gui = frame(holder, "Group_" .. title, 0, 0, 278, 200, w.Theme.group, 3)
     g.Gui.Active = true
     g.Gui.ZIndex = 2
-    g.Shadow = glow(self.Gui, 3, 7)
+    g.Shadow = glow(holder, 3, 7)
     g.Shadow.ZIndex = 1
     g.Shadow.ImageTransparency = 0.74
     g.Gradient = gradient(g.Gui, light(w.Theme.group, 0.018), w.Theme.group)
@@ -1101,18 +1301,25 @@ function Container:AddGroup(title, icon, column)
     g.Content = transparent(g.View, "Rows", 14, 12, 250, 0)
     g.Thumb = frame(g.View, "ScrollThumb", 270, 4, 3, 18, w.Theme.muted, 1.5)
     g.Thumb.BackgroundTransparency = 1
+    g.Arrow = image(g.Gui, "ChevronDown", 0, 11, 14, 14)
+    g.CollapseHit = button(w, g.Gui, "Collapse", 0, 0, 278, 36, function() g:ToggleCollapsed() end)
+    g.CollapseHit.ZIndex = 6
+    g.CollapseHit.Visible = opts.Collapsible ~= false
+    g.Arrow.Visible = g.CollapseHit.Visible
+    g:SetRisky(opts.Risky == true)
     self.Groups[#self.Groups + 1] = g
     w.Groups[#w.Groups + 1] = g
-    self:Layout()
+    g:SetCollapsed(opts.Collapsed == true and opts.Collapsible ~= false)
     return g
 end
 
 function Container:NaturalHeight()
+    if self.Collapsed then return 36 end
     local h = 62
     local n = 0
     for _, c in ipairs(self.Controls or {}) do
         if c.Visible and not c.Destroyed then
-            h += c.Height
+            h += c.Height + (c.Risky and 18 or 0)
             n += 1
         end
     end
@@ -1125,28 +1332,41 @@ function Container:Layout()
         local top, bottom = 64, height - 58
         local cw = (width - 44) * 0.5
         for _, col in ipairs({"Left", "Right"}) do
-            local groups = {}
-            local total = 0
+            local holder = self.Columns and self.Columns[col]
+            if not holder then continue end
+            local groups, floorHeight, extra, lastOpen = {}, 0, 0, nil
             for _, g in ipairs(self.Groups) do
                 if g.Column == col then
-                    groups[#groups + 1] = g
-                    total += g:NaturalHeight()
+                    table.insert(groups, g)
+                    g.Minimum = g.Collapsed and 36 or math.min(98, g:NaturalHeight())
+                    floorHeight += g.Minimum
+                    extra += g:NaturalHeight() - g.Minimum
+                    if not g.Collapsed then lastOpen = g end
                 end
             end
-            local room = bottom - top - math.max(0, #groups - 1) * 12
-            local overflow = total > room + 0.5
-            local y = top
-            for i, g in ipairs(groups) do
-                local h = g:NaturalHeight()
-                if overflow then
-                    h = room * h / math.max(1, total)
-                elseif i == #groups then
-                    h = math.max(h, bottom - y)
-                end
+            local space = math.max(1, bottom - top)
+            local gaps = math.max(0, #groups - 1) * 12
+            local spare = math.max(0, space - gaps - floorHeight)
+            local scroll = floorHeight + gaps > space
+            if scroll then
+                floorHeight += extra
+                spare = extra
+            end
+            size(holder, col == "Left" and 10 or width - cw - 22, top, cw + 12, space)
+            holder.CanvasSize = U(0, math.max(space, floorHeight + gaps))
+            holder.ScrollingEnabled = scroll
+            holder.ScrollBarThickness = scroll and 3 or 0
+            holder.ScrollBarImageColor3 = self.Window.Theme.muted
+            if not scroll then holder.CanvasPosition = V(0, 0) end
+            local y = 0
+            for _, g in ipairs(groups) do
+                local h = g.Minimum + (g:NaturalHeight() - g.Minimum) * math.min(1, spare / math.max(1, extra))
+                if g == lastOpen then h += math.max(0, spare - extra) end
                 g.Width, g.Height = cw, h
-                local gx = col == "Left" and 16 or width - 16 - cw
-                size(g.Gui, gx, y, cw, h)
-                if g.Shadow then size(g.Shadow, gx - 14, y - 11, cw + 28, h + 28) end
+                size(g.Gui, 6, y, cw, h)
+                size(g.Shadow, -8, y - 11, cw + 28, h + 28)
+                size(g.Arrow, cw - 26, 11, 14, 14)
+                size(g.CollapseHit, 0, 0, cw, 36)
                 size(g.View, 0, 36, cw, h - 36)
                 g:Layout()
                 y += h + 12
@@ -1157,6 +1377,7 @@ function Container:Layout()
         local width = self.Width or 180
         for _, c in ipairs(self.Controls) do
             if c.Visible and not c.Destroyed then
+                if c.Risky then y += 18 end
                 size(c.Gui, 0, y, width - 28, c.Height)
                 c.Width = width - 28
                 y += c.Height + 8
@@ -1164,13 +1385,15 @@ function Container:Layout()
         end
         if self.IsExtras then
             size(self.Content, 10, 10, width - 20, y)
+            if self.OwnerControl then self.OwnerControl.ExtrasPopup.Height = math.max(32, y + 12) end
             for _, c in ipairs(self.Controls) do
                 c.Width = width - 20
                 c.Gui.Size = U(c.Width, c.Height)
             end
         else
             size(self.Content, 14, 12 - self.Scroll, width - 28, math.max(0, y - 8))
-            self.MaxScroll = math.max(0, self:NaturalHeight() - (self.Height or 0))
+            self.MaxScroll = self.Collapsed and 0 or math.max(0, self:NaturalHeight() - (self.Height or 0))
+            self.Scroll = clamp(self.Scroll, 0, self.MaxScroll)
             self.ScrollTarget = clamp(self.ScrollTarget, 0, self.MaxScroll)
         end
     end
@@ -1241,8 +1464,8 @@ local function createcontrol(parent, kind, label, options)
     local c = setmetatable({
         Window = w, Parent = parent, Kind = kind, Id = id, Label = label or "",
         Value = options.Value, DefaultValue = defaultVal, Visible = true, Disabled = false, Height = 32,
-        Hover = 0, Press = 0, Knob = 0, Shown = 0, Active = 0, SwatchHover = 0,
-        Callbacks = {}, Transient = parent.IsTransient == true,
+        Hover = 0, PressAmount = 0, Knob = 0, Shown = 0, Active = 0, SwatchHover = 0,
+        Callbacks = {}, Transient = parent.IsTransient == true or options.Transient == true,
         Options = options.Options, Min = options.Min, Max = options.Max, Step = options.Step or 0,
     }, Control)
     if kind == "Toggle" or kind == "ColorToggle" then
@@ -1259,7 +1482,7 @@ local function createcontrol(parent, kind, label, options)
         if kind == "Toggle" or kind == "ColorToggle" then
             c:Set(not c.Value)
             c.Pressing = true
-            w:NotifyToggle(c.Label, c.Value)
+            if not c.Transient or c.Parent.IsTransient then w:NotifyToggle(c.Label, c.Value) end
         elseif kind == "Dropdown" then
             c:_dropdown()
         elseif kind == "Keybind" then
@@ -1281,8 +1504,7 @@ local function createcontrol(parent, kind, label, options)
     w.Controls[id] = c
     w.Order[#w.Order + 1] = c
     w.Flags[id] = c.Value
-    parent:Layout()
-    if parent.Tab then parent.Tab:Layout() end
+    if options.Risky then c:SetRisky(true) else relayout(c) end
     return c
 end
 
@@ -1342,11 +1564,36 @@ function Container:Slider(label, value, min, max, callbackfn)
     o.Min = o.Min or 0
     o.Max = o.Max or 100
     assert(o.Max > o.Min, "Slider range must increase")
+    assert(type(o.Step or 0) == "number" and (o.Step or 0) >= 0 and (o.Step or 0) < math.huge, "Invalid slider step")
     o.Value = clamp(o.Value or o.Min, o.Min, o.Max)
+    if (o.Step or 0) > 0 then o.Value = clamp(o.Min + round((o.Value - o.Min) / o.Step) * o.Step, o.Min, o.Max) end
     local c = createcontrol(self, "Slider", label, o)
     c.Shown = o.Value
     c.LabelGui.Text = label .. " / "
-    c.ValueGui = text(c.Gui, "Value", tostring(round(c.Value)), 0, -4, 80, 24, 20)
+    c.Editor = instance("TextBox", {
+        Name = "Value", Text = tostring(c.Value), ClearTextOnFocus = false,
+        TextXAlignment = Enum.TextXAlignment.Left, TextSize = 19 * FONT_SCALE, FontFace = fonts()[400],
+        TextColor3 = c.Window.Theme.text, BackgroundTransparency = 1, BorderSizePixel = 0,
+        Size = U(80, 24), ZIndex = 4,
+    }, c.Gui)
+    c.ValueGui = c.Editor
+    connect(c.Window, c.Editor.Focused, function()
+        c.Editing = true
+        c.Editor.Text = tostring(c.Value)
+        c.Editor.CursorPosition, c.Editor.SelectionStart = #c.Editor.Text + 1, 1
+    end)
+    connect(c.Window, c.Editor.FocusLost, function(enter)
+        c.Editing = false
+        if enter and not c.Disabled then
+            local value = tonumber(c.Editor.Text)
+            if value and math.abs(value) < math.huge then
+                c:Set(value)
+            else
+                c.Window:Notify("Warning", "Enter a finite number")
+            end
+        end
+        c.Editor.Text = tostring(c.Value)
+    end)
     c.FillGlow = glow(c.Gui, 4, 5)
     c.FillGlow.ZIndex = 1
     c.FillGlow.ImageColor3 = c.Window.Theme.accent
@@ -1370,14 +1617,20 @@ end
 
 function Container:Dropdown(label, options, value, callbackfn)
     local o = (type(options) == "table" and options.Options) and options or {Options = options, Value = value, Callback = callbackfn}
-    o.Options = o.Options or {}
-    o.Value = o.Value or o.Options[1]
+    o = table.clone(o)
+    local values, labels, colors = optionsFor(o.Options or {})
+    o.Options = values
+    o.Value = selection(values, labels, o.Multi == true, o.Value)
     local c = createcontrol(self, "Dropdown", label, o)
-    c.Multi = o.Multi == true
-    if c.Multi and type(c.Value) ~= "table" then c.Value = {c.Value} end
+    c.Multi, c.FullField = o.Multi == true, o.FullField == true
+    c.OptionLabels, c.RecordColors, c.OptionColors = labels, colors, o.OptionColors
+    c.Searchable, c.Placeholder = o.Searchable, o.Placeholder or "Choose..."
+    c.OnSelected = o.OnSelected
     c.Field = frame(c.Gui, "Field", 0, 2, 130, 28, c.Window.Theme.panel, 3)
     c.Field.ClipsDescendants = true
-    c.FieldText = text(c.Field, "Selected", c.Value, 10, 0, 100, 28, 20)
+    c.Hit.ZIndex = 3
+    c.FieldText = text(c.Field, "Selected", "", 10, 0, 100, 28, 18)
+    c.FieldText.TextTruncate = Enum.TextTruncate.AtEnd
     c.Chevron = image(c.Field, "ChevronDown", 108, 6, 16, 16)
     return c
 end
@@ -1456,7 +1709,7 @@ function Container:ButtonRow(labels, handler)
         tx.ZIndex = 3
         local gr = gradient(b, c.Window.Theme.accent, c.Window.Theme.accent)
         gr.Enabled = i == 1
-        local hit = button(c.Window, b, "Press", 0, 0, 100, 30, function() c:Press(i) end)
+        local hit = button(c.Window, b, "Press", 0, 0, 100, 30, function() return c:Press(i) end)
         hit.ZIndex = 4
         connect(c.Window, hit.MouseEnter, function() c.ButtonHover[i] = 1 end)
         connect(c.Window, hit.MouseLeave, function() c.ButtonHover[i] = 0; c.ButtonDown[i] = false end)
@@ -1492,50 +1745,120 @@ function Control:AddExtra(kind, ...)
     end
     local method = assert(self.Extras[kind], "Unknown extra control kind")
     local c = method(self.Extras, ...)
-    local h = self.Extras:NaturalHeight() - 42
-    self.ExtrasPopup.Height = h
-    self.Extras.Content.Size = U(180, h - 20)
+    self.Extras:Layout()
     return c
 end
 
+function Control:_filter(query)
+    local p = self.Popup
+    local needle = string.lower(query)
+    local count = 0
+    for _, row in ipairs(p.Rows) do
+        local match = string.find(row.Keywords, needle, 1, true) ~= nil
+        row.Gui.Visible = match
+        if match then
+            row.Gui.Position = U(4, 4 + count * 26)
+            count += 1
+        end
+    end
+    p.Empty.Visible = count == 0
+    p.OptionScroll.CanvasPosition = V(0, 0)
+    p.OptionScroll.CanvasSize = U(0, 8 + count * 26)
+    if p.All then p.All.Text = needle == "" and "Select all" or "Select results" end
+end
+
+function Control:SelectAll(filtered)
+    assert(self.Multi, "SelectAll requires a multi-select")
+    if not filtered or not self.Popup then return self:Set(self.Options) end
+    local nextValue = table.clone(self.Value)
+    for _, row in ipairs(self.Popup.Rows) do
+        if row.Gui.Visible then table.insert(nextValue, row.Option) end
+    end
+    return self:Set(nextValue)
+end
+
+function Control:ClearAll()
+    assert(self.Multi, "ClearAll requires a multi-select")
+    return self:Set({})
+end
+
 function Control:_dropdown()
+    local w = self.Window
+    if self.Disabled then return end
+    local width = math.max(224, self.Field.AbsoluteSize.X / (w.DPI / 100))
+    width = math.min(round(width), math.max(150, w.Viewport.X * 100 / w.DPI - 16))
+    if self.Popup and not self.Popup.Open and self.Popup.Width ~= width then
+        self.Popup:Destroy()
+        self.Popup = nil
+    end
     if not self.Popup then
-        local w = self.Window
-        local width = math.max(96, self.Field.AbsoluteSize.X / (w.DPI / 100))
-        local rows = #self.Options
-        local height = math.min(8 + rows * 26, 268)
-        self.Popup = w:_popup(width, height, self.Field, "Below")
+        local n = #self.Options
+        local search = self.Searchable == true or (self.Searchable == nil and n > 8)
+        local top = search and 36 or 0
+        local bottom = self.Multi and 32 or 0
+        local height = math.min(8 + math.max(1, n) * 26, 216) + top + bottom
+        local p = w:_popup(width, height, self.Field, "Below")
+        self.Popup = p
+        if search then
+            p.Search = instance("TextBox", {
+                Name = "Search", Text = "", PlaceholderText = "Search options", ClearTextOnFocus = false,
+                Position = U(8, 6), Size = U(width - 16, 28), BorderSizePixel = 0,
+                FontFace = fonts()[400], TextSize = 15 * FONT_SCALE, TextXAlignment = Enum.TextXAlignment.Left,
+            }, p.Content)
+            radius(p.Search, 3)
+            instance("UIPadding", {PaddingLeft = UDim.new(0, 8)}, p.Search)
+            connect(w, p.Search:GetPropertyChangedSignal("Text"), function()
+                if self.Popup == p then self:_filter(p.Search.Text) end
+            end)
+        end
         local scroll = instance("ScrollingFrame", {
             Name = "Options", BorderSizePixel = 0, BackgroundTransparency = 1,
-            Size = UDim2.fromScale(1, 1), CanvasSize = U(0, 8 + rows * 26),
+            Position = U(0, top), Size = U(width, height - top - bottom),
             ScrollBarThickness = 3, ScrollBarImageColor3 = w.Theme.muted,
             ScrollingDirection = Enum.ScrollingDirection.Y, ElasticBehavior = Enum.ElasticBehavior.Never,
-        }, self.Popup.Content)
-        self.Popup.OptionScroll = scroll
-        self.Popup.Rows = {}
+        }, p.Content)
+        p.OptionScroll, p.Rows = scroll, {}
+        p.Empty = text(scroll, "Empty", n == 0 and "No options" or "No matches", 12, 4, width - 24, 26, 15)
+        if self.Multi then
+            p.All = button(w, p.Content, "SelectAll", 6, height - 32, width * 0.55, 30, function()
+                if p.Open and not self.Disabled then self:SelectAll(true) end
+            end)
+            p.Clear = button(w, p.Content, "ClearAll", width * 0.55 + 6, height - 32, width * 0.45 - 12, 30, function()
+                if p.Open and not self.Disabled then self:ClearAll() end
+            end)
+            for _, b in ipairs({p.All, p.Clear}) do
+                b.FontFace, b.TextSize = fonts()[600], 13 * FONT_SCALE
+            end
+            p.Clear.Text = "Clear all"
+        end
         for i, opt in ipairs(self.Options) do
-            local row = frame(scroll, "Option_" .. i, 4, 4 + (i - 1) * 26, width - 8, 26, popcolor(w.Theme), 3)
+            local row = frame(scroll, "Option_" .. i, 4, 4, width - 8, 26, popcolor(w.Theme), 3)
             row.BackgroundTransparency = 1
-            local label = text(row, "Text", opt, 8, 0, width - 34, 26, 20)
-            local check = image(row, "Check", width - 28, 6, 14, 14)
+            local label = text(row, "Text", self.OptionLabels[opt], 8, 0, width - 42, 26, 16)
+            label.TextTruncate = Enum.TextTruncate.AtEnd
+            local check = image(row, "Check", width - 30, 6, 14, 14)
             local hit = button(w, row, "Select", 0, 0, width - 8, 26, function()
+                if self.Disabled or not p.Open then return end
                 if self.Multi then
                     local v = table.clone(self.Value)
                     local index = table.find(v, opt)
                     if index then table.remove(v, index) else v[#v + 1] = opt end
                     self:Set(v)
                 else
+                    p:Close()
                     self:Set(opt)
-                    self.Popup:Close()
                 end
-                if self.OnSelected then callback(w, self.OnSelected, opt, self) end
+                callback(w, self.OnSelected, opt, self)
             end)
-            local data = {Gui = row, Label = label, Check = check, Hover = 0, Option = opt}
-            self.Popup.Rows[#self.Popup.Rows + 1] = data
+            local data = {Gui = row, Label = label, Check = check, Hover = 0, Option = opt,
+                Keywords = string.lower(label.Text .. " " .. opt)}
+            p.Rows[i] = data
             connect(w, hit.MouseEnter, function() data.Hover = 1 end)
             connect(w, hit.MouseLeave, function() data.Hover = 0 end)
         end
+        self:_filter("")
     end
+    if not self.Popup.Open and self.Popup.Search then self.Popup.Search.Text = "" end
     self.Popup:Toggle()
 end
 
@@ -1586,11 +1909,8 @@ function Control:_update(dt)
     local w, t = self.Window, self.Window.Theme
     local width = self.Width or 250
     local kind = self.Kind
-    if self.Flag and self.Flag.Table[self.Flag.Key] ~= self.Value then
-        self:Set(self.Flag.Table[self.Flag.Key], true)
-    end
     self.Hover = approach(self.Hover, self.Disabled and 0 or self.HoverTarget or 0, 14, dt)
-    self.Press = approach(self.Press, self.Pressing and 1 or 0, 28, dt)
+    self.PressAmount = approach(self.PressAmount, self.Pressing and 1 or 0, 28, dt)
     self.Pressing = false
     self.LabelGui.TextColor3 = t.text
     self.LabelGui.TextTransparency = self.Disabled and 0.55 or 0
@@ -1602,7 +1922,7 @@ function Control:_update(dt)
         local k = self.Knob
         self.LabelGui.TextColor3 = t.muted:Lerp(t.text, math.max(k, self.Hover))
         size(self.LabelGui, 0, 0, width - (kind == "ColorToggle" and 76 or 52), 30)
-        local shellSz = 23 * (1 - 0.12 * self.Press)
+        local shellSz = 23 * (1 - 0.12 * self.PressAmount)
         local bx = width - 23 + (23 - shellSz) * 0.5
         local by = 3.5 + (23 - shellSz) * 0.5
         size(self.Box, bx, by, shellSz, shellSz)
@@ -1644,7 +1964,7 @@ function Control:_update(dt)
             size(self.SwatchGlow, sx - 8, 3.5 - 6, 29.9 + 16, 23 + 16)
             self.SwatchGlow.ImageColor3 = self.Color
             self.SwatchGlow.ImageTransparency = 1 - (0.25 + 0.2 * self.SwatchHover)
-            if self.Popup then
+            if self.Popup and (self.Popup.Open or self.Popup.Shown > 0.005) then
                 local p = self.Popup
                 p.SV.BackgroundColor3 = Color3.fromHSV(self.Hue % 1, 1, 1)
                 p.White.Color = ColorSequence.new(Color3.new(1, 1, 1), p.SV.BackgroundColor3)
@@ -1659,8 +1979,12 @@ function Control:_update(dt)
         self.Shown = approach(self.Shown, self.Value, dragging and 26 or 12, dt)
         size(self.LabelGui, 0, -4, width, 24)
         self.LabelGui.Text = self.Label .. " / "
-        self.ValueGui.Text = tostring(self.Step > 0 and self.Step < 1 and tonumber(string.format("%.3f", self.Value)) or round(self.Value))
-        size(self.ValueGui, self.LabelGui.TextBounds.X, -4, 80, 24)
+        size(self.Hit, 0, 18, width, 14)
+        if not self.Editing then self.ValueGui.Text = string.format("%.10g", self.Value) end
+        local labelWidth = math.min(self.LabelGui.TextBounds.X, math.max(0, width - 65))
+        self.LabelGui.TextTruncate = Enum.TextTruncate.AtEnd
+        size(self.LabelGui, 0, -4, labelWidth + 1, 24)
+        size(self.ValueGui, labelWidth, -4, width - labelWidth, 24)
         self.ValueGui.TextColor3 = t.text:Lerp(t.accent, self.Active)
         size(self.Track, 0, 24, width, 8)
         self.Track.BackgroundColor3 = t.separator:Lerp(shift(t, t.separator, 0.08), self.Hover)
@@ -1677,23 +2001,41 @@ function Control:_update(dt)
     elseif kind == "Dropdown" or kind == "TextField" then
         local fw = self.FullField and width or clamp(math.min(width * 0.52, width - self.LabelGui.TextBounds.X - 12), 96, math.max(96, width - 8))
         size(self.Field, width - fw, (32 - 28) * 0.5, fw, 28)
+        self.LabelGui.Visible = not self.FullField
+        self.LabelGui.TextTruncate = Enum.TextTruncate.AtEnd
         size(self.LabelGui, 0, 0, width - fw - 10, 32)
         size(self.Hit, width - fw, 2, fw, 28)
         local emphasis = math.max(self.Hover, self.Focused and 1 or (self.Popup and self.Popup.Shown or 0))
         self.Field.BackgroundColor3 = fieldcolor(t, emphasis)
         if kind == "Dropdown" then
-            self.FieldText.Text = self.Multi and table.concat(self.Value, ", ") or tostring(self.Value or "")
+            local summary = self.OptionLabels[self.Value]
+            if self.Multi then
+                if #self.Value == 1 then summary = self.OptionLabels[self.Value[1]] .. " (1)"
+                elseif #self.Value > 1 then summary = tostring(#self.Value) .. " selected" end
+            end
+            self.FieldText.Text = summary or (#self.Options == 0 and "No options" or self.Placeholder)
             size(self.FieldText, 10, 0, fw - 34, 28)
             self.FieldText.TextColor3 = t.text
             size(self.Chevron, fw - 22, 6, 16, 16)
             self.Chevron.Rotation = (self.Popup and self.Popup.Shown or 0) * 180
             self.Chevron.ImageColor3 = t.muted:Lerp(t.text, emphasis)
-            if self.Popup then
-                for _, r in ipairs(self.Popup.Rows) do
-                    local selected = self.Multi and table.find(self.Value, r.Option) ~= nil or self.Value == r.Option
+            local p = self.Popup
+            if p and (p.Open or p.Shown > 0.005) then
+                if p.Search then
+                    p.Search.TextColor3, p.Search.PlaceholderColor3 = t.text, t.muted
+                    p.Search.BackgroundColor3 = t.panel
+                end
+                if p.All then p.All.TextColor3, p.Clear.TextColor3 = t.accent, t.text end
+                p.Empty.TextColor3 = t.muted
+                local marks = {}
+                if self.Multi then for _, key in ipairs(self.Value) do marks[key] = true end end
+                for _, r in ipairs(p.Rows) do
+                    if not r.Gui.Visible then continue end
+                    local selected = marks[r.Option] == true or self.Value == r.Option
                     r.Gui.BackgroundColor3 = shift(t, popcolor(t), 0.06)
                     r.Gui.BackgroundTransparency = 1 - r.Hover
-                    r.Label.TextColor3 = selected and t.accent or t.text
+                    r.Label.TextColor3 = (self.OptionColors and self.OptionColors[r.Option]) or self.RecordColors[r.Option]
+                        or (selected and t.accent or t.text)
                     r.Check.Visible = selected
                     r.Check.ImageColor3 = t.accent
                 end
@@ -1706,12 +2048,10 @@ function Control:_update(dt)
             self.FieldGlow.ImageTransparency = 1 - (self.Focused and 0.4 or 0)
         end
     elseif kind == "Keybind" then
-        if self.Mirrored and self.Mirrored.Key ~= self.Value and not self.Waiting then
-            self:Set(self.Mirrored.Key, true)
-        end
         self.Pulse += dt
         self.WaitShown = approach(self.WaitShown, self.Waiting and 1 or 0, 14, dt)
-        self.ChipText.Text = self.Waiting and "PRESS KEY" or Holy.KeyName(self.Value)
+        local conflict = self.ConflictUntil and os.clock() < self.ConflictUntil
+        self.ChipText.Text = self.Waiting and "PRESS KEY" or conflict and "IN USE" or Holy.KeyName(self.Value)
         local target = math.max(64, self.ChipText.TextBounds.X + 24)
         self.ChipWidth = approach(self.ChipWidth, target, 18, dt)
         size(self.Field, width - self.ChipWidth, 3, self.ChipWidth, 26)
@@ -1719,7 +2059,7 @@ function Control:_update(dt)
         size(self.ChipText, 0, 0, self.ChipWidth, 26)
         size(self.LabelGui, 0, 0, width - self.ChipWidth - 8, 32)
         self.Field.BackgroundColor3 = fieldcolor(t, math.max(self.Hover, self.WaitShown))
-        self.ChipText.TextColor3 = self.Waiting and t.accent or t.muted:Lerp(t.text, 0.35 + 0.65 * self.Hover)
+        self.ChipText.TextColor3 = self.Waiting and t.accent or conflict and C(235, 131, 72) or t.muted:Lerp(t.text, 0.35 + 0.65 * self.Hover)
         size(self.ChipGlow, width - self.ChipWidth - 12, 3 - 12, self.ChipWidth + 24, 26 + 24)
         self.ChipGlow.ImageColor3 = t.accent
         self.ChipGlow.ImageTransparency = 1 - (0.25 + 0.25 * (0.5 + 0.5 * math.sin(self.Pulse * 5))) * self.WaitShown
@@ -1780,7 +2120,7 @@ function Window:_footerpopup(index)
         Window = self, Controls = {}, Width = width, IsExtras = true, IsTransient = true,
         Content = transparent(p.Content, "Rows", 12, 44, width - 24, height - 48),
     }, Container)
-    p.Container = con
+    p.Container, con.Popup = con, p
     function con:Layout()
         local y = 0
         for _, c in ipairs(self.Controls) do
@@ -2194,7 +2534,11 @@ end
 function Window:SetConfigFolder(dir)
     assert(type(dir) == "string" and #dir > 0, "Config folder must be a non-empty string")
     assert(not dir:find("..", 1, true) and not dir:match("^[/\\]") and not dir:find(":"), "Config folder must be a relative executor-workspace path")
-    self.ConfigFolder = dir
+    if self.ConfigFolder ~= dir then
+        self.ConfigFolder, self.ConfigMemory = dir, {}
+        self.CurrentConfig, self.SaveDue, self.AutoSave = nil, nil, false
+        self.AutoLoadName, self.AutoLoadChecked = nil, false
+    end
     return self
 end
 function Window:_configdir()
@@ -2210,9 +2554,10 @@ function Window:_configdir()
     return dir
 end
 function Window:GetConfigData()
+    self:_syncControls()
     local values = {}
     for id, c in pairs(self.Controls) do
-        if not c.Destroyed and not c.Transient and c.Kind ~= "ButtonRow" and c.Kind ~= "Separator" and c.Kind ~= "Label" then
+        if not c.Destroyed and not c.Transient and c.Value ~= nil and c.Kind ~= "ButtonRow" and c.Kind ~= "Separator" and c.Kind ~= "Label" then
             local val = type(c.Value) == "table" and table.clone(c.Value) or c.Value
             local v = {value = val, kind = c.Kind}
             if c.Color then v.color = {c.Color.R, c.Color.G, c.Color.B} end
@@ -2228,12 +2573,13 @@ function Window:GetConfigData()
         author = self.ConfigAuthor or self.Username, updated = os.time(),
     }
 end
-function Window:ApplyConfigData(data)
+local function applyData(self, data)
     assert(type(data) == "table" and data.format == "holy-ui" and data.version == 1 and type(data.values) == "table", "Invalid Holy UI config")
     local changes = {}
     for id, v in pairs(data.values) do
         local c = self.Controls[id]
-        if c and not c.Destroyed and type(v) == "table" and v.kind == c.Kind then
+        if c and not c.Destroyed and not c.Transient and type(v) == "table" and v.kind == c.Kind
+            and c.Kind ~= "ButtonRow" and c.Kind ~= "Separator" and c.Kind ~= "Label" then
             local value = v.value
             if c.Kind == "Slider" then
                 assert(type(value) == "number" and value == value and math.abs(value) < math.huge, "Invalid slider value")
@@ -2244,11 +2590,14 @@ function Window:ApplyConfigData(data)
                 if c.Multi then
                     assert(type(value) == "table", "Invalid multi selection")
                 else
-                    assert(table.find(c.Options, value), "Invalid dropdown value")
+                    if value == nil and #c.Options == 0 then continue end
+                    assert(c.OptionLabels[value], "Invalid dropdown value for " .. id)
                 end
             elseif c.Kind == "TextField" or c.Kind == "Keybind" then
                 assert(type(value) == "string" and #value < 65536, "Invalid text or key value")
             end
+            if v.key ~= nil then assert(type(v.key) == "string", "Invalid hotkey") end
+            if v.mode ~= nil then assert(v.mode == "Hold" or v.mode == "Toggle", "Invalid hotkey mode") end
             if v.color then
                 assert(type(v.color) == "table" and #v.color == 3, "Invalid color")
                 for _, x in ipairs(v.color) do assert(type(x) == "number" and x == x and x >= 0 and x <= 1, "Invalid color channel") end
@@ -2269,6 +2618,9 @@ function Window:ApplyConfigData(data)
         assert(type(data.accent) == "table" and #data.accent == 3, "Invalid accent")
         for _, x in ipairs(data.accent) do assert(type(x) == "number" and x == x and x >= 0 and x <= 1, "Invalid accent channel") end
     end
+    assert(data.settings == nil or type(data.settings) == "table", "Invalid settings")
+    assert(data.menuKey == nil or type(data.menuKey) == "string", "Invalid menu key")
+    assert(data.tab == nil or type(data.tab) == "number", "Invalid tab")
     for _, change in ipairs(changes) do
         local c, v = change.Control, change.Data
         c:Set(change.Value)
@@ -2287,6 +2639,15 @@ function Window:ApplyConfigData(data)
     if data.tab and self.Tabs[data.tab] then self:SelectTab(data.tab) end
     return self
 end
+function Window:ApplyConfigData(data)
+    local wasApplying = self.Applying
+    self.Applying = true
+    local ok, err = pcall(applyData, self, data)
+    self.Applying = wasApplying
+    if not ok then error(err, 2) end
+    self.SaveDue = nil
+    return self
+end
 function Window:ExportConfig()
     return HTTP:JSONEncode(self:GetConfigData())
 end
@@ -2300,37 +2661,118 @@ function Window:ConfigExists(name)
     local path = self:_configdir() .. "/" .. name .. ".json"
     return (isfile and isfile(path)) == true
 end
+function Window:_readProfile(name)
+    local path = self:_configdir() .. "/" .. name .. ".json"
+    if readfile and (not isfile or isfile(path)) then
+        local ok, body = pcall(readfile, path)
+        if ok then return body end
+        if isfile then error(body) end
+    end
+    return assert(self.ConfigMemory[name], "Config does not exist: " .. name)
+end
+
 function Window:SaveConfig(name)
     name = cleanname(name or self.CurrentConfig or "default")
     local body = self:ExportConfig()
-    if writefile then
-        local path = self:_configdir() .. "/" .. name .. ".json"
-        writefile(path, body)
-    end
-    self.CurrentConfig = name
+    if writefile then writefile(self:_configdir() .. "/" .. name .. ".json", body) end
+    self.CurrentConfig, self.SaveDue = name, nil
     self.ConfigMemory[name] = body
     return name
 end
+
 function Window:LoadConfig(name)
     name = cleanname(name or self.CurrentConfig or "default")
-    local path = self:_configdir() .. "/" .. name .. ".json"
-    local body
-    if readfile and (not isfile or isfile(path)) then
-        body = readfile(path)
-    elseif self.ConfigMemory[name] then
-        body = self.ConfigMemory[name]
-    end
-    assert(body, "Config does not exist: " .. name)
-    self:ImportConfig(body)
+    self:ImportConfig(self:_readProfile(name))
     self.CurrentConfig = name
     return name
 end
+
+function Window:GetAutoLoad()
+    if not self.AutoLoadChecked then
+        local path = self:_configdir() .. "/autoload.txt"
+        if readfile and (not isfile or isfile(path)) then
+            local ok, name = pcall(readfile, path)
+            if ok and name ~= "" then
+                local valid, result = pcall(cleanname, name)
+                if valid then self.AutoLoadName = result
+                else self:Notify("Warning", "Ignored invalid startup profile") end
+            end
+        end
+        self.AutoLoadChecked = true
+    end
+    return self.AutoLoadName
+end
+
+function Window:SetAutoLoad(name)
+    if name ~= nil and name ~= false and name ~= "" then
+        name = cleanname(name)
+        assert(self:ConfigExists(name), "Save a profile before setting autoload")
+    else
+        name = nil
+    end
+    if writefile then writefile(self:_configdir() .. "/autoload.txt", name or "") end
+    self.AutoLoadName, self.AutoLoadChecked = name, true
+    return self
+end
+
+function Window:LoadAutoConfig()
+    local name = self:GetAutoLoad()
+    if name then return self:LoadConfig(name) end
+end
+
+function Window:RenameConfig(oldName, newName)
+    oldName, newName = cleanname(oldName), cleanname(newName)
+    if oldName == newName then return oldName end
+    assert(string.lower(oldName) ~= string.lower(newName), "Choose a different profile name")
+    assert(not self:ConfigExists(newName), "That profile already exists")
+    local body = self:_readProfile(oldName)
+    local base = self:_configdir() .. "/"
+    local from, to = base .. oldName .. ".json", base .. newName .. ".json"
+    local startup = self:GetAutoLoad() == oldName
+    if writefile then
+        assert(isfile and readfile and delfile, "Rename needs file checks, read and delete support")
+        local ok, err = pcall(function()
+            writefile(to, body)
+            assert(readfile(to) == body, "Rename verification failed")
+        end)
+        if not ok then
+            if isfile(to) then pcall(delfile, to) end
+            error(tostring(err) .. ". Original retained")
+        end
+    end
+    self.ConfigMemory[newName] = body
+    local ok, err = pcall(function()
+        if startup then self:SetAutoLoad(newName) end
+        if writefile and isfile(from) then
+            delfile(from)
+            assert(not isfile(from), "Could not remove the old profile")
+        end
+    end)
+    if not ok then
+        if startup and not pcall(self.SetAutoLoad, self, oldName) then
+            error("Rename incomplete. Both copies retained. Check the startup profile.")
+        end
+        if writefile then pcall(delfile, to) end
+        self.ConfigMemory[newName] = nil
+        error(err)
+    end
+    self.ConfigMemory[oldName] = nil
+    if self.CurrentConfig == oldName then self.CurrentConfig, self.SaveDue = newName, nil end
+    return newName
+end
+
 function Window:DeleteConfig(name)
     name = cleanname(name)
     local path = self:_configdir() .. "/" .. name .. ".json"
-    if delfile and (not isfile or isfile(path)) then delfile(path) end
+    local startup = self:GetAutoLoad() == name
+    if writefile and (not isfile or isfile(path)) then
+        assert(delfile, "File deletion unavailable")
+        delfile(path)
+        assert(not isfile or not isfile(path), "Could not delete profile")
+    end
+    if startup then self:SetAutoLoad(nil) end
     self.ConfigMemory[name] = nil
-    if self.CurrentConfig == name then self.CurrentConfig = nil end
+    if self.CurrentConfig == name then self.CurrentConfig, self.SaveDue, self.AutoSave = nil, nil, false end
     return name
 end
 function Window:ResetConfig()
@@ -2351,8 +2793,8 @@ function Window:ResetConfig()
     return self
 end
 function Window:SetAutoSave(enabled, configName)
-    self.AutoSave = enabled == true
     if configName then self.CurrentConfig = cleanname(configName) end
+    self.AutoSave, self.SaveDue = enabled == true, nil
     return self
 end
 function Window:ListConfigs(sortBy)
@@ -2400,68 +2842,139 @@ function Window:SyncConfig(name)
     if self.ConfigProvider then self.ConfigProvider.Save(name, body) else self:SaveConfig(name) end
     return self
 end
+function Window:_transfer(exporting)
+    local json = exporting and self:ExportConfig() or ""
+    if exporting and setclipboard then
+        local ok, copied = pcall(setclipboard, json)
+        if ok and copied ~= false then
+            self:Notify("Info", "Config copied to clipboard")
+            return
+        end
+    end
+    self:Dialog(exporting and "Export settings" or "Import settings",
+        exporting and "Select and copy the JSON below." or "Paste JSON to replace current settings. Save to keep a copy.",
+        function(value)
+            if exporting then return end
+            local ok, err = pcall(self.ImportConfig, self, value)
+            if not ok then
+                return false, "Check the JSON and profile values. " .. tostring(err)
+            end
+            self:SetAutoSave(false)
+            self.CurrentConfig = nil
+            self:Notify("Info", "Imported. Save as a profile to keep these settings.")
+        end, {Text = json, ReadOnly = exporting, Multiline = true, Confirm = exporting and "Done" or "Import"})
+end
+
 function Window:BuildConfigSection(target, opts)
     opts = opts or {}
     local group = target.Groups and target:AddGroup(opts.Title or "Configs", opts.Icon or "Folder", opts.Column or "Left") or target
-    local nameField = group:TextField("Name", opts.Placeholder or "default", "")
-    local list = self:ListConfigs()
-    if #list == 0 then list = {"default"} end
-    local selected = group:Dropdown("Selected", list, list[1])
-    local function activeName()
-        return nameField.Value ~= "" and nameField.Value or selected.Value or self.CurrentConfig or "default"
-    end
-    local function refresh()
+    local status = group:Label("No active profile")
+    local name = group:TextField("Name", {Placeholder = opts.Placeholder or "New profile", Transient = true})
+    local selected = group:Dropdown("Selected", {Options = self:ListConfigs(), Transient = true,
+        Searchable = true, Placeholder = "Choose profile"})
+    local automatic, startup
+    local function refresh(prefer)
         local names = self:ListConfigs()
-        if #names == 0 then names = {"default"} end
-        selected:SetOptions(names, table.find(names, activeName()) and activeName() or names[1])
+        selected:SetOptions(names, table.find(names, prefer or "") and prefer or nil, true)
+        automatic:Set(self.AutoSave == true, true)
+        startup:Set(selected.Value ~= nil and self:GetAutoLoad() == selected.Value, true)
+        status:Set("Active: " .. (self.CurrentConfig or "Unsaved"), true)
+        status.LabelGui.TextTruncate = Enum.TextTruncate.AtEnd
     end
     local function run(fn)
         local ok, msg = pcall(fn)
-        self:Notify(ok and "Info" or "Error", tostring(msg or (ok and "Done" or "Failed")))
+        if msg then self:Notify(ok and "Info" or "Error", tostring(msg)) end
+        return ok, msg
+    end
+    local function choice()
+        assert(selected.Value, "Choose a saved profile first")
+        return selected.Value
     end
     group:ButtonRow({"Save", "Load", "Delete"}, function(i)
-        if i == 1 then
-            run(function() local n = self:SaveConfig(activeName()); refresh(); return "Saved " .. n end)
-        elseif i == 2 then
-            run(function() return "Loaded " .. self:LoadConfig(activeName()) end)
-        else
-            local n = activeName()
-            self:Dialog("Delete config", 'Delete "' .. n .. '"?', function()
+        run(function()
+            if i == 1 then
+                local n = cleanname(name.Value ~= "" and name.Value or self.CurrentConfig or selected.Value or "default")
+                local function save()
+                    self:SaveConfig(n)
+                    name:Set("", true)
+                    refresh(n)
+                    return "Saved " .. n
+                end
+                if self:ConfigExists(n) and n ~= self.CurrentConfig then
+                    self:Dialog("Overwrite profile", 'Replace "' .. n .. '"?', function() run(save) end)
+                    return
+                end
+                return save()
+            end
+            local n = choice()
+            if i == 2 then
+                self:LoadConfig(n)
+                name:Set("", true)
+                refresh(n)
+                return "Loaded " .. n
+            end
+            self:Dialog("Delete profile", 'Delete "' .. n .. '"?', function()
                 run(function() self:DeleteConfig(n); refresh(); return "Deleted " .. n end)
             end)
-        end
+            return
+        end)
+    end)
+    group:ButtonRow({"Rename", "Refresh"}, function(i)
+        if i == 2 then refresh(); return end
+        if not selected.Value then self:Notify("Warning", "Choose a profile first"); return end
+        local old = selected.Value
+        self:Dialog("Rename profile", "Choose a new name for " .. old, function(value)
+            return run(function()
+                local n = self:RenameConfig(old, value)
+                refresh(n)
+                return "Renamed to " .. n
+            end)
+        end, {Text = old, Confirm = "Rename"})
     end)
     group:ButtonRow({"Export", "Import", "Reset"}, function(i)
-        if i == 1 then
-            run(function()
-                assert(setclipboard, "Executor clipboard is required")
-                setclipboard(self:ExportConfig())
-                return "Config copied to clipboard"
-            end)
-        elseif i == 2 then
-            self:Dialog("Import config", "Paste the exported JSON below.", function(json)
-                run(function() self:ImportConfig(json); return "Config imported" end)
-            end, true)
-        else
-            run(function() self:ResetConfig(); return "Config reset to defaults" end)
+        if i < 3 then self:_transfer(i == 1); return end
+        self:Dialog("Reset settings", "Restore the default control values?", function()
+            run(function() self:ResetConfig(); return "Defaults restored" end)
+        end)
+    end)
+    automatic = group:Toggle("Auto save", {Transient = true, Callback = function(enabled)
+        if enabled and not self.CurrentConfig then
+            automatic:Set(false, true)
+            self:Notify("Warning", "Save or load a profile first")
+            return
         end
+        self:SetAutoSave(enabled)
+    end})
+    startup = group:Toggle("Load selected on startup", {Transient = true, Callback = function(enabled)
+        run(function()
+            self:SetAutoLoad(enabled and choice() or nil)
+            return enabled and "Startup profile saved" or "Startup profile cleared"
+        end)
+        refresh()
+    end})
+    selected:OnChanged(function(value)
+        startup:Set(value ~= nil and self:GetAutoLoad() == value, true)
     end)
-    group:Toggle("Auto save", self.AutoSave == true, function(v)
-        self:SetAutoSave(v, activeName())
-    end)
-    refresh()
+    self.ProfileRefresh = refresh
+    refresh(self.CurrentConfig)
+    if opts.AutoLoad ~= false then self.AutoLoadPending = true end
     return group
 end
 
 function Window:Dialog(title, message, onAccept, withInput)
     if self.DialogGui then self.DialogGui:Destroy() end
+    self:ClosePopups()
+    local options = type(withInput) == "table" and withInput or {Multiline = true}
     local cover = instance("TextButton", {
         Name = "Dialog", Text = "", AutoButtonColor = false,
         BackgroundColor3 = Color3.new(), BackgroundTransparency = 0.5,
         BorderSizePixel = 0, Size = UDim2.fromScale(1, 1), Modal = true, ZIndex = 500,
     }, self.Gui)
     self.DialogGui = cover
-    local box = frame(cover, "Card", 0, 0, 390, withInput and 200 or 150, popcolor(self.Theme), 3)
+    local multiline = withInput and options.Multiline
+    local y = multiline and 250 or withInput and 132 or 100
+    local box = frame(cover, "Card", 0, 0, 390, y + 48, popcolor(self.Theme), 3)
+    instance("UIScale", {Scale = math.min(1, self.Viewport.X / 406, self.Viewport.Y / (y + 64))}, box)
     box.AnchorPoint = V(0.5, 0.5)
     box.Position = UDim2.fromScale(0.5, 0.5)
     box.ZIndex = 501
@@ -2473,15 +2986,30 @@ function Window:Dialog(title, message, onAccept, withInput)
     local input
     if withInput then
         input = instance("TextBox", {
-            Name = "Value", Text = "", PlaceholderText = "Paste Holy UI config JSON",
-            ClearTextOnFocus = false, MultiLine = true, TextWrapped = true,
+            Name = "Value", Text = options.Text or "", PlaceholderText = options.Multiline and "Paste config JSON" or "Profile name",
+            ClearTextOnFocus = false, MultiLine = options.Multiline == true, TextWrapped = options.Multiline == true,
+            TextEditable = true, TextYAlignment = multiline and Enum.TextYAlignment.Top or Enum.TextYAlignment.Center,
+            TextXAlignment = Enum.TextXAlignment.Left, ClipsDescendants = true,
             FontFace = fonts()[400], TextSize = 15 * FONT_SCALE,
             TextColor3 = self.Theme.text, BackgroundColor3 = self.Theme.panel,
-            BorderSizePixel = 0, Position = U(16, 84), Size = U(358, 60), ZIndex = 502,
+            BorderSizePixel = 0, Position = U(16, 84), Size = U(358, y - 96), ZIndex = 502,
         }, box)
+        radius(input, 3)
+        instance("UIPadding", {
+            PaddingLeft = UDim.new(0, 8), PaddingRight = UDim.new(0, 8),
+            PaddingTop = UDim.new(0, 6), PaddingBottom = UDim.new(0, 6),
+        }, input)
+        if options.ReadOnly then
+            connect(self, input:GetPropertyChangedSignal("Text"), function()
+                if input.Text ~= options.Text then input.Text = options.Text end
+            end)
+        end
+        input:CaptureFocus()
+        if #input.Text > 0 then
+            input.CursorPosition, input.SelectionStart = #input.Text + 1, 1
+        end
     end
-    local y = withInput and 156 or 100
-    for i, label in ipairs({"Confirm", "Cancel"}) do
+    for i, label in ipairs({options.Confirm or "Confirm", "Cancel"}) do
         local b = frame(box, label, 16 + (i - 1) * 183, y, 175, 32, i == 1 and self.Theme.accent or self.Theme.panel, 3)
         b.ZIndex = 502
         local tx = text(b, "Label", label, 0, 0, 175, 32, 20, 600)
@@ -2490,18 +3018,59 @@ function Window:Dialog(title, message, onAccept, withInput)
         tx.ZIndex = 503
         local hit = button(self, b, "Action", 0, 0, 175, 32, function()
             local value = input and input.Text
+            if i == 1 and onAccept then
+                local ok, result, detail = pcall(onAccept, value)
+                if not ok or result == false then
+                    msg.TextColor3 = C(237, 129, 91)
+                    msg.TextTruncate = Enum.TextTruncate.AtEnd
+                    msg.Text = tostring(ok and (detail or "Check the value and try again.") or result)
+                    if input then input:CaptureFocus() end
+                    return
+                end
+            end
             cover:Destroy()
-            self.DialogGui = nil
-            if i == 1 then callback(self, onAccept, value) end
+            if self.DialogGui == cover then self.DialogGui = nil end
+            if self.ProfileRefresh then self.ProfileRefresh() end
         end)
         hit.ZIndex = 504
     end
     return self
 end
 
+function Window:GetKeyConflicts(key, except)
+    local result = {}
+    key = keystring(key)
+    if key == "None" then return result end
+    if key == self.MenuKey then table.insert(result, "Menu") end
+    for _, c in ipairs(self.Order) do
+        if c ~= except and not c.Destroyed and (not except or not except.Mirrored or c.Hotkey ~= except.Mirrored) then
+            if (c.Hotkey and c.Hotkey.Key == key) or (c.Kind == "Keybind" and not c.Mirrored and c.Value == key) then
+                table.insert(result, c.Id)
+            end
+        end
+    end
+    return result
+end
+
+function Window:ListKeyConflicts()
+    local assigned, conflicts = {}, {}
+    local function add(key, id)
+        if not key or key == "None" then return end
+        assigned[key] = assigned[key] or {}
+        table.insert(assigned[key], id)
+        if #assigned[key] > 1 then conflicts[key] = assigned[key] end
+    end
+    add(self.MenuKey, "Menu")
+    for _, c in ipairs(self.Order) do
+        if c.Hotkey then add(c.Hotkey.Key, c.Id) end
+        if c.Kind == "Keybind" and not c.Mirrored then add(c.Value, c.Id) end
+    end
+    return conflicts
+end
+
 function Window:FeedInput(key, pressed)
     key = keystring(key)
-    if self.Destroyed then return end
+    if self.Destroyed or (self.DialogGui and pressed) then return end
     if self.Binding and pressed then
         local c = self.Binding
         if key == "Escape" or key == "MouseButton1" then
@@ -2510,7 +3079,14 @@ function Window:FeedInput(key, pressed)
             c:Set("None")
             c.Waiting = false
         else
-            c:Set(key)
+            local conflicts = self:GetKeyConflicts(key, c)
+            if #conflicts > 0 then
+                c.ConflictUntil = os.clock() + 1.5
+                self:Notify("Warning", Holy.KeyName(key) .. " already assigned to " .. table.concat(conflicts, ", "))
+            else
+                c.ConflictUntil = nil
+                c:Set(key)
+            end
             c.Waiting = false
         end
         self.Binding = nil
@@ -2523,7 +3099,8 @@ function Window:FeedInput(key, pressed)
     for _, slot in ipairs(self.Hotkeys) do
         local c = slot.Control
         if c and not c.Destroyed and slot.Key == key and key ~= "None" and not c.Disabled then
-            if slot.Mode == "Hold" then
+            if slot.Mode == "Hold" and (pressed or slot.Held) then
+                slot.Held = pressed
                 c:Set(pressed)
             elseif slot.Mode == "Toggle" and pressed then
                 c:Set(not c.Value)
@@ -2531,8 +3108,14 @@ function Window:FeedInput(key, pressed)
         end
     end
     for _, c in ipairs(self.Order) do
-        if not c.Destroyed and c.Kind == "Keybind" and not c.Mirrored and c.Value == key and key ~= "None" and c.TriggerHandler then
-            callback(self, c.TriggerHandler, pressed, c)
+        if not c.Destroyed and not c.Disabled and c.Kind == "Keybind" and not c.Mirrored
+            and c.Value == key and key ~= "None" and c.TriggerHandler then
+            if pressed and not c.PressedKey then
+                c.PressedKey = key
+                callback(self, c.TriggerHandler, true, c)
+            elseif not pressed and c.PressedKey == key then
+                c:_release()
+            end
         end
     end
 end
@@ -2557,6 +3140,15 @@ end
 
 function Window:_update(dt)
     if self.Destroyed then return end
+    if self.AutoLoadPending and #self.Order > 0 then
+        self.AutoLoadPending = nil
+        local ok, name = pcall(self.LoadAutoConfig, self)
+        if not ok then self:Notify("Error", tostring(name))
+        elseif name then
+            if self.ProfileRefresh then self.ProfileRefresh(name) end
+            self:Notify("Info", "Loaded " .. name)
+        end
+    end
     dt = clamp(dt, 0, 0.1)
     local camera = WS.CurrentCamera
     if camera then
@@ -2632,11 +3224,15 @@ function Window:_update(dt)
         end
     end
 
+    self:_syncControls()
+    local drawing = self.Open or self.Panel.Visible
     for _, group in ipairs(self.Groups) do
-        if group.Gui.Visible then
+        if drawing and group.Gui.Visible and group.Tab.Gui.Visible then
             group.Gui.BackgroundColor3 = Color3.new(1, 1, 1)
             group.Gradient.Color = ColorSequence.new(light(t.group, 0.018), t.group)
-            group.Header:Update(t, group.Width, t.group)
+            group.Header:Update(t, group.Width, t.group, group.Risky and 64 or 8, group.Arrow.Visible and 32 or 8)
+            group.Arrow.ImageColor3 = t.muted
+            if group.Collapsed then continue end
             group.Scroll = approach(group.Scroll, group.ScrollTarget, 14, dt)
             group:Layout()
             local over = isvisible(group.Gui) and inside(group.Gui, mouse)
@@ -2644,16 +3240,25 @@ function Window:_update(dt)
             group.Thumb.BackgroundColor3 = t.muted
             group.Thumb.BackgroundTransparency = 1 - 0.72 * group.ThumbShown
             local track = math.max(1, group.Height - 44)
-            local th = clamp(track * (group.Height / (group.Height + group.MaxScroll)), 18, track)
+            local th = clamp(track * (group.Height / (group.Height + group.MaxScroll)), math.min(18, track), track)
             size(group.Thumb, group.Width - 8, 4 + (track - th) * (group.MaxScroll > 0 and group.Scroll / group.MaxScroll or 0), 3, th)
         end
     end
 
-    for _, c in ipairs(self.Order) do
-        if not c.Destroyed then c:_update(dt) end
+    if drawing then
+        for _, c in ipairs(self.Order) do
+            local parent = c.Parent
+            local popup = parent.OwnerControl and parent.OwnerControl.ExtrasPopup or parent.Popup
+            if not c.Destroyed and c.Visible and not parent.Collapsed
+                and (not parent.Tab or parent.Tab.Gui.Visible)
+                and (not popup or popup.Open or popup.Shown > 0.005) then
+                c:_update(dt)
+            end
+        end
     end
     for _, p in ipairs(self.Popups) do
         p:Update(dt)
+        if not p.Gui.Visible then continue end
         if p.Header then p.Header:Update(t, p.Width, popcolor(t)) end
         if p.Divider then
             p.Divider.BackgroundColor3 = t.accent
@@ -2724,7 +3329,11 @@ function Window:_update(dt)
     end
     if self.SaveDue and os.clock() >= self.SaveDue then
         self.SaveDue = nil
-        local ok, err = pcall(function() self:SaveConfig() end)
+        local ok, err = pcall(function()
+            if self.AutoSave and self.CurrentConfig and self.CurrentConfig == self.SaveTarget then
+                self:SaveConfig(self.SaveTarget)
+            end
+        end)
         if not ok then self:Notify("Error", tostring(err)) end
     end
     if self.CloudSync and os.clock() - (self.LastSync or os.clock()) >= self.SyncInterval then
@@ -2749,7 +3358,7 @@ function Holy.new(options)
         LogoAsset = resolveImageSource(options.Logo),
         LogoAspect = options.LogoAspect or LOGO_ASPECT,
         ConfigFolder = options.ConfigFolder or "Astralis/Configs",
-        ConfigMemory = {}, MenuKey = "RightShift",
+        ConfigMemory = {}, MenuKey = "RightShift", AutoLoadPending = options.AutoLoad == true,
         Settings = {
             watermark = true, key_states = true, spectators = false,
             notifications = true, align = options.AlignOverlays == true,
@@ -2767,6 +3376,10 @@ function Holy.new(options)
         Save = function(_, name) return w:SaveConfig(name) end,
         Load = function(_, name) return w:LoadConfig(name) end,
         Delete = function(_, name) return w:DeleteConfig(name) end,
+        Rename = function(_, old, new) return w:RenameConfig(old, new) end,
+        SetAutoLoad = function(_, name) return w:SetAutoLoad(name) end,
+        GetAutoLoad = function(_) return w:GetAutoLoad() end,
+        LoadAuto = function() return w:LoadAutoConfig() end,
         List = function(_, sortBy) return w:ListConfigs(sortBy) end,
         Exists = function(_, name) return w:ConfigExists(name) end,
         Export = function(_) return w:ExportConfig() end,
@@ -2864,6 +3477,7 @@ function Holy.new(options)
     w:_bindInputSink()
 
     connect(w, UIS.InputBegan, function(i, processed)
+        if w.DialogGui then return end
         if i.UserInputType == Enum.UserInputType.MouseButton1 or i.UserInputType == Enum.UserInputType.Touch then
             local p = inputPosition(i)
             local covered = false
@@ -2907,8 +3521,10 @@ function Holy.new(options)
                 end
             end
             for _, g in ipairs(w.Groups) do
-                if isvisible(g.Gui) and inside(g.View, p) then
-                    g.ScrollTarget = clamp(g.ScrollTarget - i.Position.Z * 46, 0, g.MaxScroll)
+                if not g.Collapsed and isvisible(g.Gui) and inside(g.View, p) then
+                    local previous = g.ScrollTarget
+                    g.ScrollTarget = clamp(previous - i.Position.Z * 46, 0, g.MaxScroll)
+                    if g.ScrollTarget ~= previous then return end
                     break
                 end
             end
@@ -2916,9 +3532,7 @@ function Holy.new(options)
     end)
     connect(w, UIS.WindowFocusReleased, function()
         w.Drag = nil
-        for _, slot in ipairs(w.Hotkeys) do
-            if slot.Mode == "Hold" and slot.Control then slot.Control:Set(false) end
-        end
+        for _, c in ipairs(w.Order) do c:_release() end
     end)
     connect(w, RS.RenderStepped, function(dt)
         local ok, err = xpcall(function() w:_update(dt) end, debug.traceback)
@@ -3046,6 +3660,8 @@ function Window:_wireDemo()
     end
     local name = ctrl("configs/Current/Name")
     local selected = ctrl("configs/Current/Selected")
+    name.Transient, selected.Transient = true, true
+    ctrl("configs/Current/Auto save").Transient = true
     local function current()
         return name.Value ~= "" and name.Value or selected.Value or self.CurrentConfig or "default"
     end
@@ -3054,7 +3670,7 @@ function Window:_wireDemo()
         if #names == 0 then
             names = {"legit", "rage", "closet"}
         end
-        selected:SetOptions(names, table.find(names, current()) and current() or names[1])
+        selected:SetOptions(names, table.find(names, current()) and current() or names[1], true)
     end
     local function save()
         local n = self:SaveConfig(current())
@@ -3062,7 +3678,7 @@ function Window:_wireDemo()
         return "Saved " .. n
     end
     local function load()
-        local n = self:LoadConfig(current())
+        local n = self:LoadConfig(selected.Value)
         return "Loaded " .. n
     end
     ctrl("configs/Current/Save+Load+Delete"):SetOnPressed(function(i)
@@ -3071,7 +3687,7 @@ function Window:_wireDemo()
         elseif i == 2 then
             action(load)
         else
-            local n = current()
+            local n = selected.Value
             local del = function()
                 action(function()
                     self:DeleteConfig(n)
@@ -3087,20 +3703,7 @@ function Window:_wireDemo()
         end
     end)
     ctrl("configs/Sharing/Export+Import"):SetOnPressed(function(i)
-        if i == 1 then
-            action(function()
-                assert(setclipboard, "Executor clipboard is required")
-                setclipboard(self:ExportConfig())
-                return "Config copied to clipboard"
-            end)
-        else
-            self:Dialog("Import config", "Paste the exported JSON below.", function(json)
-                action(function()
-                    self:ImportConfig(json)
-                    return "Config imported"
-                end)
-            end, true)
-        end
+        self:_transfer(i == 1)
     end)
     ctrl("configs/Hotkeys/Load key"):OnTriggered(function(pressed)
         if pressed then
@@ -3118,7 +3721,7 @@ function Window:_wireDemo()
         end
     end)
     ctrl("configs/Current/Auto save"):OnChanged(function(value)
-        self.AutoSave = value
+        self:SetAutoSave(value)
     end)
     ctrl("configs/Library/Sort by"):OnChanged(refresh)
     ctrl("configs/Library/Cloud sync"):OnChanged(function(v)
