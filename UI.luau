@@ -551,25 +551,58 @@ local function makeDots(parent)
     return holder, dots
 end
 
-local function riskBadge(parent)
-    local badge = text(parent, "Risk", "RISKY", 0, -16, 48, 16, 11, 600)
-    badge.TextColor3 = C(255, 226, 204)
+local function warningInk(surface)
+    return luminance(surface) > 0.5 and C(144, 54, 20) or C(255, 187, 139)
+end
+
+-- Retain each custom ink unless the popup would wash it out.
+local function relativeLight(rgb)
+    local function linear(v)
+        return v <= 0.04045 and v / 12.92 or ((v + 0.055) / 1.055) ^ 2.4
+    end
+    return 0.2126 * linear(rgb.R) + 0.7152 * linear(rgb.G) + 0.0722 * linear(rgb.B)
+end
+
+local function readableInk(ink, surface)
+    local bg = relativeLight(surface)
+    local function contrast(fg)
+        local lum = relativeLight(fg)
+        return (math.max(lum, bg) + 0.05) / (math.min(lum, bg) + 0.05)
+    end
+    if contrast(ink) >= 4.5 then return ink end
+    local target = bg > 0.179 and Color3.new() or Color3.new(1, 1, 1)
+    local lo, hi = 0, 1
+    for _ = 1, 8 do
+        local mid = (lo + hi) / 2
+        if contrast(ink:Lerp(target, mid)) >= 4.5 then hi = mid else lo = mid end
+    end
+    return ink:Lerp(target, hi)
+end
+
+local function styleBadge(badge, theme)
+    local ink = warningInk(theme.group)
+    badge.TextColor3 = ink
+    badge.BackgroundColor3 = theme.group:Lerp(ink, 0.12)
+end
+
+local function riskBadge(parent, theme)
+    local badge = text(parent, "Risk", "RISKY", 0, 0, 44, 16, 11, 600)
+    styleBadge(badge, theme)
     badge.BackgroundTransparency = 0
-    badge.BackgroundColor3 = C(132, 49, 32)
     badge.TextXAlignment = Enum.TextXAlignment.Center
     badge.ZIndex = 5
     radius(badge, 3)
     return badge
 end
 
-local function relayout(c)
+local function relayout(c, animate)
     local p = c.Parent
-    if p.Tab then p.Tab:Layout() else p:Layout() end
+    if p.Tab then p.Tab:Layout(animate) else p:Layout() end
 end
 
 function Control:SetRisky(value)
     self.Risky = value ~= false
-    if self.Risky and not self.Badge then self.Badge = riskBadge(self.Gui) end
+    if self.Risky and not self.Badge then self.Badge = riskBadge(self.Gui, self.Window.Theme) end
     if self.Badge then self.Badge.Visible = self.Risky end
     relayout(self)
     return self
@@ -648,12 +681,13 @@ function Control:_conditions()
     local visible = self.ManualVisible ~= false and matches(self.VisibilityRule)
     local disabled = self.ManualDisabled == true or not matches(self.EnableRule)
     if self.Visible ~= visible then
-        self.Visible, self.Gui.Visible = visible, visible
+        self.Visible = visible
         if not visible then self:_cancelInput() end
-        relayout(self)
+        relayout(self, true)
     end
     if self.Disabled ~= disabled then
         self.Disabled = disabled
+        self.Gui.Interactable = visible and not disabled
         self.Hit.Active, self.Hit.Interactable = not disabled, not disabled
         if self.Input then self.Input.TextEditable = not disabled end
         if self.Editor then self.Editor.TextEditable = not disabled end
@@ -819,7 +853,7 @@ function Control:Press(index: number?)
     assert(self.Kind == "ButtonRow")
     index = index or 1
     assert(self.Buttons[index])
-    if not self.Disabled then
+    if not self.Disabled and not self.Buttons[index].Disabled then
         self.Flash[index] = 1
         callback(self.Window, self.Handler, index, self.Labels[index], self)
     end
@@ -1080,11 +1114,13 @@ function Popup:Show()
         if not keep[p] then p:Close() end
     end
     self.Open = true
+    self.Gui.Interactable = true
     self.Gui.Visible = true
     return self
 end
 function Popup:Close()
     self.Open = false
+    self.Gui.Interactable = false
     if self.Search then self.Search:ReleaseFocus() end
     local container = self.ExtrasContainer or self.Container
     if container then
@@ -1129,7 +1165,7 @@ function Popup:Update(dt)
     local ap = guiPosition(self.Anchor)
     local az = self.Anchor.AbsoluteSize
     local viewport = w.Viewport
-    local x, y
+    local x, y, above
     if self.Kind == "Bottom" then
         x = (ap.X + az.X * 0.5) / scale - self.Width * 0.5
         y = ap.Y / scale - self.Height - 8 + (1 - ease(self.Shown)) * 8
@@ -1140,11 +1176,15 @@ function Popup:Update(dt)
     else
         x = (ap.X + az.X) / scale - self.Width
         y = (ap.Y + az.Y) / scale + 6
-        if (y + self.Height) * scale > viewport.Y - 8 then y = ap.Y / scale - self.Height - 6 end
+        if (y + self.Height) * scale > viewport.Y - 8 then
+            y = ap.Y / scale - self.Height - 6
+            above = true
+        end
     end
     x = clamp(x, 8 / scale, math.max(8 / scale, viewport.X / scale - self.Width - 8 / scale))
     y = clamp(y, 8 / scale, math.max(8 / scale, viewport.Y / scale - self.Height - 8 / scale))
     local shownH = self.Kind == "Below" and self.Height * self.Shown or self.Height
+    if above then y += self.Height - shownH end
     size(self.Gui, x, y, self.Width, shownH)
     size(self.Surface, 0, 0, self.Width, self.Height)
     size(self.Content, 0, 0, self.Width, shownH)
@@ -1239,6 +1279,7 @@ function Window:SelectTab(value)
     self:ClosePopups()
     for i, t in ipairs(self.Tabs) do
         t.Gui.Visible = i == index
+        if i ~= index then t:_stepLayout(0, true) end
         if i == index then t.Shown = 0 end
     end
     return self
@@ -1248,8 +1289,8 @@ function Container:SetRisky(value)
     assert(self.Header, "Expected a group")
     self.Risky = value ~= false
     if self.Risky and not self.Badge then
-        self.Badge = riskBadge(self.Gui)
-        size(self.Badge, 10, 10, 48, 16)
+        self.Badge = riskBadge(self.Gui, self.Window.Theme)
+        size(self.Badge, 14, 10, 44, 16)
     end
     if self.Badge then self.Badge.Visible = self.Risky end
     return self
@@ -1257,14 +1298,15 @@ end
 
 function Container:SetCollapsed(value)
     assert(self.Tab, "Expected a group")
-    self.Collapsed = value == true
-    self.View.Visible = not self.Collapsed
-    self.Arrow.Rotation = self.Collapsed and -90 or 0
+    local collapsed = value == true
+    if self.Collapsed == collapsed then return self end
+    local initialized = self.Collapsed ~= nil
+    self.Collapsed = collapsed
     if self.Collapsed then
-        self.Window:ClosePopups()
+        self.View.Interactable = false
         for _, c in ipairs(self.Controls) do c:_cancelInput() end
     end
-    self.Tab:Layout()
+    self.Tab:Layout(initialized)
     return self
 end
 
@@ -1275,7 +1317,7 @@ function Container:AddGroup(title, icon, column, opts)
     local w = self.Window
     local g = setmetatable({
         Window = w, Tab = self, Title = title, Icon = icon or "Folder", Column = column or "Left",
-        Controls = {}, Scroll = 0, ScrollTarget = 0, MaxScroll = 0, ThumbShown = 0,
+        Controls = {}, Scroll = 0, ScrollTarget = 0, MaxScroll = 0, ThumbShown = 0, HeaderHover = 0,
     }, Container)
     self.Columns = self.Columns or {}
     assert(g.Column == "Left" or g.Column == "Right", "Invalid group column")
@@ -1306,6 +1348,8 @@ function Container:AddGroup(title, icon, column, opts)
     g.CollapseHit.ZIndex = 6
     g.CollapseHit.Visible = opts.Collapsible ~= false
     g.Arrow.Visible = g.CollapseHit.Visible
+    connect(w, g.CollapseHit.MouseEnter, function() g.OverHeader = true end)
+    connect(w, g.CollapseHit.MouseLeave, function() g.OverHeader = false end)
     g:SetRisky(opts.Risky == true)
     self.Groups[#self.Groups + 1] = g
     w.Groups[#w.Groups + 1] = g
@@ -1313,89 +1357,164 @@ function Container:AddGroup(title, icon, column, opts)
     return g
 end
 
-function Container:NaturalHeight()
-    if self.Collapsed then return 36 end
-    local h = 62
-    local n = 0
-    for _, c in ipairs(self.Controls or {}) do
-        if c.Visible and not c.Destroyed then
-            h += c.Height + (c.Risky and 18 or 0)
-            n += 1
-        end
-    end
-    return h + math.max(0, n - 1) * 8
+local GROUP_HEADER, GROUP_GAP, ROW_GAP = 36, 12, 8
+local GROUP_DURATION = 0.22
+
+local function rowButtonsWidth(c)
+    local space = c.Kind == "ColorToggle" and 66 or c.Kind == "Toggle" and 31 or 0
+    return space + (c.Dots and 25 or 0)
 end
 
-function Container:Layout()
-    if self.Groups then
-        local width, height = self.Window.Width, self.Window.Height
-        local top, bottom = 64, height - 58
-        local cw = (width - 44) * 0.5
-        for _, col in ipairs({"Left", "Right"}) do
-            local holder = self.Columns and self.Columns[col]
-            if not holder then continue end
-            local groups, floorHeight, extra, lastOpen = {}, 0, 0, nil
-            for _, g in ipairs(self.Groups) do
-                if g.Column == col then
-                    table.insert(groups, g)
-                    g.Minimum = g.Collapsed and 36 or math.min(98, g:NaturalHeight())
-                    floorHeight += g.Minimum
-                    extra += g:NaturalHeight() - g.Minimum
-                    if not g.Collapsed then lastOpen = g end
-                end
-            end
-            local space = math.max(1, bottom - top)
-            local gaps = math.max(0, #groups - 1) * 12
-            local spare = math.max(0, space - gaps - floorHeight)
-            local scroll = floorHeight + gaps > space
-            if scroll then
-                floorHeight += extra
-                spare = extra
-            end
-            size(holder, col == "Left" and 10 or width - cw - 22, top, cw + 12, space)
-            holder.CanvasSize = U(0, math.max(space, floorHeight + gaps))
-            holder.ScrollingEnabled = scroll
-            holder.ScrollBarThickness = scroll and 3 or 0
-            holder.ScrollBarImageColor3 = self.Window.Theme.muted
-            if not scroll then holder.CanvasPosition = V(0, 0) end
-            local y = 0
-            for _, g in ipairs(groups) do
-                local h = g.Minimum + (g:NaturalHeight() - g.Minimum) * math.min(1, spare / math.max(1, extra))
-                if g == lastOpen then h += math.max(0, spare - extra) end
-                g.Width, g.Height = cw, h
-                size(g.Gui, 6, y, cw, h)
-                size(g.Shadow, -8, y - 11, cw + 28, h + 28)
-                size(g.Arrow, cw - 26, 11, 14, 14)
-                size(g.CollapseHit, 0, 0, cw, 36)
-                size(g.View, 0, 36, cw, h - 36)
-                g:Layout()
-                y += h + 12
-            end
-        end
+local function reserveRisk(c, width)
+    if not c.Risky then return 0 end
+    if c.Kind == "Toggle" or c.Kind == "ColorToggle" or c.Kind == "Label" then
+        c.InlineRisk = width - rowButtonsWidth(c) >= 148
     else
-        local y = 0
-        local width = self.Width or 180
-        for _, c in ipairs(self.Controls) do
-            if c.Visible and not c.Destroyed then
-                if c.Risky then y += 18 end
-                size(c.Gui, 0, y, width - 28, c.Height)
-                c.Width = width - 28
-                y += c.Height + 8
-            end
-        end
-        if self.IsExtras then
-            size(self.Content, 10, 10, width - 20, y)
-            if self.OwnerControl then self.OwnerControl.ExtrasPopup.Height = math.max(32, y + 12) end
-            for _, c in ipairs(self.Controls) do
-                c.Width = width - 20
-                c.Gui.Size = U(c.Width, c.Height)
-            end
+        c.InlineRisk = false
+    end
+    return c.InlineRisk and 0 or 20
+end
+
+local function measureRows(group, width, animate)
+    local total, count = 0, 0
+    for _, c in ipairs(group.Controls) do
+        local visible = c.Visible and not c.Destroyed
+        local target = visible and 1 or 0
+        c.RowInset = reserveRisk(c, width)
+        if animate and c.Reveal ~= nil and c.Reveal ~= target then
+            c.FromReveal = c.Reveal
+            group.MovingRows = true
         else
-            size(self.Content, 14, 12 - self.Scroll, width - 28, math.max(0, y - 8))
-            self.MaxScroll = self.Collapsed and 0 or math.max(0, self:NaturalHeight() - (self.Height or 0))
-            self.Scroll = clamp(self.Scroll, 0, self.MaxScroll)
-            self.ScrollTarget = clamp(self.ScrollTarget, 0, self.MaxScroll)
+            c.Reveal, c.FromReveal = target, nil
         end
+        c.Gui.Interactable = visible and not c.Disabled
+        if visible then
+            total += c.Height + c.RowInset
+            count += 1
+        end
+    end
+    return total + math.max(0, count - 1) * ROW_GAP
+end
+
+local function placeRows(group, width, progress)
+    local y = 0
+    for _, c in ipairs(group.Controls) do
+        if c.FromReveal then
+            local target = c.Visible and 1 or 0
+            c.Reveal = c.FromReveal + (target - c.FromReveal) * progress
+            if progress == 1 then c.FromReveal = nil end
+        end
+        local amount = c.Reveal
+        c.Gui.Visible = amount > 0
+        if amount == 0 then continue end
+        c.Width = width
+        c.Gui.ClipsDescendants = amount < 1
+        size(c.Gui, 0, y + c.RowInset * amount, width, c.Height * amount)
+        if c.Risky and not c.InlineRisk then size(c.Badge, 0, -20, 44, 16) end
+        y += (c.RowInset + c.Height + ROW_GAP) * amount
+    end
+    return math.max(0, y - ROW_GAP)
+end
+
+function Container:NaturalHeight()
+    if self.Collapsed then return GROUP_HEADER end
+    return 62 + (self.RowHeight or 0)
+end
+
+-- Compute the complete column before interpolation, including the last open
+-- group's share of unused space. Every sibling moves on the same time curve.
+local function planColumn(tab, col, holder, width, space, animate)
+    local groups, minimum, extra = {}, 0, 0
+    local cw = math.max(1, (width - 44) * 0.5)
+    size(holder, col == "Left" and 10 or width - cw - 22, 64, cw + 12, space)
+    for _, g in ipairs(tab.Groups) do
+        if g.Column ~= col then continue end
+        table.insert(groups, g)
+        g.Width, g.MovingRows = cw, false
+        g.RowHeight = measureRows(g, cw - 28, animate and not g.Collapsed)
+        local natural = g:NaturalHeight()
+        g.Minimum = math.min(98, natural)
+        minimum += g.Minimum
+        extra += natural - g.Minimum
+        size(g.Arrow, cw - 26, 11, 14, 14)
+        size(g.CollapseHit, 0, 0, cw, GROUP_HEADER)
+    end
+    local gaps = math.max(0, #groups - 1) * GROUP_GAP
+    local spare = math.max(0, space - gaps - minimum)
+    local fraction = minimum + gaps > space and 1 or math.min(1, spare / math.max(1, extra))
+    local moving = false
+    for _, g in ipairs(groups) do
+        local goal = g.Minimum + (g:NaturalHeight() - g.Minimum) * fraction
+        -- Keep a trailing collapsed header beside the previous group.
+        if g == groups[#groups] and not g.Collapsed then goal += math.max(0, spare - extra) end
+        g.GoalHeight, g.GoalOpen = goal, g.Collapsed and 0 or 1
+        g.FromHeight = animate and g.Height or goal
+        g.FromOpen = animate and g.Expansion or g.GoalOpen
+        if g.FromHeight ~= goal or g.FromOpen ~= g.GoalOpen or g.MovingRows then moving = true end
+    end
+    return {Groups = groups, Holder = holder, Space = space, Moving = moving}
+end
+
+local function placeColumn(column, progress)
+    local y = 0
+    for _, g in ipairs(column.Groups) do
+        local h = g.FromHeight + (g.GoalHeight - g.FromHeight) * progress
+        local open = g.FromOpen + (g.GoalOpen - g.FromOpen) * progress
+        if progress == 1 then h, open = g.GoalHeight, g.GoalOpen end
+        g.Height, g.Expansion = h, open
+        size(g.Gui, 6, y, g.Width, h)
+        size(g.Shadow, -8, y - 11, g.Width + 28, h + 28)
+        size(g.View, 0, GROUP_HEADER, g.Width, h - GROUP_HEADER)
+        g.Arrow.Rotation = -90 * (1 - open)
+        g.View.Visible = open > 0
+        g.View.Interactable = not g.Collapsed and open > 0.5
+        local rows = placeRows(g, g.Width - 28, progress)
+        if not g.Collapsed then
+            g.MaxScroll = math.max(0, rows + 62 - h)
+            g.Scroll = clamp(g.Scroll, 0, g.MaxScroll)
+            g.ScrollTarget = clamp(g.ScrollTarget, 0, g.MaxScroll)
+        end
+        size(g.Content, 14, 12 - g.Scroll, g.Width - 28, rows)
+        y += h + GROUP_GAP
+    end
+    local holder = column.Holder
+    local overflow = math.max(0, y - GROUP_GAP - column.Space)
+    local scrollable = overflow > 0.5
+    holder.CanvasSize = U(0, column.Space + overflow)
+    holder.ScrollingEnabled = scrollable
+    holder.ScrollBarThickness = scrollable and 3 or 0
+    if holder.CanvasPosition.Y > overflow then holder.CanvasPosition = V(0, overflow) end
+end
+
+function Container:_stepLayout(dt, finish)
+    if not self.InMotion then return end
+    self.LayoutTime += dt
+    local progress = finish and 1 or ease(self.LayoutTime / GROUP_DURATION)
+    for _, column in pairs(self.LayoutColumns) do
+        if column.Moving then placeColumn(column, progress) end
+    end
+    if progress == 1 then self.InMotion = false end
+end
+
+function Container:Layout(animate)
+    if self.Tab then return self.Tab:Layout(animate) end
+    if self.IsExtras then
+        local width = self.Width - 20
+        self.RowHeight = measureRows(self, width, false)
+        placeRows(self, width, 1)
+        size(self.Content, 10, 10, width, self.RowHeight)
+        if self.OwnerControl then self.OwnerControl.ExtrasPopup.Height = math.max(32, self.RowHeight + 20) end
+        return
+    end
+    if not self.Columns then return end
+    local w = self.Window
+    local moving = (animate or self.InMotion) and self.Gui.Visible and w.Open and w.OpenShown > 0.005
+    self.LayoutTime, self.InMotion, self.LayoutColumns = 0, false, {}
+    for col, holder in pairs(self.Columns) do
+        local plan = planColumn(self, col, holder, w.Width, math.max(1, w.Height - 122), moving)
+        self.LayoutColumns[col] = plan
+        if plan.Moving then self.InMotion = true end
+        placeColumn(plan, plan.Moving and 0 or 1)
     end
 end
 
@@ -1421,6 +1540,7 @@ function Window:_layoutTabs()
 end
 
 function Window:Layout()
+    local oldWidth = self.Width
     self.Width = self.BaseWidth * self.SizeX / 100
     self.Height = self.BaseHeight * self.SizeY / 100
     size(self.Panel, 0, 0, self.Width, self.Height)
@@ -1441,6 +1561,7 @@ function Window:Layout()
         size(self.ToastLayer, 0, 0, self.Viewport.X, self.Viewport.Y)
     end
     self:_layoutTabs()
+    if self.Width ~= oldWidth then self.PillLeft, self.PillRight = nil, nil end
     for _, t in ipairs(self.Tabs) do t:Layout() end
     local dragW = math.max(120, self.Tabs[1] and (self.Tabs[1].Hit.Position.X.Offset - 8) or 180)
     size(self.DragHit, 0, 0, dragW, 48)
@@ -1559,6 +1680,10 @@ function Container:ColorToggle(label, enabled, color, callbackfn)
     return c
 end
 
+local function sliderText(value)
+    return string.format("%.15g", value)
+end
+
 function Container:Slider(label, value, min, max, callbackfn)
     local o = type(value) == "table" and value or {Value = value or 0, Min = min or 0, Max = max or 100, Callback = callbackfn}
     o.Min = o.Min or 0
@@ -1571,28 +1696,35 @@ function Container:Slider(label, value, min, max, callbackfn)
     c.Shown = o.Value
     c.LabelGui.Text = label .. " / "
     c.Editor = instance("TextBox", {
-        Name = "Value", Text = tostring(c.Value), ClearTextOnFocus = false,
-        TextXAlignment = Enum.TextXAlignment.Left, TextSize = 19 * FONT_SCALE, FontFace = fonts()[400],
+        Name = "Value", Text = sliderText(c.Value), ClearTextOnFocus = false,
+        TextXAlignment = Enum.TextXAlignment.Left, TextSize = 20 * FONT_SCALE, FontFace = fonts()[400],
         TextColor3 = c.Window.Theme.text, BackgroundTransparency = 1, BorderSizePixel = 0,
         Size = U(80, 24), ZIndex = 4,
     }, c.Gui)
     c.ValueGui = c.Editor
+    c.Editor.TextTruncate = Enum.TextTruncate.AtEnd
+    radius(c.Editor, 3)
+    connect(c.Window, c.Editor.MouseEnter, function() c.OverValue = true end)
+    connect(c.Window, c.Editor.MouseLeave, function() c.OverValue = false end)
     connect(c.Window, c.Editor.Focused, function()
         c.Editing = true
-        c.Editor.Text = tostring(c.Value)
+        c.Editor.TextTruncate = Enum.TextTruncate.None
+        c.Editor.Text = sliderText(c.Value)
         c.Editor.CursorPosition, c.Editor.SelectionStart = #c.Editor.Text + 1, 1
     end)
     connect(c.Window, c.Editor.FocusLost, function(enter)
         c.Editing = false
+        c.Editor.TextTruncate = Enum.TextTruncate.AtEnd
         if enter and not c.Disabled then
             local value = tonumber(c.Editor.Text)
+            if c.Editor.Text == sliderText(c.Value) then return end
             if value and math.abs(value) < math.huge then
                 c:Set(value)
             else
                 c.Window:Notify("Warning", "Enter a finite number")
             end
         end
-        c.Editor.Text = tostring(c.Value)
+        c.Editor.Text = sliderText(c.Value)
     end)
     c.FillGlow = glow(c.Gui, 4, 5)
     c.FillGlow.ZIndex = 1
@@ -1625,11 +1757,12 @@ function Container:Dropdown(label, options, value, callbackfn)
     c.Multi, c.FullField = o.Multi == true, o.FullField == true
     c.OptionLabels, c.RecordColors, c.OptionColors = labels, colors, o.OptionColors
     c.Searchable, c.Placeholder = o.Searchable, o.Placeholder or "Choose..."
+    c.EmptyText = o.EmptyText or "No options"
     c.OnSelected = o.OnSelected
     c.Field = frame(c.Gui, "Field", 0, 2, 130, 28, c.Window.Theme.panel, 3)
     c.Field.ClipsDescendants = true
     c.Hit.ZIndex = 3
-    c.FieldText = text(c.Field, "Selected", "", 10, 0, 100, 28, 18)
+    c.FieldText = text(c.Field, "Selected", "", 10, 0, 100, 28, 20)
     c.FieldText.TextTruncate = Enum.TextTruncate.AtEnd
     c.Chevron = image(c.Field, "ChevronDown", 108, 6, 16, 16)
     return c
@@ -1691,13 +1824,14 @@ function Container:ButtonRow(labels, handler)
     c.LabelGui.Visible = false
     c.Hit.Visible = false
     c.Labels = o.Labels or {}
+    c.Primary = o.Primary ~= false
     c.Handler = handler or o.Callback
     c.Buttons = {}
     c.Flash = {}
     c.ButtonHover = {}
     c.ButtonDown = {}
     for i, label in ipairs(c.Labels) do
-        local gl = i == 1 and glow(c.Gui, 3, 7) or nil
+        local gl = i == 1 and c.Primary and glow(c.Gui, 3, 7) or nil
         if gl then gl.ZIndex = 1; gl.ImageColor3 = c.Window.Theme.accent end
         local b = frame(c.Gui, "Button_" .. label, 0, 3, 100, 30, c.Window.Theme.panel, 3)
         b.ZIndex = 2
@@ -1706,9 +1840,10 @@ function Container:ButtonRow(labels, handler)
         flash.ZIndex = 2
         local tx = text(b, "Text", label, 0, 0, 100, 30, 20, 600)
         tx.TextXAlignment = Enum.TextXAlignment.Center
+        tx.TextTruncate = Enum.TextTruncate.AtEnd
         tx.ZIndex = 3
         local gr = gradient(b, c.Window.Theme.accent, c.Window.Theme.accent)
-        gr.Enabled = i == 1
+        gr.Enabled = c.Primary and i == 1
         local hit = button(c.Window, b, "Press", 0, 0, 100, 30, function() return c:Press(i) end)
         hit.ZIndex = 4
         connect(c.Window, hit.MouseEnter, function() c.ButtonHover[i] = 1 end)
@@ -1746,6 +1881,7 @@ function Control:AddExtra(kind, ...)
     local method = assert(self.Extras[kind], "Unknown extra control kind")
     local c = method(self.Extras, ...)
     self.Extras:Layout()
+    if self.Risky then relayout(self) end
     return c
 end
 
@@ -1756,15 +1892,29 @@ function Control:_filter(query)
     for _, row in ipairs(p.Rows) do
         local match = string.find(row.Keywords, needle, 1, true) ~= nil
         row.Gui.Visible = match
+        if not match then row.Over, row.Hover = false, 0 end
         if match then
             row.Gui.Position = U(4, 4 + count * 26)
             count += 1
         end
     end
     p.Empty.Visible = count == 0
+    p.Matches = count
     p.OptionScroll.CanvasPosition = V(0, 0)
     p.OptionScroll.CanvasSize = U(0, 8 + count * 26)
     if p.All then p.All.Text = needle == "" and "Select all" or "Select results" end
+end
+
+local function trackHover(window, hit)
+    local state = {Hover = 0}
+    connect(window, hit.MouseEnter, function() state.Over = true end)
+    connect(window, hit.MouseLeave, function() state.Over = false end)
+    return state
+end
+
+local function updateHover(state, active, dt)
+    state.Hover = approach(state.Hover, active and state.Over and 1 or 0, 14, dt)
+    return state.Hover
 end
 
 function Control:SelectAll(filtered)
@@ -1785,7 +1935,7 @@ end
 function Control:_dropdown()
     local w = self.Window
     if self.Disabled then return end
-    local width = math.max(224, self.Field.AbsoluteSize.X / (w.DPI / 100))
+    local width = math.max(self.Multi and 224 or 156, self.Field.AbsoluteSize.X / (w.DPI / 100))
     width = math.min(round(width), math.max(150, w.Viewport.X * 100 / w.DPI - 16))
     if self.Popup and not self.Popup.Open and self.Popup.Width ~= width then
         self.Popup:Destroy()
@@ -1794,18 +1944,23 @@ function Control:_dropdown()
     if not self.Popup then
         local n = #self.Options
         local search = self.Searchable == true or (self.Searchable == nil and n > 8)
-        local top = search and 36 or 0
-        local bottom = self.Multi and 32 or 0
-        local height = math.min(8 + math.max(1, n) * 26, 216) + top + bottom
+        local top = search and 38 or 0
+        local bottom = self.Multi and 38 or 0
+        local space = math.max(34, w.Viewport.Y * 100 / w.DPI - top - bottom - 16)
+        local height = math.min(8 + math.max(1, n) * 26, 216, space) + top + bottom
         local p = w:_popup(width, height, self.Field, "Below")
         self.Popup = p
         if search then
             p.Search = instance("TextBox", {
                 Name = "Search", Text = "", PlaceholderText = "Search options", ClearTextOnFocus = false,
-                Position = U(8, 6), Size = U(width - 16, 28), BorderSizePixel = 0,
-                FontFace = fonts()[400], TextSize = 15 * FONT_SCALE, TextXAlignment = Enum.TextXAlignment.Left,
+                Position = U(8, 8), Size = U(width - 16, 28), BorderSizePixel = 0,
+                FontFace = fonts()[400], TextSize = 16 * FONT_SCALE, TextXAlignment = Enum.TextXAlignment.Left,
+                BackgroundColor3 = w.Theme.panel, TextColor3 = w.Theme.text, PlaceholderColor3 = w.Theme.muted,
             }, p.Content)
             radius(p.Search, 3)
+            p.SearchHover = trackHover(w, p.Search)
+            connect(w, p.Search.Focused, function() p.Focused = true end)
+            connect(w, p.Search.FocusLost, function() p.Focused = false end)
             instance("UIPadding", {PaddingLeft = UDim.new(0, 8)}, p.Search)
             connect(w, p.Search:GetPropertyChangedSignal("Text"), function()
                 if self.Popup == p then self:_filter(p.Search.Text) end
@@ -1818,23 +1973,28 @@ function Control:_dropdown()
             ScrollingDirection = Enum.ScrollingDirection.Y, ElasticBehavior = Enum.ElasticBehavior.Never,
         }, p.Content)
         p.OptionScroll, p.Rows = scroll, {}
-        p.Empty = text(scroll, "Empty", n == 0 and "No options" or "No matches", 12, 4, width - 24, 26, 15)
+        p.Empty = text(scroll, "Empty", n == 0 and self.EmptyText or "No matches", 12, 4, width - 24, 26, 15)
         if self.Multi then
-            p.All = button(w, p.Content, "SelectAll", 6, height - 32, width * 0.55, 30, function()
+            local half = (width - 24) / 2
+            p.All = button(w, p.Content, "SelectAll", 8, height - 34, half, 26, function()
                 if p.Open and not self.Disabled then self:SelectAll(true) end
             end)
-            p.Clear = button(w, p.Content, "ClearAll", width * 0.55 + 6, height - 32, width * 0.45 - 12, 30, function()
+            p.Clear = button(w, p.Content, "ClearAll", 16 + half, height - 34, half, 26, function()
                 if p.Open and not self.Disabled then self:ClearAll() end
             end)
             for _, b in ipairs({p.All, p.Clear}) do
                 b.FontFace, b.TextSize = fonts()[600], 13 * FONT_SCALE
+                b.BackgroundColor3, b.BackgroundTransparency = w.Theme.panel, 0
+                b.TextTruncate = Enum.TextTruncate.AtEnd
+                radius(b, 3)
             end
+            p.AllHover, p.ClearHover = trackHover(w, p.All), trackHover(w, p.Clear)
             p.Clear.Text = "Clear all"
         end
         for i, opt in ipairs(self.Options) do
             local row = frame(scroll, "Option_" .. i, 4, 4, width - 8, 26, popcolor(w.Theme), 3)
             row.BackgroundTransparency = 1
-            local label = text(row, "Text", self.OptionLabels[opt], 8, 0, width - 42, 26, 16)
+            local label = text(row, "Text", self.OptionLabels[opt], 8, 0, width - 42, 26, 18)
             label.TextTruncate = Enum.TextTruncate.AtEnd
             local check = image(row, "Check", width - 30, 6, 14, 14)
             local hit = button(w, row, "Select", 0, 0, width - 8, 26, function()
@@ -1850,11 +2010,10 @@ function Control:_dropdown()
                 end
                 callback(w, self.OnSelected, opt, self)
             end)
-            local data = {Gui = row, Label = label, Check = check, Hover = 0, Option = opt,
-                Keywords = string.lower(label.Text .. " " .. opt)}
+            local data = trackHover(w, hit)
+            data.Gui, data.Label, data.Check, data.Option = row, label, check, opt
+            data.Keywords = string.lower(label.Text .. " " .. opt)
             p.Rows[i] = data
-            connect(w, hit.MouseEnter, function() data.Hover = 1 end)
-            connect(w, hit.MouseLeave, function() data.Hover = 0 end)
         end
         self:_filter("")
     end
@@ -1912,16 +2071,28 @@ function Control:_update(dt)
     self.Hover = approach(self.Hover, self.Disabled and 0 or self.HoverTarget or 0, 14, dt)
     self.PressAmount = approach(self.PressAmount, self.Pressing and 1 or 0, 28, dt)
     self.Pressing = false
+    self.Dim = approach(self.Dim or 0, self.Disabled and 1 or 0, 14, dt)
     self.LabelGui.TextColor3 = t.text
-    self.LabelGui.TextTransparency = self.Disabled and 0.55 or 0
+    self.LabelGui.TextTransparency = self.Dim * 0.5
+    self.LabelGui.TextTruncate = Enum.TextTruncate.AtEnd
     size(self.LabelGui, 0, 0, width, self.Height)
     size(self.Hit, 0, 0, width, self.Height)
+    if self.Risky then
+        styleBadge(self.Badge, t)
+        if self.InlineRisk then
+            local x = width - rowButtonsWidth(self) - 44
+            size(self.Badge, x, (self.Height - 16) / 2, 44, 16)
+            size(self.LabelGui, 0, 0, x - 8, self.Height)
+        end
+    end
 
     if kind == "Toggle" or kind == "ColorToggle" then
         self.Knob = approach(self.Knob, self.Value and 1 or 0, 10, dt)
         local k = self.Knob
         self.LabelGui.TextColor3 = t.muted:Lerp(t.text, math.max(k, self.Hover))
-        size(self.LabelGui, 0, 0, width - (kind == "ColorToggle" and 76 or 52), 30)
+        if not self.Risky or not self.InlineRisk then
+            size(self.LabelGui, 0, 0, width - rowButtonsWidth(self), 30)
+        end
         local shellSz = 23 * (1 - 0.12 * self.PressAmount)
         local bx = width - 23 + (23 - shellSz) * 0.5
         local by = 3.5 + (23 - shellSz) * 0.5
@@ -1975,17 +2146,22 @@ function Control:_update(dt)
         end
     elseif kind == "Slider" then
         local dragging = w.Drag and w.Drag.Control == self
-        self.Active = approach(self.Active, dragging and 1 or 0, 14, dt)
+        self.Active = approach(self.Active, (dragging or self.Editing) and 1 or 0, 14, dt)
+        local overValue = self.Editing or (self.OverValue and not self.Disabled)
+        self.ValueHover = approach(self.ValueHover or 0, overValue and 1 or 0, 14, dt)
         self.Shown = approach(self.Shown, self.Value, dragging and 26 or 12, dt)
         size(self.LabelGui, 0, -4, width, 24)
         self.LabelGui.Text = self.Label .. " / "
         size(self.Hit, 0, 18, width, 14)
-        if not self.Editing then self.ValueGui.Text = string.format("%.10g", self.Value) end
-        local labelWidth = math.min(self.LabelGui.TextBounds.X, math.max(0, width - 65))
-        self.LabelGui.TextTruncate = Enum.TextTruncate.AtEnd
-        size(self.LabelGui, 0, -4, labelWidth + 1, 24)
-        size(self.ValueGui, labelWidth, -4, width - labelWidth, 24)
-        self.ValueGui.TextColor3 = t.text:Lerp(t.accent, self.Active)
+        if not self.Editing then self.ValueGui.Text = sliderText(self.Value) end
+        local labelWidth = math.min(self.LabelGui.TextBounds.X + 1, math.max(0, width - 65))
+        size(self.LabelGui, 0, -4, labelWidth, 24)
+        local valueWidth = math.min(width - labelWidth, math.max(56, self.ValueGui.TextBounds.X + 10))
+        size(self.ValueGui, labelWidth, -4, self.Editing and width - labelWidth or valueWidth, 24)
+        self.ValueGui.TextColor3 = t.text:Lerp(t.accent, math.max(self.Active, self.ValueHover * 0.72))
+        self.ValueGui.TextTransparency = self.Dim * 0.5
+        self.ValueGui.BackgroundColor3 = t.panel
+        self.ValueGui.BackgroundTransparency = 1 - self.ValueHover * 0.85
         size(self.Track, 0, 24, width, 8)
         self.Track.BackgroundColor3 = t.separator:Lerp(shift(t, t.separator, 0.08), self.Hover)
         local frac = clamp((self.Shown - self.Min) / (self.Max - self.Min), 0, 1)
@@ -2005,7 +2181,8 @@ function Control:_update(dt)
         self.LabelGui.TextTruncate = Enum.TextTruncate.AtEnd
         size(self.LabelGui, 0, 0, width - fw - 10, 32)
         size(self.Hit, width - fw, 2, fw, 28)
-        local emphasis = math.max(self.Hover, self.Focused and 1 or (self.Popup and self.Popup.Shown or 0))
+        self.FocusShown = approach(self.FocusShown or 0, self.Focused and 1 or 0, 14, dt)
+        local emphasis = math.max(self.Hover, self.FocusShown, self.Popup and self.Popup.Shown or 0)
         self.Field.BackgroundColor3 = fieldcolor(t, emphasis)
         if kind == "Dropdown" then
             local summary = self.OptionLabels[self.Value]
@@ -2013,39 +2190,67 @@ function Control:_update(dt)
                 if #self.Value == 1 then summary = self.OptionLabels[self.Value[1]] .. " (1)"
                 elseif #self.Value > 1 then summary = tostring(#self.Value) .. " selected" end
             end
-            self.FieldText.Text = summary or (#self.Options == 0 and "No options" or self.Placeholder)
+            self.FieldText.Text = summary or (#self.Options == 0 and self.EmptyText or self.Placeholder)
             size(self.FieldText, 10, 0, fw - 34, 28)
-            self.FieldText.TextColor3 = t.text
+            self.FieldText.TextColor3 = summary and t.text or t.muted
+            self.FieldText.TextTransparency = self.Dim * 0.5
+            self.Chevron.ImageTransparency = self.Dim * 0.5
             size(self.Chevron, fw - 22, 6, 16, 16)
             self.Chevron.Rotation = (self.Popup and self.Popup.Shown or 0) * 180
             self.Chevron.ImageColor3 = t.muted:Lerp(t.text, emphasis)
             local p = self.Popup
             if p and (p.Open or p.Shown > 0.005) then
-                if p.Search then
-                    p.Search.TextColor3, p.Search.PlaceholderColor3 = t.text, t.muted
-                    p.Search.BackgroundColor3 = t.panel
+                if p.Theme ~= t then
+                    p.Theme = t
+                    p.OverColor = shift(t, popcolor(t), 0.06)
+                    p.SelectedInk = readableInk(t.accent, p.OverColor)
+                    p.ActionInk = readableInk(t.accent, fieldcolor(t, 1))
                 end
-                if p.All then p.All.TextColor3, p.Clear.TextColor3 = t.accent, t.text end
+                p.OptionScroll.ScrollBarImageColor3 = t.muted
+                if p.Search then
+                    local hover = updateHover(p.SearchHover, p.Open, dt)
+                    p.Focus = approach(p.Focus or 0, p.Focused and 1 or 0, 14, dt)
+                    p.Search.TextColor3, p.Search.PlaceholderColor3 = t.text, t.muted
+                    p.Search.BackgroundColor3 = fieldcolor(t, hover):Lerp(t.accent, p.Focus * 0.12)
+                end
+                if p.All then
+                    local canAdd, canClear = p.Matches > 0, #self.Value > 0
+                    local addHover = updateHover(p.AllHover, canAdd and p.Open, dt)
+                    local clearHover = updateHover(p.ClearHover, canClear and p.Open, dt)
+                    p.All.Interactable, p.Clear.Interactable = canAdd, canClear
+                    p.All.BackgroundColor3, p.Clear.BackgroundColor3 = fieldcolor(t, addHover), fieldcolor(t, clearHover)
+                    p.All.TextColor3 = canAdd and p.ActionInk:Lerp(t.text, addHover * 0.35) or t.muted
+                    p.Clear.TextColor3 = t.muted:Lerp(t.text, canClear and (0.55 + clearHover * 0.45) or 0)
+                end
                 p.Empty.TextColor3 = t.muted
                 local marks = {}
                 if self.Multi then for _, key in ipairs(self.Value) do marks[key] = true end end
                 for _, r in ipairs(p.Rows) do
                     if not r.Gui.Visible then continue end
                     local selected = marks[r.Option] == true or self.Value == r.Option
-                    r.Gui.BackgroundColor3 = shift(t, popcolor(t), 0.06)
-                    r.Gui.BackgroundTransparency = 1 - r.Hover
-                    r.Label.TextColor3 = (self.OptionColors and self.OptionColors[r.Option]) or self.RecordColors[r.Option]
-                        or (selected and t.accent or t.text)
-                    r.Check.Visible = selected
-                    r.Check.ImageColor3 = t.accent
+                    local hover = updateHover(r, p.Open, dt)
+                    r.Chosen = approach(r.Chosen or 0, selected and 1 or 0, 20, dt)
+                    r.Gui.BackgroundColor3 = p.OverColor
+                    r.Gui.BackgroundTransparency = 1 - hover
+                    local custom = (self.OptionColors and self.OptionColors[r.Option]) or self.RecordColors[r.Option]
+                    if r.Custom ~= custom or r.Theme ~= t then
+                        r.Custom, r.Theme = custom, t
+                        r.Ink = custom and readableInk(custom, popcolor(t))
+                        r.HoverInk = custom and readableInk(custom, p.OverColor)
+                    end
+                    r.Label.TextColor3 = r.Ink and r.Ink:Lerp(r.HoverInk, hover) or t.text:Lerp(p.SelectedInk, r.Chosen)
+                    r.Check.Visible = r.Chosen > 0.005
+                    r.Check.ImageTransparency = 1 - r.Chosen
+                    r.Check.ImageColor3 = p.SelectedInk
                 end
             end
         else
             self.Input.TextColor3 = t.text
+            self.Input.TextTransparency = self.Dim * 0.5
             self.Input.PlaceholderColor3 = t.muted
             size(self.FieldGlow, width - fw - 10, 2 - 10, fw + 20, 28 + 20)
             self.FieldGlow.ImageColor3 = t.accent
-            self.FieldGlow.ImageTransparency = 1 - (self.Focused and 0.4 or 0)
+            self.FieldGlow.ImageTransparency = 1 - self.FocusShown * 0.4
         end
     elseif kind == "Keybind" then
         self.Pulse += dt
@@ -2059,14 +2264,20 @@ function Control:_update(dt)
         size(self.ChipText, 0, 0, self.ChipWidth, 26)
         size(self.LabelGui, 0, 0, width - self.ChipWidth - 8, 32)
         self.Field.BackgroundColor3 = fieldcolor(t, math.max(self.Hover, self.WaitShown))
-        self.ChipText.TextColor3 = self.Waiting and t.accent or conflict and C(235, 131, 72) or t.muted:Lerp(t.text, 0.35 + 0.65 * self.Hover)
+        self.ConflictShown = approach(self.ConflictShown or 0, conflict and not self.Waiting and 1 or 0, 18, dt)
+        local chipInk = t.muted:Lerp(t.text, 0.35 + 0.65 * self.Hover):Lerp(t.accent, self.WaitShown)
+        self.ChipText.TextColor3 = chipInk:Lerp(warningInk(t.panel), self.ConflictShown)
+        self.ChipText.TextTransparency = self.Dim * 0.5
         size(self.ChipGlow, width - self.ChipWidth - 12, 3 - 12, self.ChipWidth + 24, 26 + 24)
-        self.ChipGlow.ImageColor3 = t.accent
-        self.ChipGlow.ImageTransparency = 1 - (0.25 + 0.25 * (0.5 + 0.5 * math.sin(self.Pulse * 5))) * self.WaitShown
+        self.ChipGlow.ImageColor3 = t.accent:Lerp(warningInk(t.panel), self.ConflictShown)
+        self.ChipGlow.ImageTransparency = 1 - math.max(0.26 * self.ConflictShown, (0.375 + 0.125 * math.sin(self.Pulse * 5)) * self.WaitShown)
     elseif kind == "ButtonRow" then
         local bw = (width - 8 * (#self.Buttons - 1)) / math.max(1, #self.Buttons)
         for i, b in ipairs(self.Buttons) do
-            local hover = self.ButtonHover[i] or 0
+            local disabled = self.Disabled or b.Disabled
+            b.Hit.Interactable = not disabled
+            b.Hover = approach(b.Hover or 0, disabled and 0 or self.ButtonHover[i] or 0, 14, dt)
+            local hover = b.Hover
             local inset = self.ButtonDown[i] and 1 or 0
             size(b.Gui, (i - 1) * (bw + 8) + inset, 3 + inset, bw - inset * 2, 30 - inset * 2)
             size(b.Flash, 0, 0, bw - inset * 2, 30 - inset * 2)
@@ -2074,7 +2285,8 @@ function Control:_update(dt)
             size(b.Hit, 0, 0, bw - inset * 2, 30 - inset * 2)
             self.Flash[i] = approach(self.Flash[i], 0, 5, dt)
             b.Flash.BackgroundTransparency = 1 - 0.16 * self.Flash[i]
-            if i == 1 then
+            b.Text.TextSize = math.clamp(math.floor((bw - 10) / 3.35), 13, 20) * FONT_SCALE
+            if i == 1 and self.Primary then
                 b.Gui.BackgroundColor3 = Color3.new(1, 1, 1)
                 b.Gradient.Color = ColorSequence.new(light(t.accent, 0.16 + 0.1 * hover), light(t.accent, 0.08 * hover))
                 b.Text.TextColor3 = t.on_accent
@@ -2087,10 +2299,19 @@ function Control:_update(dt)
                 b.Gui.BackgroundColor3 = fieldcolor(t, hover)
                 b.Text.TextColor3 = t.muted:Lerp(t.text, 0.55 + 0.45 * hover)
             end
-            b.Text.TextTransparency = self.Disabled and 0.55 or 0
+            b.Dim = approach(b.Dim or 0, disabled and 1 or 0, 14, dt)
+            b.Text.TextTransparency = b.Dim * 0.5
         end
     elseif kind == "Label" then
         self.LabelGui.Text = self.Value
+        if self.StatusText then
+            self.LabelGui.Text = "Active"
+            self.LabelGui.TextSize = 15 * FONT_SCALE
+            self.LabelGui.TextColor3 = t.muted
+            self.StatusText.Text = self.Value
+            self.StatusText.TextColor3 = w.CurrentConfig and t.accent or t.muted
+            size(self.StatusText, 62, 0, width - 62, self.Height)
+        end
     elseif kind == "Separator" then
         size(self.Line, 0, 3, width, 2)
         self.Line.BackgroundColor3 = t.separator
@@ -2869,17 +3090,25 @@ function Window:BuildConfigSection(target, opts)
     opts = opts or {}
     local group = target.Groups and target:AddGroup(opts.Title or "Configs", opts.Icon or "Folder", opts.Column or "Left") or target
     local status = group:Label("No active profile")
-    local name = group:TextField("Name", {Placeholder = opts.Placeholder or "New profile", Transient = true})
+    status.StatusText = text(status.Gui, "Profile", "", 0, 0, 120, 32, 15, 600)
+    status.StatusText.TextXAlignment = Enum.TextXAlignment.Right
+    status.StatusText.TextTruncate = Enum.TextTruncate.AtEnd
+    local name = group:TextField("Name", {Placeholder = opts.Placeholder or "New", Transient = true})
     local selected = group:Dropdown("Selected", {Options = self:ListConfigs(), Transient = true,
-        Searchable = true, Placeholder = "Choose profile"})
-    local automatic, startup
+        Searchable = true, EmptyText = "None", Placeholder = "Choose profile"})
+    local automatic, startup, actions, manage
     local function refresh(prefer)
         local names = self:ListConfigs()
         selected:SetOptions(names, table.find(names, prefer or "") and prefer or nil, true)
         automatic:Set(self.AutoSave == true, true)
         startup:Set(selected.Value ~= nil and self:GetAutoLoad() == selected.Value, true)
-        status:Set("Active: " .. (self.CurrentConfig or "Unsaved"), true)
-        status.LabelGui.TextTruncate = Enum.TextTruncate.AtEnd
+        status:Set(self.CurrentConfig or "Unsaved", true)
+        local empty = selected.Value == nil
+        selected:SetDisabled(empty)
+        actions.Buttons[2].Disabled, actions.Buttons[3].Disabled = empty, empty
+        manage.Buttons[1].Disabled = empty
+        automatic:SetDisabled(not self.CurrentConfig)
+        startup:SetDisabled(empty)
     end
     local function run(fn)
         local ok, msg = pcall(fn)
@@ -2890,7 +3119,7 @@ function Window:BuildConfigSection(target, opts)
         assert(selected.Value, "Choose a saved profile first")
         return selected.Value
     end
-    group:ButtonRow({"Save", "Load", "Delete"}, function(i)
+    actions = group:ButtonRow({"Save", "Load", "Delete"}, function(i)
         run(function()
             if i == 1 then
                 local n = cleanname(name.Value ~= "" and name.Value or self.CurrentConfig or selected.Value or "default")
@@ -2919,7 +3148,7 @@ function Window:BuildConfigSection(target, opts)
             return
         end)
     end)
-    group:ButtonRow({"Rename", "Refresh"}, function(i)
+    manage = group:ButtonRow({Labels = {"Rename", "Refresh"}, Primary = false}, function(i)
         if i == 2 then refresh(); return end
         if not selected.Value then self:Notify("Warning", "Choose a profile first"); return end
         local old = selected.Value
@@ -2931,7 +3160,7 @@ function Window:BuildConfigSection(target, opts)
             end)
         end, {Text = old, Confirm = "Rename"})
     end)
-    group:ButtonRow({"Export", "Import", "Reset"}, function(i)
+    group:ButtonRow({Labels = {"Export", "Import", "Reset"}, Primary = false}, function(i)
         if i < 3 then self:_transfer(i == 1); return end
         self:Dialog("Reset settings", "Restore the default control values?", function()
             run(function() self:ResetConfig(); return "Defaults restored" end)
@@ -2945,7 +3174,7 @@ function Window:BuildConfigSection(target, opts)
         end
         self:SetAutoSave(enabled)
     end})
-    startup = group:Toggle("Load selected on startup", {Transient = true, Callback = function(enabled)
+    startup = group:Toggle("Load on startup", {Transient = true, Callback = function(enabled)
         run(function()
             self:SetAutoLoad(enabled and choice() or nil)
             return enabled and "Startup profile saved" or "Startup profile cleared"
@@ -2961,9 +3190,49 @@ function Window:BuildConfigSection(target, opts)
     return group
 end
 
+function Window:_stepDialog(dt)
+    local d = self.DialogMotion
+    if not d then return end
+    d.Age += dt
+    local shown = d.Closing and d.Start * (1 - ease(d.Age / 0.14)) or ease(d.Age / 0.18)
+    d.Shown = shown
+    if d.Closing and shown == 0 then
+        d.Cover:Destroy()
+        self.DialogMotion = nil
+        return
+    end
+    local t = self.Theme
+    local surface = popcolor(t)
+    local fit = math.min(self.DPI / 100, self.Viewport.X / 406, self.Viewport.Y / (d.Height + 16))
+    d.Cover.BackgroundTransparency = 1 - 0.5 * shown
+    d.Scale.Scale = fit * (0.97 + 0.03 * shown)
+    d.Card.Position = UDim2.new(0.5, 0, 0.5, 8 * (1 - shown))
+    d.Card.GroupTransparency = 1 - shown
+    d.Card.BackgroundColor3 = surface
+    d.Title.TextColor3 = t.text
+    d.Message.TextColor3 = d.Invalid and warningInk(surface) or t.text:Lerp(t.muted, 0.25)
+    if d.Input then
+        d.Focus = approach(d.Focus or 0, d.Focused and 1 or 0, 14, dt)
+        d.Input.TextColor3, d.Input.PlaceholderColor3 = t.text, t.muted
+        d.Input.BackgroundColor3 = t.panel:Lerp(t.accent, d.Focus * 0.065)
+    end
+    for i, action in ipairs(d.Actions) do
+        local hover = updateHover(action, not d.Closing, dt)
+        if i == 1 then
+            action.Gradient.Color = ColorSequence.new(light(t.accent, 0.16 + 0.1 * hover), light(t.accent, 0.08 * hover))
+            action.Text.TextColor3 = t.on_accent
+        else
+            action.Gui.BackgroundColor3 = fieldcolor(t, hover)
+            action.Text.TextColor3 = t.muted:Lerp(t.text, 0.55 + 0.45 * hover)
+        end
+    end
+end
+
 function Window:Dialog(title, message, onAccept, withInput)
-    if self.DialogGui then self.DialogGui:Destroy() end
+    if self.DialogMotion then self.DialogMotion.Cover:Destroy() end
     self:ClosePopups()
+    if self.Binding then self.Binding.Waiting = false; self.Binding = nil end
+    self.Drag = nil
     local options = type(withInput) == "table" and withInput or {Multiline = true}
     local cover = instance("TextButton", {
         Name = "Dialog", Text = "", AutoButtonColor = false,
@@ -2973,16 +3242,21 @@ function Window:Dialog(title, message, onAccept, withInput)
     self.DialogGui = cover
     local multiline = withInput and options.Multiline
     local y = multiline and 250 or withInput and 132 or 100
-    local box = frame(cover, "Card", 0, 0, 390, y + 48, popcolor(self.Theme), 3)
-    instance("UIScale", {Scale = math.min(1, self.Viewport.X / 406, self.Viewport.Y / (y + 64))}, box)
-    box.AnchorPoint = V(0.5, 0.5)
-    box.Position = UDim2.fromScale(0.5, 0.5)
-    box.ZIndex = 501
+    local box = instance("CanvasGroup", {
+        Name = "Card", Size = U(390, y + 48), AnchorPoint = V(0.5, 0.5),
+        BackgroundColor3 = popcolor(self.Theme), GroupTransparency = 1, BorderSizePixel = 0, ZIndex = 501,
+    }, cover)
+    radius(box, 3)
+    local scale = instance("UIScale", {Scale = 1}, box)
     local ti = text(box, "Title", title, 16, 8, 358, 32, 20, 600)
     ti.ZIndex = 502
     local msg = text(box, "Message", message, 16, 44, 358, 40, 15)
     msg.TextWrapped = true
+    msg.TextTruncate = Enum.TextTruncate.AtEnd
     msg.ZIndex = 502
+    local d = {Age = 0, Shown = 0, Cover = cover, Card = box, Height = y + 48,
+        Scale = scale, Title = ti, Message = msg, Actions = {}}
+    self.DialogMotion = d
     local input
     if withInput then
         input = instance("TextBox", {
@@ -2995,6 +3269,9 @@ function Window:Dialog(title, message, onAccept, withInput)
             BorderSizePixel = 0, Position = U(16, 84), Size = U(358, y - 96), ZIndex = 502,
         }, box)
         radius(input, 3)
+        d.Input = input
+        connect(self, input.Focused, function() d.Focused = true end)
+        connect(self, input.FocusLost, function() d.Focused = false end)
         instance("UIPadding", {
             PaddingLeft = UDim.new(0, 8), PaddingRight = UDim.new(0, 8),
             PaddingTop = UDim.new(0, 6), PaddingBottom = UDim.new(0, 6),
@@ -3017,23 +3294,36 @@ function Window:Dialog(title, message, onAccept, withInput)
         tx.TextColor3 = i == 1 and self.Theme.on_accent or self.Theme.text
         tx.ZIndex = 503
         local hit = button(self, b, "Action", 0, 0, 175, 32, function()
+            if d.Closing or d.Busy or self.DialogMotion ~= d then return end
             local value = input and input.Text
             if i == 1 and onAccept then
+                d.Busy = true
                 local ok, result, detail = pcall(onAccept, value)
+                d.Busy = false
+                if self.Destroyed or self.DialogMotion ~= d then return end
                 if not ok or result == false then
-                    msg.TextColor3 = C(237, 129, 91)
-                    msg.TextTruncate = Enum.TextTruncate.AtEnd
+                    d.Invalid = true
                     msg.Text = tostring(ok and (detail or "Check the value and try again.") or result)
                     if input then input:CaptureFocus() end
                     return
                 end
             end
-            cover:Destroy()
-            if self.DialogGui == cover then self.DialogGui = nil end
+            if input then input:ReleaseFocus() end
+            d.Closing, d.Start, d.Age = true, d.Shown, 0
+            self.DialogGui = nil
+            cover.Interactable, cover.Modal = false, false
             if self.ProfileRefresh then self.ProfileRefresh() end
         end)
         hit.ZIndex = 504
+        local state = trackHover(self, hit)
+        state.Gui, state.Text = b, tx
+        if i == 1 then
+            b.BackgroundColor3 = Color3.new(1, 1, 1)
+            state.Gradient = gradient(b, light(self.Theme.accent, 0.16), self.Theme.accent)
+        end
+        d.Actions[i] = state
     end
+    self:_stepDialog(0)
     return self
 end
 
@@ -3157,6 +3447,7 @@ function Window:_update(dt)
     end
 
     local t = self.Theme
+    if self.DialogMotion then self:_stepDialog(dt) end
     self.OpenShown = approach(self.OpenShown, self.Open and 1 or 0, 12, dt)
     local reveal = ease(self.OpenShown)
     local effScale = (self.DPI / 100) * (0.97 + 0.03 * reveal)
@@ -3226,17 +3517,26 @@ function Window:_update(dt)
 
     self:_syncControls()
     local drawing = self.Open or self.Panel.Visible
+    if selected then selected:_stepLayout(dt, not drawing) end
     for _, group in ipairs(self.Groups) do
         if drawing and group.Gui.Visible and group.Tab.Gui.Visible then
             group.Gui.BackgroundColor3 = Color3.new(1, 1, 1)
             group.Gradient.Color = ColorSequence.new(light(t.group, 0.018), t.group)
             group.Header:Update(t, group.Width, t.group, group.Risky and 64 or 8, group.Arrow.Visible and 32 or 8)
-            group.Arrow.ImageColor3 = t.muted
-            if group.Collapsed then continue end
+            local hovering = group.OverHeader and group.CollapseHit.Visible and self.Open
+            group.HeaderHover = approach(group.HeaderHover, hovering and 1 or 0, 14, dt)
+            group.Arrow.ImageColor3 = t.muted:Lerp(t.accent, group.HeaderHover)
+            group.Header.Title.TextColor3 = group.Header.Title.TextColor3:Lerp(t.text, group.HeaderHover)
+            group.Header.Rule.BackgroundTransparency = 1 - group.Expansion
+            if group.Risky then styleBadge(group.Badge, t) end
+            if group.Collapsed then
+                group.ThumbShown, group.Thumb.BackgroundTransparency = 0, 1
+                continue
+            end
             group.Scroll = approach(group.Scroll, group.ScrollTarget, 14, dt)
-            group:Layout()
+            group.Content.Position = U(14, 12 - group.Scroll)
             local over = isvisible(group.Gui) and inside(group.Gui, mouse)
-            group.ThumbShown = approach(group.ThumbShown, over and group.MaxScroll > 0.5 and 1 or 0, 12, dt)
+            group.ThumbShown = approach(group.ThumbShown, over and group.MaxScroll > 0.5 and group.Expansion == 1 and 1 or 0, 12, dt)
             group.Thumb.BackgroundColor3 = t.muted
             group.Thumb.BackgroundTransparency = 1 - 0.72 * group.ThumbShown
             local track = math.max(1, group.Height - 44)
@@ -3249,7 +3549,7 @@ function Window:_update(dt)
         for _, c in ipairs(self.Order) do
             local parent = c.Parent
             local popup = parent.OwnerControl and parent.OwnerControl.ExtrasPopup or parent.Popup
-            if not c.Destroyed and c.Visible and not parent.Collapsed
+            if not c.Destroyed and c.Gui.Visible and (not parent.Collapsed or parent.View.Visible)
                 and (not parent.Tab or parent.Tab.Gui.Visible)
                 and (not popup or popup.Open or popup.Shown > 0.005) then
                 c:_update(dt)
