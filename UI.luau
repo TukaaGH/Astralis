@@ -1,8 +1,9 @@
 local THEME_DATA = {{["name"]="Dark",["backdrop"]={34,170,84},["panel"]={18,18,18},["panel_border"]={58,58,58},["surface"]={24,24,24},["group"]={26,26,26},["separator"]={46,46,46},["accent"]={180,174,255},["text"]={255,255,255},["muted"]={158,158,158},["hover"]={236,236,236},["on_accent"]={20,20,24},["icon"]={214,214,214},["icon_hover"]={255,255,255}},{["name"]="Light",["backdrop"]={214,218,226},["panel"]={246,247,249},["panel_border"]={186,190,200},["surface"]={255,255,255},["group"]={232,234,239},["separator"]={206,210,218},["accent"]={108,102,214},["text"]={28,28,34},["muted"]={108,112,126},["hover"]={48,48,58},["on_accent"]={255,255,255},["icon"]={72,76,90},["icon_hover"]={20,20,24}},{["name"]="Tokyo Night",["backdrop"]={26,27,38},["panel"]={36,40,59},["panel_border"]={65,72,104},["surface"]={31,35,53},["group"]={41,46,66},["separator"]={65,72,104},["accent"]={122,162,247},["text"]={192,202,245},["muted"]={122,136,176},["hover"]={220,226,250},["on_accent"]={26,27,38},["icon"]={169,177,214},["icon_hover"]={192,202,245}},{["name"]="Gamesense",["backdrop"]={10,12,10},["panel"]={12,12,12},["panel_border"]={46,78,40},["surface"]={16,18,16},["group"]={22,24,20},["separator"]={40,64,36},["accent"]={154,205,50},["text"]={230,232,226},["muted"]={150,160,140},["hover"]={236,240,220},["on_accent"]={16,20,10},["icon"]={198,208,186},["icon_hover"]={236,240,220}},{["name"]="Nord",["backdrop"]={46,52,64},["panel"]={59,66,82},["panel_border"]={76,86,106},["surface"]={67,76,94},["group"]={67,76,94},["separator"]={76,86,106},["accent"]={136,192,208},["text"]={236,239,244},["muted"]={176,186,200},["hover"]={236,239,244},["on_accent"]={46,52,64},["icon"]={216,222,232},["icon_hover"]={236,239,244}},{["name"]="Catppuccin",["backdrop"]={30,30,46},["panel"]={30,30,46},["panel_border"]={69,71,90},["surface"]={49,50,68},["group"]={36,39,58},["separator"]={69,71,90},["accent"]={203,166,247},["text"]={205,214,244},["muted"]={147,153,178},["hover"]={205,214,244},["on_accent"]={30,30,46},["icon"]={186,194,222},["icon_hover"]={205,214,244}},{["name"]="Dracula",["backdrop"]={40,42,54},["panel"]={40,42,54},["panel_border"]={68,71,90},["surface"]={47,50,64},["group"]={44,47,62},["separator"]={68,71,90},["accent"]={189,147,249},["text"]={248,248,242},["muted"]={150,154,176},["hover"]={248,248,242},["on_accent"]={40,42,54},["icon"]={210,212,224},["icon_hover"]={248,248,242}},{["name"]="Gruvbox",["backdrop"]={40,40,40},["panel"]={40,40,40},["panel_border"]={80,73,69},["surface"]={50,48,47},["group"]={60,56,54},["separator"]={80,73,69},["accent"]={250,189,47},["text"]={235,219,178},["muted"]={168,153,132},["hover"]={235,219,178},["on_accent"]={40,40,40},["icon"]={213,196,161},["icon_hover"]={235,219,178}},{["name"]="Rose Pine",["backdrop"]={25,23,36},["panel"]={25,23,36},["panel_border"]={56,52,82},["surface"]={31,29,46},["group"]={38,35,58},["separator"]={56,52,82},["accent"]={196,167,231},["text"]={224,222,244},["muted"]={110,106,134},["hover"]={224,222,244},["on_accent"]={25,23,36},["icon"]={168,164,196},["icon_hover"]={224,222,244}},{["name"]="One Dark",["backdrop"]={40,44,52},["panel"]={33,37,43},["panel_border"]={62,68,81},["surface"]={40,44,52},["group"]={47,52,63},["separator"]={62,68,81},["accent"]={97,175,239},["text"]={171,178,191},["muted"]={92,99,112},["hover"]={209,213,219},["on_accent"]={33,37,43},["icon"]={150,156,170},["icon_hover"]={220,223,228}},{["name"]="Solarized",["backdrop"]={0,43,54},["panel"]={0,43,54},["panel_border"]={88,110,117},["surface"]={7,54,66},["group"]={8,66,78},["separator"]={7,54,66},["accent"]={38,139,210},["text"]={147,161,161},["muted"]={88,110,117},["hover"]={238,232,213},["on_accent"]={0,43,54},["icon"]={131,148,150},["icon_hover"]={238,232,213}},{["name"]="Monokai",["backdrop"]={39,40,34},["panel"]={30,31,28},["panel_border"]={73,72,62},["surface"]={39,40,34},["group"]={49,50,44},["separator"]={73,72,62},["accent"]={166,226,46},["text"]={248,248,242},["muted"]={117,113,94},["hover"]={248,248,242},["on_accent"]={39,40,34},["icon"]={186,184,168},["icon_hover"]={248,248,242}},{["name"]="Ayu",["backdrop"]={11,14,20},["panel"]={15,19,26},["panel_border"]={35,40,49},["surface"]={19,23,32},["group"]={25,30,40},["separator"]={35,40,49},["accent"]={230,180,80},["text"]={191,189,182},["muted"]={100,105,114},["hover"]={230,225,210},["on_accent"]={15,19,26},["icon"]={140,145,155},["icon_hover"]={230,225,210}},{["name"]="Silk",["backdrop"]={16,18,28},["panel"]={20,22,32},["panel_border"]={48,52,72},["surface"]={26,28,40},["group"]={30,32,46},["separator"]={52,56,78},["accent"]={186,198,230},["text"]={236,238,246},["muted"]={140,148,170},["hover"]={236,238,246},["on_accent"]={16,18,28},["icon"]={176,182,204},["icon_hover"]={236,238,246}},{["name"]="Stars",["backdrop"]={6,8,18},["panel"]={8,10,22},["panel_border"]={32,36,64},["surface"]={12,14,28},["group"]={16,18,34},["separator"]={36,42,74},["accent"]={232,196,96},["text"]={236,232,214},["muted"]={140,136,110},["hover"]={236,232,214},["on_accent"]={8,10,18},["icon"]={186,178,140},["icon_hover"]={236,232,214}},{["name"]="Snow",["backdrop"]={14,18,26},["panel"]={16,20,28},["panel_border"]={48,58,74},["surface"]={22,28,38},["group"]={26,32,44},["separator"]={52,64,80},["accent"]={186,220,245},["text"]={236,242,248},["muted"]={140,156,176},["hover"]={236,242,248},["on_accent"]={16,22,30},["icon"]={176,190,210},["icon_hover"]={236,242,248}},{["name"]="Ocean",["backdrop"]={6,16,22},["panel"]={8,18,26},["panel_border"]={24,64,74},["surface"]={12,26,36},["group"]={14,32,42},["separator"]={28,70,80},["accent"]={64,210,196},["text"]={226,240,236},["muted"]={120,150,146},["hover"]={226,240,236},["on_accent"]={8,20,24},["icon"]={150,186,180},["icon_hover"]={226,240,236}},{["name"]="Rain",["backdrop"]={14,16,24},["panel"]={18,20,28},["panel_border"]={42,50,66},["surface"]={22,26,36},["group"]={26,30,40},["separator"]={48,56,72},["accent"]={148,176,206},["text"]={226,230,238},["muted"]={130,140,156},["hover"]={226,230,238},["on_accent"]={16,18,26},["icon"]={160,170,188},["icon_hover"]={226,230,238}},{["name"]="Aurora",["backdrop"]={8,12,16},["panel"]={10,14,20},["panel_border"]={28,48,44},["surface"]={14,20,26},["group"]={16,24,30},["separator"]={32,52,48},["accent"]={110,230,168},["text"]={226,240,232},["muted"]={120,150,136},["hover"]={226,240,232},["on_accent"]={10,16,18},["icon"]={150,190,170},["icon_hover"]={226,240,232}},{["name"]="Clouds",["backdrop"]={24,26,32},["panel"]={28,30,38},["panel_border"]={56,60,74},["surface"]={34,36,46},["group"]={38,40,50},["separator"]={60,64,78},["accent"]={214,218,232},["text"]={236,238,244},["muted"]={150,154,170},["hover"]={236,238,244},["on_accent"]={26,28,36},["icon"]={180,184,200},["icon_hover"]={236,238,244}},{["name"]="Nebula",["backdrop"]={14,8,22},["panel"]={18,10,26},["panel_border"]={52,28,68},["surface"]={24,14,34},["group"]={28,16,40},["separator"]={58,34,76},["accent"]={220,110,196},["text"]={240,226,238},["muted"]={150,120,150},["hover"]={240,226,238},["on_accent"]={16,10,22},["icon"]={190,150,180},["icon_hover"]={240,226,238}},{["name"]="Prism",["backdrop"]={12,10,22},["panel"]={16,14,26},["panel_border"]={46,40,72},["surface"]={20,18,34},["group"]={24,20,40},["separator"]={52,44,78},["accent"]={168,140,255},["text"]={232,228,246},["muted"]={140,132,170},["hover"]={232,228,246},["on_accent"]={14,12,24},["icon"]={176,168,210},["icon_hover"]={232,228,246}},{["name"]="Fireflies",["backdrop"]={12,14,8},["panel"]={16,18,10},["panel_border"]={46,52,24},["surface"]={20,24,12},["group"]={24,28,14},["separator"]={52,60,28},["accent"]={214,220,96},["text"]={236,236,214},["muted"]={140,146,100},["hover"]={236,236,214},["on_accent"]={14,16,8},["icon"]={180,186,130},["icon_hover"]={236,236,214}},{["name"]="Eclipse",["backdrop"]={10,8,8},["panel"]={14,10,10},["panel_border"]={48,32,24},["surface"]={18,14,12},["group"]={22,16,14},["separator"]={56,36,26},["accent"]={240,168,80},["text"]={242,230,214},["muted"]={150,130,110},["hover"]={242,230,214},["on_accent"]={12,8,8},["icon"]={190,160,130},["icon_hover"]={242,230,214}},{["name"]="Apple",["backdrop"]={16,16,18},["panel"]={22,22,24},["panel_border"]={48,48,54},["surface"]={26,26,30},["group"]={30,30,34},["separator"]={54,54,62},["accent"]={150,196,255},["text"]={240,240,244},["muted"]={140,140,150},["hover"]={240,240,244},["on_accent"]={18,18,20},["icon"]={170,170,184},["icon_hover"]={240,240,244}},{["name"]="Samsung",["backdrop"]={8,12,18},["panel"]={12,16,22},["panel_border"]={28,52,72},["surface"]={16,22,30},["group"]={18,26,36},["separator"]={32,56,78},["accent"]={72,186,255},["text"]={226,238,246},["muted"]={120,146,166},["hover"]={226,238,246},["on_accent"]={10,14,20},["icon"]={140,176,200},["icon_hover"]={226,238,246}},{["name"]="Ember",["backdrop"]={16,10,8},["panel"]={20,12,10},["panel_border"]={64,34,24},["surface"]={26,16,12},["group"]={30,18,14},["separator"]={72,40,28},["accent"]={255,122,64},["text"]={246,230,216},["muted"]={160,130,110},["hover"]={246,230,216},["on_accent"]={18,10,8},["icon"]={200,160,130},["icon_hover"]={246,230,216}},{["name"]="Dusk",["backdrop"]={16,12,20},["panel"]={20,14,24},["panel_border"]={52,36,64},["surface"]={26,18,32},["group"]={30,22,38},["separator"]={58,42,72},["accent"]={240,150,186},["text"]={244,228,236},["muted"]={156,130,150},["hover"]={244,228,236},["on_accent"]={18,12,20},["icon"]={196,160,180},["icon_hover"]={244,228,236}}}
 
-local Holy = {Version = "1.1.1", Themes = {}, Windows = {}}
+local Holy = {Version = "1.1.1", Build = "1.1.1+20261214.2", Themes = {}, Windows = {}}
 local Window, Container, Control = {}, {}, {}
 Window.__index, Container.__index, Control.__index = Window, Container, Control
+local inputBeganConnection
 
 local E = (getgenv and getgenv()) or _G
 local clone = cloneref or clonereference or function(x) return x end
@@ -18,8 +19,20 @@ local GS = service("GuiService")
 
 local FONT_SCALE = 2478 / 2048
 local LOGO_ASPECT = 167 / 168
+-- New controls share the same typography, spacing and time-based motion.
+local GROUP_HEADER, GROUP_GAP, ROW_GAP = 36, 12, 8
+local GROUP_DURATION, PRESS_DURATION = 0.22, 0.14
+local TAB_DURATION, TAB_SIZE = 0.20, 18
+local COMPACT_WIDTH = 500
+local EXTRAS_WIDTH = 224
 local C, V, U = Color3.fromRGB, Vector2.new, UDim2.fromOffset
 local clamp, exp, round = math.clamp, math.exp, math.round
+local function finite(n) return type(n) == "number" and math.abs(n) < math.huge end
+local function viewport()
+    local camera = WS.CurrentCamera
+    local v = camera and clone(camera).ViewportSize
+    if v and v.X > 1 and v.Y > 1 then return v end
+end
 
 local function approach(v, t, s, dt)
     local n = v + (t - v) * (1 - exp(-s * dt))
@@ -57,6 +70,32 @@ for _, t in ipairs(THEME_DATA) do
     Holy.Themes[#Holy.Themes + 1] = a
 end
 
+-- Append in pairs so the numeric IDs of the original palettes remain stable.
+local firstNewTheme = #Holy.Themes + 1
+local function palette(name, panel, surface, group, separator, textColor, muted, accent, companion, onAccent)
+    local function rgb(hex)
+        return C(math.floor(hex / 65536), math.floor(hex / 256) % 256, hex % 256)
+    end
+    local base, rule, ink, hint = rgb(panel), rgb(separator), rgb(textColor), rgb(muted)
+    Holy.Themes[#Holy.Themes + 1] = {
+        name = name, panel = base, surface = rgb(surface), group = rgb(group), separator = rule,
+        text = ink, muted = hint, accent = rgb(accent), companion = rgb(companion), on_accent = rgb(onAccent),
+        backdrop = base:Lerp(rule, 0.18), panel_border = rule, hover = ink, icon = hint:Lerp(ink, 0.56), icon_hover = ink,
+    }
+end
+
+--                 Panel     Header    Card      Rule      Text      Muted     Accent    Detail    On accent
+palette("Night Tide", 0x0B1323, 0x101D34, 0x15243C, 0x2A405D, 0xEAF5FF, 0x9BAFCB, 0x63E2DA, 0x91A9FF, 0x072129)
+palette("Porcelain",  0xE8EFF9, 0xFBFDFF, 0xF8FBFF, 0xCEDCEE, 0x172744, 0x516582, 0x2757C8, 0x087D8F, 0xFFFFFF)
+palette("Cherry",     0x190F17, 0x24141F, 0x2D1B28, 0x503043, 0xFFF1F5, 0xC39CAC, 0xFF708D, 0xFFB588, 0x330B1E)
+palette("Peony",      0xF8EAF0, 0xFFF9FC, 0xFFFAFC, 0xE8CCD9, 0x402136, 0x80576B, 0xA42D63, 0x7354A1, 0xFFFFFF)
+palette("Evergreen",  0x0D1B19, 0x112522, 0x192E29, 0x324E43, 0xF2F7E9, 0xA3BCAD, 0xB6E8A2, 0xF1CB87, 0x112916)
+palette("Matcha",     0xE9EFE1, 0xFCFFF6, 0xF9FDF2, 0xCFDCC5, 0x243525, 0x546A50, 0x316747, 0x84611F, 0xFFFFFF)
+palette("Afterglow",  0x191529, 0x241D39, 0x2C2343, 0x4B3B67, 0xF6F0FF, 0xBBAACC, 0xC6A1FF, 0xFF9AAB, 0x251134)
+palette("Iris",       0xECEAF9, 0xFBFAFF, 0xFAF9FF, 0xDAD5F1, 0x292345, 0x635D82, 0x6643BE, 0x315FAD, 0xFFFFFF)
+palette("Espresso",   0x1C1512, 0x281E19, 0x322720, 0x524035, 0xFFF2DC, 0xC5AC98, 0xFFB875, 0xED9180, 0x341D10)
+palette("Sienna",     0xF3E9DD, 0xFFFCF5, 0xFFF9EF, 0xE3D2BB, 0x412C24, 0x795F50, 0xAA4227, 0x8D5C1C, 0xFFFFFF)
+
 local function decode(s)
     if crypt and crypt.base64decode then return crypt.base64decode(s) end
     if crypt and crypt.base64 and crypt.base64.decode then return crypt.base64.decode(s) end
@@ -74,6 +113,17 @@ local function decode(s)
         if d ~= 61 and d then chunks[#chunks + 1] = string.char(n % 256) end
     end
     return table.concat(chunks)
+end
+
+local function decodeAsset(value)
+    local encoded = value:gsub("%s", "")
+    local n = #encoded
+    assert(n > 0 and n % 4 ~= 1 and encoded:match("^[%w+/]+=?=?$")
+        and (n % 4 == 0 or encoded:sub(-1) ~= "="), "Invalid base64 asset")
+    if n % 4 ~= 0 then encoded ..= string.rep("=", 4 - n % 4) end
+    local ok, bytes = pcall(decode, encoded)
+    assert(ok and type(bytes) == "string" and #bytes > 0, "Invalid base64 asset")
+    return bytes
 end
 
 local function ensureAssetFolder(sub)
@@ -104,13 +154,31 @@ end
 
 local AssetCache = {}
 local CustomAssets = {}
-local CustomAssetNames = {}
 local CustomAssetCounter = 0
 
+local function assetKey(name)
+    return (string.lower(name):gsub("%.png$", ""))
+end
+
+local function assetFileExists(path)
+    if not isfile or #path > 1024 or path:find("%z") then return false end
+    local ok, exists = pcall(isfile, path)
+    return ok and exists == true
+end
+
+local function cacheBytes(path, bytes)
+    if readfile and assetFileExists(path) then
+        local ok, existing = pcall(readfile, path)
+        if ok and existing == bytes then return end
+    end
+    assert(writefile(path, bytes) ~= false, "Failed to cache " .. path)
+    if readfile then assert(readfile(path) == bytes, "Incomplete asset cache write for " .. path) end
+end
+
 local function sanitizeAssetFile(name)
-    local clean = tostring(name or "asset"):gsub("[^%w%-%._]", "_")
-    if clean == "" then clean = "asset" end
-    return clean
+    -- Preserve distinct names even when their punctuation cannot appear in filenames.
+    local clean = name:gsub("[^%w%-%._]", function(c) return string.format("%%%02X", string.byte(c)) end)
+    return "asset_" .. clean
 end
 
 local function fetchUrlBytes(url)
@@ -135,14 +203,16 @@ local function materializeAssetBytes(name, bytes, ext)
     assert(writefile and getcustomasset, "Holy UI needs executor writefile and getcustomasset for binary/URL/base64 assets")
     local folder = ensureAssetFolder("Custom")
     local safe = sanitizeAssetFile(name)
-    if not safe:match("%.[^%.]+$") then
-        safe = safe .. "." .. (ext or "png")
+    assert(type(bytes) == "string" and #bytes > 0, "Empty asset")
+    assert(type(ext) == "string" and #ext <= 16 and ext:match("^%w+$"), "Invalid asset extension")
+    if not safe:match("%.[%w]+$") then
+        safe ..= "." .. ext
     end
     local path = folder .. "/" .. safe
-    if not isfile or not isfile(path) or not readfile or readfile(path) ~= bytes then
-        writefile(path, bytes)
-    end
-    return getcustomasset(path)
+    cacheBytes(path, bytes)
+    local uri = getcustomasset(path)
+    assert(type(uri) == "string" and uri ~= "", "Could not load " .. path)
+    return uri
 end
 
 local function lookupBuiltinFile(name)
@@ -154,13 +224,8 @@ end
 
 local function lookupCustomAsset(name)
     if type(name) ~= "string" or name == "" then return nil end
-    if CustomAssets[name] then return CustomAssets[name] end
-    local lower = string.lower(name)
-    if CustomAssets[lower] then return CustomAssets[lower] end
-    local stem = lower:match("^(.+)%.[^%.]+$")
-    if stem and CustomAssets[stem] then return CustomAssets[stem] end
-    if CustomAssets[lower .. ".png"] then return CustomAssets[lower .. ".png"] end
-    return nil
+    local record = CustomAssets[assetKey(name)]
+    return record and record.Uri
 end
 
 local function loadBuiltinAsset(fileName)
@@ -170,11 +235,11 @@ local function loadBuiltinAsset(fileName)
     local folder = ensureAssetFolder()
     local path = folder .. "/" .. fileName
     local bytes = decode(BuiltinAssets[fileName])
-    if not isfile or not isfile(path) or not readfile or readfile(path) ~= bytes then
-        writefile(path, bytes)
-    end
-    AssetCache[fileName] = getcustomasset(path)
-    return AssetCache[fileName]
+    cacheBytes(path, bytes)
+    local uri = getcustomasset(path)
+    assert(type(uri) == "string" and uri ~= "", "Could not load " .. fileName)
+    AssetCache[fileName] = uri
+    return uri
 end
 
 local function getRegisteredAsset(name)
@@ -207,14 +272,14 @@ local function resolveSourceToUri(src, assetName, options)
         if writefile and getcustomasset then
             local body = fetchUrlBytes(src)
             if body then
-                local ext = options.Extension or src:match("%.([%a%d]+)%??[^/]*$") or "png"
+                local ext = options.Extension or src:match("^[^?#]+"):match("%.([%a%d]+)$") or "png"
                 CustomAssetCounter += 1
                 return materializeAssetBytes(assetName or ("UrlAsset_" .. CustomAssetCounter), body, ext)
             end
         end
         return src
     end
-    if isfile and isfile(src) and getcustomasset then
+    if getcustomasset and assetFileExists(src) then
         return getcustomasset(src)
     end
     if writefile and getcustomasset then
@@ -222,15 +287,14 @@ local function resolveSourceToUri(src, assetName, options)
         local ext = options.Extension or "png"
         local mime, dataUri = src:match("^data:([^;]+);base64,(.+)$")
         if dataUri then
-            bytes = decode(dataUri)
+            bytes = decodeAsset(dataUri)
             if mime and mime:find("jpeg", 1, true) then ext = "jpg"
             elseif mime and mime:find("webp", 1, true) then ext = "webp"
             elseif mime and mime:find("font", 1, true) then ext = "ttf" end
         elseif src:sub(1, 4) ~= "\137PNG" and src:sub(1, 2) ~= "\255\216" and src:sub(1, 4) ~= "RIFF" and src:sub(1, 4) ~= "\0\1\0\0" and src:sub(1, 4) ~= "OTTO" then
-            local ok, decoded = pcall(decode, src)
-            if ok and type(decoded) == "string" and #decoded > 8 then
-                bytes = decoded
-            end
+            local encoded = src:gsub("%s", "")
+            assert(#encoded >= 11 and not src:find("%."), "Unknown asset or missing file: " .. src:sub(1, 80))
+            bytes = decodeAsset(encoded)
         end
         CustomAssetCounter += 1
         return materializeAssetBytes(assetName or ("CustomAsset_" .. CustomAssetCounter), bytes, ext)
@@ -249,7 +313,7 @@ local function resolveIconSource(nameOrSource)
     end
     local registered = getRegisteredAsset(nameOrSource)
     if registered then return registered end
-    if nameOrSource:match("^rbxassetid://") or nameOrSource:match("^rbxasset://") or nameOrSource:match("^rbxthumb://") or nameOrSource:match("^https?://") or nameOrSource:match("^data:") or (isfile and isfile(nameOrSource)) then
+    if nameOrSource:match("^rbxassetid://") or nameOrSource:match("^rbxasset://") or nameOrSource:match("^rbxthumb://") or nameOrSource:match("^https?://") or nameOrSource:match("^data:") or assetFileExists(nameOrSource) then
         return resolveSourceToUri(nameOrSource)
     end
     return asset(nameOrSource)
@@ -259,14 +323,7 @@ function Holy:CreateAsset(name, source, options)
     assert(type(name) == "string" and name ~= "", "CreateAsset requires a non-empty asset name")
     assert(type(source) == "string" and source ~= "", "CreateAsset requires a non-empty asset source")
     local uri = resolveSourceToUri(source, name, options)
-    local lower = string.lower(name)
-    CustomAssets[name] = uri
-    CustomAssets[lower] = uri
-    local stem = lower:match("^(.+)%.[^%.]+$")
-    if stem then
-        CustomAssets[stem] = uri
-    end
-    CustomAssetNames[name] = uri
+    CustomAssets[assetKey(name)] = {Name = name, Uri = uri}
     return uri
 end
 Holy.RegisterAsset = Holy.CreateAsset
@@ -294,17 +351,9 @@ end
 
 function Holy:RemoveAsset(name)
     if type(name) ~= "string" or name == "" then return false end
-    local lower = string.lower(name)
-    local removed = CustomAssets[name] ~= nil or CustomAssets[lower] ~= nil
-    CustomAssets[name] = nil
-    CustomAssets[lower] = nil
-    local stem = lower:match("^(.+)%.[^%.]+$")
-    if stem then CustomAssets[stem] = nil end
-    for k in pairs(CustomAssetNames) do
-        if k == name or string.lower(k) == lower then
-            CustomAssetNames[k] = nil
-        end
-    end
+    local key = assetKey(name)
+    local removed = CustomAssets[key] ~= nil
+    CustomAssets[key] = nil
     return removed
 end
 
@@ -312,16 +361,17 @@ function Holy:ListAssets()
     local builtin, custom, all, seen = {}, {}, {}, {}
     for fileName in pairs(BuiltinAssets) do
         local display = fileName:match("^(.+)%.png$") or fileName
-        if not seen[display] then
-            seen[display] = true
+        if not seen[assetKey(display)] then
+            seen[assetKey(display)] = true
             builtin[#builtin + 1] = display
             all[#all + 1] = display
         end
     end
-    for name in pairs(CustomAssetNames) do
+    for key, record in pairs(CustomAssets) do
+        local name = record.Name
         custom[#custom + 1] = name
-        if not seen[name] then
-            seen[name] = true
+        if not seen[key] then
+            seen[key] = true
             all[#all + 1] = name
         end
     end
@@ -351,16 +401,17 @@ end
 local FontCache
 local function fonts()
     if FontCache then return FontCache end
-    FontCache = {}
+    local loaded = {}
     for _, weight in ipairs({400, 600}) do
         local data = {
             name = "Holy Inter " .. weight,
             faces = {{name = "Regular", weight = weight, style = "normal", assetId = asset("Inter-" .. weight .. ".ttf")}},
         }
         local path = ensureAssetFolder() .. "/Inter-" .. weight .. ".json"
-        writefile(path, HTTP:JSONEncode(data))
-        FontCache[weight] = Font.new(getcustomasset(path), weight == 600 and Enum.FontWeight.SemiBold or Enum.FontWeight.Regular)
+        cacheBytes(path, HTTP:JSONEncode(data))
+        loaded[weight] = Font.new(getcustomasset(path), weight == 600 and Enum.FontWeight.SemiBold or Enum.FontWeight.Regular)
     end
+    FontCache = loaded
     return FontCache
 end
 
@@ -372,6 +423,9 @@ local function instance(class, props, parent)
 end
 
 local function radius(o, n) return instance("UICorner", {CornerRadius = UDim.new(0, n)}, o) end
+local function outline(parent)
+    return instance("UIStroke", {ApplyStrokeMode = Enum.ApplyStrokeMode.Border, Thickness = 1, Transparency = 1}, parent)
+end
 local function frame(parent, name, x, y, w, h, color, r)
     local o = instance("Frame", {
         Name = name,
@@ -423,10 +477,25 @@ local function size(o, x, y, w, h)
     o.Position = U(x, y)
     o.Size = U(math.max(0, w), math.max(0, h))
 end
-local function connect(window, sig, fn)
+-- Only service signals outlive the GUI. Instance signals disconnect on Destroy.
+local function connectService(window, sig, fn)
     local c = sig:Connect(fn)
     window.Connections[#window.Connections + 1] = c
     return c
+end
+local function acceptsInput(window, object)
+    if window.Destroyed then return false end
+    if window.DialogGui then
+        if not object:IsDescendantOf(window.DialogGui) then return false end
+    elseif not window.Open and not object:IsDescendantOf(window.ToastLayer) then
+        return false
+    end
+    local parent = object
+    while parent and parent ~= window.Gui do
+        if parent.Visible == false or parent.Interactable == false then return false end
+        parent = parent.Parent
+    end
+    return parent == window.Gui
 end
 local function button(window, parent, name, x, y, w, h, fn)
     local o = instance("TextButton", {
@@ -439,12 +508,18 @@ local function button(window, parent, name, x, y, w, h, fn)
         Size = U(w or 0, h or 0),
         Active = true,
     }, parent)
-    connect(window, o.Activated, function()
-        if not window.Destroyed and fn then fn() end
-    end)
+    if fn then
+        o.Activated:Connect(function(input)
+            if input and input == window.ScrolledTouch then
+                if not window.ScrolledTouchUntil or os.clock() <= window.ScrolledTouchUntil then return end
+                window.ScrolledTouch, window.ScrolledTouchUntil = nil, nil
+            end
+            if acceptsInput(window, o) then fn() end
+        end)
+    end
     return o
 end
-local function glow(parent, r, sigma)
+local function glow(parent, _radius, sigma)
     return instance("ImageLabel", {
         Name = "Shadow",
         BackgroundTransparency = 1,
@@ -485,13 +560,23 @@ local function inside(o, p)
     local a, b = guiPosition(o), o.AbsoluteSize
     return p.X >= a.X and p.Y >= a.Y and p.X < a.X + b.X and p.Y < a.Y + b.Y
 end
-local function isvisible(o)
-    local x = o
-    while x and typeof(x) == "Instance" and x:IsA("GuiObject") do
-        if not x.Visible then return false end
-        x = x.Parent
-    end
+local function primary(i)
+    return i.UserInputType == Enum.UserInputType.MouseButton1 or i.UserInputType == Enum.UserInputType.Touch
+end
+
+function Window:_beginDrag(i, hit, drag)
+    if not primary(i) or self.Drag or not acceptsInput(self, hit) then return false end
+    drag.Touch = i.UserInputType == Enum.UserInputType.Touch and i or nil
+    self.Drag, self.ScrollTouch = drag, nil
     return true
+end
+
+function Window:_stopEditing()
+    self.Drag, self.ScrollTouch = nil, nil
+    self.ScrolledTouch, self.ScrolledTouchUntil = nil, nil
+    if self.Binding then self.Binding.Waiting = false; self.Binding = nil end
+    local focus = UIS:GetFocusedTextBox()
+    if focus and focus:IsDescendantOf(self.Gui) then focus:ReleaseFocus(false) end
 end
 
 local KEY_NAMES = {
@@ -563,11 +648,14 @@ local function relativeLight(rgb)
     return 0.2126 * linear(rgb.R) + 0.7152 * linear(rgb.G) + 0.0722 * linear(rgb.B)
 end
 
+local function contrastRatio(a, b)
+    return (math.max(a, b) + 0.05) / (math.min(a, b) + 0.05)
+end
+
 local function readableInk(ink, surface)
     local bg = relativeLight(surface)
     local function contrast(fg)
-        local lum = relativeLight(fg)
-        return (math.max(lum, bg) + 0.05) / (math.min(lum, bg) + 0.05)
+        return contrastRatio(relativeLight(fg), bg)
     end
     if contrast(ink) >= 4.5 then return ink end
     local target = bg > 0.179 and Color3.new() or Color3.new(1, 1, 1)
@@ -579,10 +667,88 @@ local function readableInk(ink, surface)
     return ink:Lerp(target, hi)
 end
 
+local function readableFade(ink, surface, requested)
+    requested = clamp(requested, 0, 1)
+    if requested == 0 then return 0 end
+    local background = relativeLight(surface)
+    local function contrastAt(transparency)
+        local blended = surface:Lerp(ink, 1 - transparency)
+        return contrastRatio(relativeLight(blended), background)
+    end
+    if contrastAt(requested) >= 3 then return requested end
+    if contrastAt(0) < 3 then return 0 end
+    local lo, hi = 0, requested
+    for _ = 1, 8 do
+        local mid = (lo + hi) * 0.5
+        if contrastAt(mid) >= 3 then lo = mid else hi = mid end
+    end
+    return lo
+end
+
+local function dimText(object, surface, requested)
+    local color = object.ClassName == "TextBox" and object.Text == "" and object.PlaceholderColor3 or object.TextColor3
+    object.TextTransparency = readableFade(color, surface, requested)
+end
+
+local function styleTheme(t)
+    -- Resolve text once per palette. Keep the original accent on fills.
+    local group = luminance(t.group) > 0.5 and t.group or light(t.group, 0.018)
+    t.groupTextSurface = group
+    local surface = luminance(t.surface) > 0.5 and t.surface or light(t.surface, 0.03)
+    t.muted = readableInk(readableInk(t.muted, group), surface)
+    t.text = readableInk(readableInk(t.text, group), surface)
+    t.accentText = readableInk(readableInk(t.accent, group), surface)
+    t.panelAccent = readableInk(t.accent, fieldcolor(t, 1))
+    local accentLight = relativeLight(t.accent)
+    local lowContrast = contrastRatio(accentLight, relativeLight(surface)) < 3
+    t.tabEdgeFade = lowContrast and 0.2 or 1
+    t.tabAccent = lowContrast and t.text or readableInk(t.accent, surface)
+    t.tabHover = surface:Lerp(t.tabAccent, 0.095)
+    t.tabHoverText = readableInk(t.text, t.tabHover)
+    t.detail = readableInk(t.companion or t.accent, group)
+    t.trackAccent = readableInk(t.accent, t.separator)
+    t.fieldHint = readableInk(t.muted, fieldcolor(t, 1))
+    t.fieldText = readableInk(t.text, fieldcolor(t, 1))
+    local warning = warningInk(t.group)
+    t.badgeFill = t.group:Lerp(warning, 0.12)
+    t.badgeText = readableInk(warning, t.badgeFill)
+    t.warningText = readableInk(warning, popcolor(t))
+    t.conflictText = readableInk(warning, fieldcolor(t, 1))
+    t.popText = readableInk(t.text, popcolor(t))
+    t.popMuted = readableInk(t.muted, popcolor(t))
+    t.popEdge = popcolor(t):Lerp(t.popMuted, 0.38)
+    t.popHover = shift(t, popcolor(t), 0.06)
+    t.popSelected = popcolor(t):Lerp(t.tabAccent, 0.115)
+    t.optionText = readableInk(readableInk(t.popText, t.popHover), t.popSelected)
+    t.optionAccent = readableInk(readableInk(t.accent, t.popHover), t.popSelected)
+    t.tooltipText = readableInk(t.text, shift(t, popcolor(t), 0.05))
+    t.dialogMessage = readableInk(t.text:Lerp(t.muted, 0.25), popcolor(t))
+    local focusSurface = fieldcolor(t, 1):Lerp(t.accent, 0.12)
+    t.focusText = readableInk(t.text, focusSurface)
+    t.focusHint = readableInk(t.muted, focusSurface)
+    -- Reversing a palette's usual brightness calls for a full-contrast label.
+    if contrastRatio(relativeLight(t.on_accent), accentLight) < 4.5 then
+        t.on_accent = accentLight > 0.179 and Color3.new() or Color3.new(1, 1, 1)
+    end
+    t.accentLightText = relativeLight(t.on_accent) > accentLight
+    t.panelGradient = ColorSequence.new(light(t.surface, 0.03), t.surface)
+    t.groupGradient = ColorSequence.new(light(t.group, 0.018), t.group)
+    t.boxGradient = ColorSequence.new(light(t.panel, 0.07), t.panel)
+    t.toggleGradient = ColorSequence.new(t.accentLightText and dark(t.accent, 0.06) or light(t.accent, 0.08), t.accent)
+    t.sliderGradient = ColorSequence.new(t.companion or t.accent:Lerp(t.group, 0.32), t.accent)
+    t.dividerGradient = ColorSequence.new(t.accent)
+end
+
+local function primaryGradient(t, hover)
+    if t.accentLightText then
+        return ColorSequence.new(t.accent, dark(t.accent, 0.16 - 0.10 * hover))
+    end
+    return ColorSequence.new(light(t.accent, 0.16 + 0.1 * hover), light(t.accent, 0.08 * hover))
+end
+
 local function styleBadge(badge, theme)
-    local ink = warningInk(theme.group)
-    badge.TextColor3 = ink
-    badge.BackgroundColor3 = theme.group:Lerp(ink, 0.12)
+    badge.TextColor3 = theme.badgeText
+    badge.BackgroundColor3 = theme.badgeFill
 end
 
 local function riskBadge(parent, theme)
@@ -597,32 +763,61 @@ end
 
 local function relayout(c, animate)
     local p = c.Parent
-    if p.Tab then p.Tab:Layout(animate) else p:Layout() end
+    if p.Tab then p.Tab:Layout(animate) else p:Layout(animate) end
 end
 
 function Control:SetRisky(value)
     self.Risky = value ~= false
     if self.Risky and not self.Badge then self.Badge = riskBadge(self.Gui, self.Window.Theme) end
+    if self.Risky and not self.RiskMeasure and (self.Kind == "Toggle" or self.Kind == "ColorToggle" or self.Kind == "Label") then
+        -- Measure the full label independently of the space left by the badge.
+        self.RiskMeasure = text(self.Gui, "Measure", self.Kind == "Label" and self.Value or self.Label, 0, 0, 0, 0, 20)
+        self.RiskMeasure.Visible = false
+        self.RiskMeasure:GetPropertyChangedSignal("TextBounds"):Connect(function()
+            if self.Risky and not self.Destroyed and not self.Window.Destroyed then relayout(self) end
+        end)
+    end
     if self.Badge then self.Badge.Visible = self.Risky end
     relayout(self)
     return self
 end
 
-local function optionsFor(list)
-    assert(type(list) == "table", "Expected dropdown options")
+local function validColor(color)
+    return typeof(color) == "Color3" and finite(color.R) and finite(color.G) and finite(color.B)
+        and color.R >= 0 and color.R <= 1 and color.G >= 0 and color.G <= 1 and color.B >= 0 and color.B <= 1
+end
+
+local function denseArray(list, message)
+    assert(type(list) == "table", message)
+    local count = 0
+    for index in pairs(list) do
+        assert(finite(index) and index >= 1 and index % 1 == 0 and index <= #list, message)
+        count += 1
+    end
+    assert(count == #list, message)
+end
+
+local function optionsFor(list, overrides)
+    denseArray(list, "Dropdown options must be a dense array")
+    if overrides ~= nil then
+        assert(type(overrides) == "table", "Invalid option colors")
+        for key, color in pairs(overrides) do
+            assert(type(key) == "string" and validColor(color), "Invalid option color override")
+        end
+    end
     local values, labels, colors = {}, {}, {}
     for i, item in ipairs(list) do
         local record = type(item) == "table" and item or {Value = item}
         local key = record.Value
         assert(type(key) == "string" and not labels[key], "Expected a unique string value at option " .. i)
         assert(record.Label == nil or type(record.Label) == "string", "Invalid dropdown label")
-        assert(record.Color == nil or typeof(record.Color) == "Color3", "Invalid dropdown color")
+        assert(record.Color == nil or validColor(record.Color), "Invalid dropdown color")
         values[i], labels[key], colors[key] = key, record.Label or key, record.Color
     end
     return values, labels, colors
 end
 
-local function selection(values, labels, multi, value)
+local function selection(values, labels, multi, value, keepAvailable)
     if not multi then
         if value == nil then return values[1] end
         if type(value) == "number" then value = values[value] end
@@ -630,7 +825,10 @@ local function selection(values, labels, multi, value)
         return value
     end
     local result, seen = {}, {}
+    if type(value) == "table" then denseArray(value, "Multi selection must be a dense array") end
     for _, key in ipairs(type(value) == "table" and value or {value}) do
+        assert(type(key) == "string", "Expected a multi selection of strings")
+        if not keepAvailable then assert(labels[key], "Dropdown option is not in its option list") end
         if labels[key] and not seen[key] then
             seen[key] = true
             table.insert(result, key)
@@ -648,16 +846,39 @@ local function sameSelection(a, b)
     return true
 end
 
+local function copyValue(v)
+    return type(v) == "table" and table.clone(v) or v
+end
+
+local function sliderValue(value, min, max, step)
+    value = tonumber(value)
+    assert(finite(value), "Slider value must be finite")
+    if value <= min then return min end
+    if value >= max then return max end
+    if step == 0 then return value end
+    local n = min + round((value - min) / step) * step
+    return clamp(n, min, max)
+end
+
 local function matches(rule)
     if not rule then return true end
     local source = rule.Source
     if source.Destroyed then return false end
-    if type(rule.Test) == "function" then return rule.Test(source.Value, source) == true end
+    if type(rule.Test) == "function" then
+        local ok, result = pcall(rule.Test, copyValue(source.Value), source)
+        if not ok and result ~= rule.LastError then
+            rule.LastError = result
+            warn("[Holy UI condition] " .. tostring(result))
+        end
+        return ok and result == true
+    end
     return source.Value == rule.Test
 end
 
 function Control:_cancelInput()
     local w = self.Window
+    self.HoverTarget, self.DotsHoverTarget, self.SwatchHoverTarget, self.OverValue = 0, 0, 0, false
+    if self.ButtonDown then table.clear(self.ButtonDown); table.clear(self.ButtonHover) end
     if w.Drag and w.Drag.Control == self then w.Drag = nil end
     if w.Binding == self then w.Binding, self.Waiting = nil, false end
     if self.Popup then self.Popup:Close() end
@@ -699,12 +920,19 @@ function Control:_conditions()
 end
 
 local function setRule(c, field, source, test)
+    local old = c[field] and c[field].Source
     if source then
-        assert(source ~= c and source.Window == c.Window, "Condition needs another control in this window")
+        assert(source ~= c and getmetatable(source) == Control and source.Window == c.Window
+            and not source.Destroyed, "Condition needs another control in this window")
         if test == nil then test = true end
         c[field] = {Source = source, Test = test}
+        source.Dependents = source.Dependents or {}
+        source.Dependents[c] = true
     else
         c[field] = nil
+    end
+    if old and not (c.VisibilityRule and c.VisibilityRule.Source == old) and not (c.EnableRule and c.EnableRule.Source == old) then
+        old.Dependents[c] = nil
     end
     return c:_conditions()
 end
@@ -712,52 +940,93 @@ end
 function Control:VisibleWhen(source, test) return setRule(self, "VisibilityRule", source, test) end
 function Control:EnabledWhen(source, test) return setRule(self, "EnableRule", source, test) end
 
-function Window:_syncControls()
-    for _, c in ipairs(self.Order) do
-        if c.Flag and not sameSelection(c.Flag.Table[c.Flag.Key], c.Value) then
-            c:Set(c.Flag.Table[c.Flag.Key], true)
-        end
-        if c.Mirrored and c.Mirrored.Key ~= c.Value and not c.Waiting then c:Set(c.Mirrored.Key, true) end
-    end
-end
-
 function Control:Get()
     if self.Kind == "ColorToggle" then return self.Value, self.Color end
-    return self.Value
+    return copyValue(self.Value)
 end
 function Control:OnChanged(fn)
     assert(type(fn) == "function")
     self.Callbacks[#self.Callbacks + 1] = fn
     return self
 end
-function Control:_emit(silent)
-    self.Window.Flags[self.Id] = self.Value
-    if self.Flag then self.Flag.Table[self.Flag.Key] = self.Value end
-    for _, c in ipairs(self.Window.Order) do
-        if (c.VisibilityRule and c.VisibilityRule.Source == self) or (c.EnableRule and c.EnableRule.Source == self) then
-            c:_conditions()
+function Window:_queueSave()
+    if not self.Destroyed and not self.Applying and self.AutoSave and self.CurrentConfig then
+        self.SaveDue, self.SaveTarget = os.clock() + 0.3, self.CurrentConfig
+    end
+end
+
+function Control:_publish()
+    self.Window.Flags[self.Id] = copyValue(self.Value)
+    local f = self.Flag
+    if f and table.isfrozen(f.Table) then
+        -- A binding can become read-only after registration. Keep the last good UI value.
+        self.Flag = nil
+        if not self.Mirrored then self.Window.BoundControls[self] = nil end
+        return
+    end
+    if f then
+        f.Table[f.Key] = copyValue(self.Value)
+        if f.ColorKey then f.Table[f.ColorKey] = self.Color end
+    end
+end
+
+function Window:_syncControls()
+    for c in pairs(self.BoundControls) do
+        local f = c.Flag
+        if f and table.isfrozen(f.Table) then
+            c:_publish()
+            f = nil
         end
+        if f then
+            local value = f.Table[f.Key]
+            local color = f.ColorKey and f.Table[f.ColorKey]
+            if not sameSelection(value, c.Value) or (f.ColorKey and color ~= c.Color) then
+                if f.ColorKey then
+                    c:_setPair(value == true, validColor(color) and color or c.Color, true)
+                else
+                    local ok, err = pcall(c.Set, c, value, true)
+                    if not ok then warn("[Holy UI flag " .. c.Id .. "] " .. tostring(err)) end
+                end
+                if not sameSelection(f.Table[f.Key], c.Value) or (f.ColorKey and f.Table[f.ColorKey] ~= c.Color) then
+                    c:_publish()
+                end
+            end
+        end
+        if c.Mirrored and c.Mirrored.Key ~= c.Value and not c.Waiting then c:Set(c.Mirrored.Key, true) end
     end
-    if silent then return end
-    for _, fn in ipairs(self.Callbacks) do callback(self.Window, fn, self.Value, self.Color, self) end
-    for _, fn in ipairs(self.Window.ChangeCallbacks) do callback(self.Window, fn, self.Id, self.Value, self.Color, self) end
-    local w = self.Window
-    if not self.Transient and not w.Applying and w.AutoSave and w.CurrentConfig then
-        w.SaveDue, w.SaveTarget = os.clock() + 0.3, w.CurrentConfig
+end
+
+function Control:_notify()
+    local w, value, color = self.Window, self.Value, self.Color
+    if not self.Transient or self.Parent.IsTransient then w:_queueSave() end
+    for _, fn in ipairs(self.Callbacks) do callback(w, fn, copyValue(value), color, self) end
+    for _, fn in ipairs(w.ChangeCallbacks) do callback(w, fn, self.Id, copyValue(value), color, self) end
+end
+
+function Control:_emit(silent)
+    self:_publish()
+    if self.Window.Batch then
+        if not silent then self.Window.Batch[self] = true end
+        return
     end
+    if self.Dependents then
+        for c in pairs(self.Dependents) do c:_conditions() end
+    end
+    if not silent then self:_notify() end
 end
 function Control:GetColor() return self.Color end
 function Control:SetHotkey(k, mode) return self:BindHotkey(k, mode) end
+local function syncMirrors(window, slot)
+    for c in pairs(window.BoundControls) do
+        if c.Mirrored == slot and c.Value ~= slot.Key and not c.Destroyed then c:Set(slot.Key, true) end
+    end
+end
 function Control:Set(v, silent)
     assert(not self.Destroyed, "Destroyed control")
     if self.Kind == "Toggle" or self.Kind == "ColorToggle" then
         v = v == true
     elseif self.Kind == "Slider" then
-        v = tonumber(v)
-        assert(v and math.abs(v) < math.huge, "Slider value must be finite")
-        v = clamp(v, self.Min, self.Max)
-        v = self.Step > 0 and self.Min + round((v - self.Min) / self.Step) * self.Step or v
-        v = clamp(v, self.Min, self.Max)
+        v = sliderValue(v, self.Min, self.Max, self.Step)
     elseif self.Kind == "Dropdown" then
         v = selection(self.Options, self.OptionLabels, self.Multi, v)
     elseif self.Kind == "Keybind" then
@@ -766,23 +1035,40 @@ function Control:Set(v, silent)
         v = tostring(v or "")
     end
     local changed = not sameSelection(self.Value, v)
-    if not changed and self.Multi then return self end
-    if changed and self.Kind == "Keybind" then self:_release() end
+    if not changed and not self.Mirrored then return self end
+    if changed and self.Kind == "Keybind" then
+        self:_release()
+        if self.Destroyed then return self end
+    end
     self.Value = v
     if self.Kind == "TextField" and self.Input.Text ~= v then self.Input.Text = v end
-    if self.Mirrored then
-        if self.Mirrored.Control and self.Mirrored.Key ~= v then self.Mirrored.Control:_release() end
-        self.Mirrored.Key = v
+    if self.Kind == "Label" and self.RiskMeasure then self.RiskMeasure.Text = v end
+    if self.Mirrored and self.Mirrored.Key ~= v then
+        local slot = self.Mirrored
+        if slot.Control then slot.Control:_release() end
+        if self.Destroyed or self.Mirrored ~= slot or not slot.Control then return self end
+        slot.Key = v
+        syncMirrors(self.Window, slot)
     end
     if changed then self:_emit(silent) end
     return self
 end
-function Control:SetColor(color, silent)
-    assert(typeof(color) == "Color3")
-    self.Color = color
-    self.Hue, self.Sat, self.Brightness = color:ToHSV()
+function Control:_setPair(value, color, silent)
+    if self.Color == color and self.Value == value then return self end
+    if self.Color ~= color then
+        self.Color = color
+        local h, s, v = color:ToHSV()
+        if s > 0 then self.Hue = h end
+        if v > 0 then self.Sat = s end
+        self.Brightness = v
+    end
+    self.Value = value
     self:_emit(silent)
     return self
+end
+function Control:SetColor(color, silent)
+    assert(not self.Destroyed and self.Kind == "ColorToggle" and validColor(color), "Expected a valid toggle color")
+    return self:_setPair(self.Value, color, silent)
 end
 function Control:SetVisible(v)
     self.ManualVisible = v ~= false
@@ -792,39 +1078,83 @@ function Control:SetDisabled(v)
     self.ManualDisabled = v == true
     return self:_conditions()
 end
-function Control:BindFlag(t, k)
-    assert(type(t) == "table")
-    self.Flag = {Table = t, Key = k}
-    if t[k] ~= nil then self:Set(t[k], true) else t[k] = self.Value end
+function Control:BindFlag(t, k, colorKey)
+    assert(not self.Destroyed, "Destroyed control")
+    assert(type(t) == "table" and k ~= nil and not table.isfrozen(t), "Expected a writable flag table and key")
+    local previous = self.Flag
+    self.Flag = nil
+    if colorKey ~= nil then
+        if self.Kind ~= "ColorToggle" or not colorKey or colorKey == k or (t[colorKey] ~= nil and not validColor(t[colorKey])) then
+            self.Flag = previous
+            error("Expected a distinct color key and a valid toggle color", 2)
+        end
+        local enabled = t[k]
+        if enabled == nil then enabled = self.Value end
+        self:_setPair(enabled == true, t[colorKey] or self.Color, true)
+    elseif t[k] ~= nil then
+        local ok, err = pcall(self.Set, self, t[k], true)
+        if not ok then self.Flag = previous; error(err, 2) end
+    end
+    self.Flag = {Table = t, Key = k, ColorKey = colorKey}
+    self.Window.BoundControls[self] = true
+    self:_publish()
     return self
 end
 function Control:BindHotkey(k, mode)
+    assert(not self.Destroyed, "Destroyed control")
+    assert(self.Kind == "Toggle" or self.Kind == "ColorToggle", "Hotkeys require a toggle")
+    assert(not mode or mode == "Hold" or mode == "Toggle", "Invalid hotkey mode")
     if not self.Hotkey then
         self.Hotkey = {Control = self, Label = self.Label, Shown = 0, Mode = mode or "Toggle"}
         self.Window.Hotkeys[#self.Window.Hotkeys + 1] = self.Hotkey
     end
-    if self.Hotkey.Key ~= keystring(k) or (mode and mode ~= self.Hotkey.Mode) then self:_release() end
+    local changed = self.Hotkey.Key ~= keystring(k) or (mode and mode ~= self.Hotkey.Mode)
+    if changed then self:_release() end
+    if self.Destroyed then return self end
     self.Hotkey.Key = keystring(k)
     self.Hotkey.Mode = mode or self.Hotkey.Mode
     if not self.DefaultHotkey then
         self.DefaultHotkey = {Key = self.Hotkey.Key, Mode = self.Hotkey.Mode}
+    elseif changed and not self.Transient then
+        self.Window:_queueSave()
     end
+    if changed then syncMirrors(self.Window, self.Hotkey) end
     return self
 end
 function Control:Mirror(other)
-    self.Mirrored = other.Hotkey or other
-    assert(self.Mirrored, "Mirror needs a hotkey slot")
+    local slot = other.Hotkey or other
+    assert(not self.Destroyed and self.Kind == "Keybind" and slot.Control and slot.Control.Window == self.Window
+        and slot.Control.Hotkey == slot, "Mirror needs a hotkey slot in this window")
+    self:_release()
+    if self.Destroyed or not slot.Control then return self end
+    self.Mirrored = slot
+    self.Window.BoundControls[self] = true
+    self.DefaultValue = slot.Control.DefaultHotkey.Key
     self:Set(self.Mirrored.Key, true)
     return self
 end
+local function removeEmptyExtras(owner)
+    if not owner or owner.Destroyed or not owner.Extras or #owner.Extras.Controls ~= 0 then return false end
+    owner.ExtrasPopup:Destroy()
+    owner.DotsHolder:Destroy()
+    owner.DotsHit:Destroy()
+    owner.Extras, owner.ExtrasPopup, owner.Dots, owner.DotsHolder, owner.DotsHit = nil, nil, nil, nil, nil
+    owner.DotsHover, owner.DotsHoverTarget = 0, 0
+    relayout(owner)
+    return true
+end
 function Control:Destroy()
-    if self.Destroyed then return end
+    if self.Destroyed or self.Destroying then return end
+    self.Destroying = true
     self:_cancelInput()
     self:_release()
     self.Destroyed = true
-    for _, c in ipairs(self.Window.Order) do
-        if (c.VisibilityRule and c.VisibilityRule.Source == self) or (c.EnableRule and c.EnableRule.Source == self) then c:_conditions() end
+    if self.VisibilityRule then self.VisibilityRule.Source.Dependents[self] = nil end
+    if self.EnableRule then self.EnableRule.Source.Dependents[self] = nil end
+    if self.Dependents then
+        for c in pairs(self.Dependents) do c:_conditions() end
     end
+    self.Window.BoundControls[self] = nil
     self.Gui:Destroy()
     if self.Popup then self.Popup:Destroy() end
     if self.ExtrasPopup then self.ExtrasPopup:Destroy() end
@@ -833,19 +1163,55 @@ function Control:Destroy()
     end
     self.Window.Controls[self.Id] = nil
     self.Window.Flags[self.Id] = nil
-    if self.Hotkey then self.Hotkey.Control = nil end
+    if self.Hotkey then
+        local index = table.find(self.Window.Hotkeys, self.Hotkey)
+        if index then
+            table.remove(self.Window.Hotkeys, index)
+            local rows = self.Window.Huds.key_states.Rows
+            local row = rows[index] and table.remove(rows, index)
+            if row then row.Label:Destroy(); row.Key:Destroy() end
+        end
+        self.Hotkey.Control = nil
+        for c in pairs(self.Window.BoundControls) do
+            if c.Mirrored == self.Hotkey then
+                c.Mirrored, c.DefaultValue = nil, "None"
+                c:Set("None", true)
+                if not c.Flag then self.Window.BoundControls[c] = nil end
+            end
+        end
+    end
     for i, c in ipairs(self.Parent.Controls) do
         if c == self then table.remove(self.Parent.Controls, i); break end
     end
-    relayout(self)
+    local owner = self.Parent.OwnerControl
+    if not (owner and owner.Destroyed) and not removeEmptyExtras(owner) then relayout(self) end
 end
 function Control:SetOptions(options, value, silent)
-    assert(self.Kind == "Dropdown")
-    local values, labels, colors = optionsFor(options)
-    if value == nil and (self.Multi or labels[self.Value]) then value = self.Value end
-    local selected = selection(values, labels, self.Multi, value)
+    assert(not self.Destroyed and self.Kind == "Dropdown", "Expected a live dropdown")
+    local values, labels, colors = optionsFor(options, self.OptionColors)
+    local retain = value == nil
+    if retain and (self.Multi or labels[self.Value]) then value = self.Value end
+    local selected = selection(values, labels, self.Multi, value, retain)
+    local popup, rebuild = self.Popup, not sameSelection(self.Options, values)
+    if popup and not rebuild then
+        for _, key in ipairs(values) do
+            if self.OptionLabels[key] ~= labels[key] then rebuild = true; break end
+        end
+    end
     self.Options, self.OptionLabels, self.RecordColors = values, labels, colors
-    if self.Popup then self.Popup:Destroy(); self.Popup = nil end
+    if popup and rebuild then
+        local open, query, focused = popup.Open, popup.Search and popup.Search.Text, popup.Focused
+        popup:Destroy()
+        self.Popup = nil
+        if open then
+            self:_dropdown()
+            self.Popup.Shown = popup.Shown
+            if query and self.Popup.Search then
+                self.Popup.Search.Text = query
+                if focused then self.Popup.Search:CaptureFocus() end
+            end
+        end
+    end
     return self:Set(selected, silent)
 end
 
@@ -853,7 +1219,7 @@ function Control:Press(index: number?)
     assert(self.Kind == "ButtonRow")
     index = index or 1
     assert(self.Buttons[index])
-    if not self.Disabled and not self.Buttons[index].Disabled then
+    if not self.Destroyed and not self.Window.Destroyed and not self.Disabled and not self.Buttons[index].Disabled then
         self.Flash[index] = 1
         callback(self.Window, self.Handler, index, self.Labels[index], self)
     end
@@ -876,13 +1242,18 @@ function Window:SetTheme(value)
         end
     end
     assert(index and Holy.Themes[index], "Unknown theme")
+    if self.Theme and self.ThemeIndex ~= index then self:_queueSave() end
     self.ThemeIndex = index
     self.Theme = table.clone(Holy.Themes[index])
-    if self.Settings.override_accent then self.Theme.accent = self.Accent end
+    if self.Settings.override_accent then self.Theme.accent, self.Theme.companion = self.Accent, nil end
+    styleTheme(self.Theme)
+    self.Theme.primaryGradient = primaryGradient(self.Theme, 0)
+    self:_syncFooter()
     return self
 end
 function Window:SetAccent(color, enabled)
-    assert(typeof(color) == "Color3")
+    assert(validColor(color), "Invalid accent color")
+    if color ~= self.Accent or self.Settings.override_accent ~= (enabled ~= false) then self:_queueSave() end
     self.Accent = color
     self.Settings.override_accent = enabled ~= false
     return self:SetTheme(self.ThemeIndex)
@@ -898,10 +1269,10 @@ function Window:SetBrand(brand, accent)
 end
 function Window:SetLogo(source, aspect)
     self.LogoAsset = resolveImageSource(source)
-    if type(aspect) == "number" and aspect > 0.1 then self.LogoAspect = aspect end
+    if finite(aspect) and aspect > 0.1 then self.LogoAspect = aspect end
     if self.Logo then
         self.Logo.Image = self.LogoAsset
-        size(self.Logo, 16, 9, 30 * self.LogoAspect, 30)
+        self:_layoutTabs()
     end
     if self.Huds and self.Huds.watermark and self.Huds.watermark.Logo then
         self.Huds.watermark.Logo.Image = self.LogoAsset
@@ -912,16 +1283,16 @@ function Window:SetLogo(source, aspect)
     return self
 end
 function Window:SetScale(dpi, x, y)
-    self.DPI = clamp(tonumber(dpi) or self.DPI, 50, 150)
-    self.SizeX = clamp(tonumber(x) or self.SizeX, 50, 150)
-    self.SizeY = clamp(tonumber(y) or self.SizeY, 50, 150)
-    self.Scale.Scale = self.DPI / 100
-    if self.PopupScale then
-        self.PopupScale.Scale = self.DPI / 100
-        self.HudScale.Scale = self.DPI / 100
-        self.ToastScale.Scale = self.DPI / 100
+    local function percent(value, fallback)
+        local n = tonumber(value)
+        return finite(n) and clamp(n, 50, 150) or fallback
     end
+    local d, sx, sy = percent(dpi, self.DPI), percent(x, self.SizeX), percent(y, self.SizeY)
+    if self.DPI == d and self.SizeX == sx and self.SizeY == sy then return self end
+    self.DPI, self.SizeX, self.SizeY = d, sx, sy
     self:Layout()
+    self:_syncFooter()
+    self:_queueSave()
     return self
 end
 local function findShiftLockBoundKeys()
@@ -998,13 +1369,13 @@ function Window:_isPointerOverUI(p)
         return true
     end
     for _, pop in ipairs(self.Popups) do
-        if pop.Gui and pop.Gui.Visible and inside(pop.Gui, p) then
+        if pop.Open and pop.Gui and pop.Gui.Visible and inside(pop.Gui, p) then
             return true
         end
     end
     if self.Huds then
         for _, h in pairs(self.Huds) do
-            if h.Gui and h.Gui.Visible and (self.Open or self.Drag) and inside(h.Gui, p) then
+            if h.Gui and h.Gui.Visible and h.Gui.Interactable and (self.Open or self.Drag) and inside(h.Gui, p) then
                 return true
             end
         end
@@ -1021,7 +1392,7 @@ function Window:_bindInputSink()
     if not self._inputSinkAction then return end
     pcall(CAS.UnbindAction, CAS, self._inputSinkAction)
     pcall(function()
-        CAS:BindActionAtPriority(self._inputSinkAction, function(_, state, input)
+        CAS:BindActionAtPriority(self._inputSinkAction, function(_, state)
             if self.Destroyed then return Enum.ContextActionResult.Pass end
             if self.Binding and state == Enum.UserInputState.Begin then
                 return Enum.ContextActionResult.Sink
@@ -1036,23 +1407,27 @@ function Window:_bindInputSink()
 end
 
 function Window:SetMenuKey(key)
-    self.MenuKey = keystring(key)
+    local nextKey = keystring(key)
+    if self.MenuKey ~= nextKey then self:_queueSave() end
+    self.MenuKey = nextKey
+    if self.MenuControl and not self.MenuControl.Destroyed then self.MenuControl:Set(nextKey, true) end
     self:_syncShiftLockGuard()
     return self
 end
 function Window:SetVisible(v)
     self.Open = v ~= false
+    self.Panel.Interactable = self.Open and not self.DialogGui
+    self.Panel.Active = self.Open
+    self.HudLayer.Interactable = self.Open and not self.DialogGui
     if self.ModalSink then
         self.ModalSink.Modal = self.Open
         self.ModalSink.Visible = self.Open
     end
     if not self.Open then
+        self:_stopEditing()
         self:ClosePopups()
-        if self.Binding then self.Binding.Waiting = false; self.Binding = nil end
-        for _, c in pairs(self.Controls) do
-            if c.Kind == "TextField" then c.Input:ReleaseFocus() end
-            if c.Editor then c.Editor:ReleaseFocus() end
-        end
+        if self.DialogGui then self:_closeDialog() end
+        self.TooltipShown, self.TooltipTimer, self.TooltipIndex, self.Tooltip.Visible = 0, 0, nil, false
     end
     return self
 end
@@ -1062,19 +1437,29 @@ function Window:ClosePopups(except)
         if p ~= except then p:Close() end
     end
 end
-function Window:Destroy()
+function Window:_dispose(guiRemoving)
     if self.Destroyed then return end
     self.Destroyed = true
-    for _, c in ipairs(self.Order) do c:_release() end
+    self:_stopEditing()
+    for _, c in ipairs(table.clone(self.Order)) do c:_release() end
+    for _, c in ipairs(self.Order) do c.Destroyed = true end
     if self._shiftGuardAction then pcall(CAS.UnbindAction, CAS, self._shiftGuardAction) end
     if self._inputSinkAction then pcall(CAS.UnbindAction, CAS, self._inputSinkAction) end
     self:_restoreShiftLockKeys()
     for _, c in ipairs(self.Connections) do c:Disconnect() end
-    self.Gui:Destroy()
+    table.clear(self.Connections)
+    if not guiRemoving then self.Gui:Destroy() end
     for i, w in ipairs(Holy.Windows) do
         if w == self then table.remove(Holy.Windows, i); break end
     end
+    if #Holy.Windows == 0 and inputBeganConnection then
+        inputBeganConnection:Disconnect()
+        inputBeganConnection = nil
+    end
     if E.__AsterHolyWindow == self then E.__AsterHolyWindow = nil end
+end
+function Window:Destroy()
+    self:_dispose(false)
 end
 
 local Popup = {}
@@ -1098,11 +1483,18 @@ function Window:_popup(width, height, anchor, kind)
     p.Content = transparent(p.Surface, "Content", 0, 0, width, height)
     p.Content.ClipsDescendants = true
     p.Content.ZIndex = 2
+    -- A stroke on the outside of a CanvasGroup is clipped during the reveal.
+    local rim = transparent(p.Gui, "Border", 1, 1, 0, 0)
+    rim.Size, rim.ZIndex = UDim2.new(1, -2, 1, -2), 3
+    radius(rim, 3)
+    p.Edge = outline(rim)
+    p.Edge.Transparency = 0
     self.Popups[#self.Popups + 1] = p
     return p
 end
 function Popup:Show()
     local w = self.Window
+    if self.Destroyed or not w.Open or w.DialogGui then return self end
     self.Owner = nil
     for _, p in ipairs(w.Popups) do
         if p ~= self and self.Anchor:IsDescendantOf(p.Gui) then self.Owner = p; break end
@@ -1114,21 +1506,23 @@ function Popup:Show()
         if not keep[p] then p:Close() end
     end
     self.Open = true
+    if self.ThemeGrid then self.GridViewHeight = nil end
+    self.Gui.Active, self.Surface.Active = true, true
     self.Gui.Interactable = true
     self.Gui.Visible = true
     return self
 end
 function Popup:Close()
+    if not self.Open then return self end
     self.Open = false
+    self.Gui.Active, self.Surface.Active = false, false
     self.Gui.Interactable = false
+    local drag = self.Window.Drag
+    if drag and drag.Control and drag.Control.Popup == self then self.Window.Drag = nil end
     if self.Search then self.Search:ReleaseFocus() end
     local container = self.ExtrasContainer or self.Container
     if container then
-        for _, c in ipairs(container.Controls) do
-            if c.Editor then c.Editor:ReleaseFocus() end
-            if c.Input then c.Input:ReleaseFocus() end
-            if self.Window.Binding == c then self.Window.Binding, c.Waiting = nil, false end
-        end
+        for _, c in ipairs(container.Controls) do c:_cancelInput() end
     end
     for _, p in ipairs(self.Window.Popups) do
         if p.Owner == self then p:Close() end
@@ -1161,9 +1555,12 @@ function Popup:Update(dt)
     self.Shadow.Visible = self.Gui.Visible
     if not self.Gui.Visible then return end
     local w = self.Window
-    local scale = w.DPI / 100
+    local scale = w.DisplayScale
     local ap = guiPosition(self.Anchor)
     local az = self.Anchor.AbsoluteSize
+    if self.OptionScroll then self:_fitOptions(ap.Y) end
+    if self.ThemeGrid then self:_updateThemes(dt, ap.Y) end
+    if self.ExtrasContainer then self.ExtrasContainer:_stepExtras(dt) end
     local viewport = w.Viewport
     local x, y, above
     if self.Kind == "Bottom" then
@@ -1189,6 +1586,7 @@ function Popup:Update(dt)
     size(self.Surface, 0, 0, self.Width, self.Height)
     size(self.Content, 0, 0, self.Width, shownH)
     self.Surface.BackgroundColor3 = popcolor(w.Theme)
+    self.Edge.Color = w.Theme.popEdge
     self.Gui.GroupTransparency = 1 - ease(self.Shown)
     size(self.Shadow, x - 24, y - 21, self.Width + 48, shownH + 48)
     self.Shadow.ImageTransparency = 1 - 0.45 * ease(self.Shown)
@@ -1205,16 +1603,16 @@ local function header(window, parent, label, icon, width, height, opts)
     local textNudge = opts.TextNudge or 0
     local shiftX = opts.Shift or 0
     local kIcon = (small and 17 or 15) * math.max(0.5, iconScale)
-    local cap = small and 15 or 13
+    local cap = small and 15 or 14
     local weight = small and 400 or 600
     local textStr = sentenceCase(label)
     local title = text(parent, "Title", textStr, 0, 0, width, h, cap, weight)
-    local mark = image(parent, icon or "Folder", 0, (h - kIcon) * 0.5, kIcon, kIcon)
+    local mark = image(parent, icon or "Folder", 0, (h - kIcon) * 0.5, kIcon, kIcon, opts.IconUri)
     local rule = frame(parent, "Rule", pad, h - 0.5, width - pad * 2, 2, window.Theme.separator)
     local data = {Title = title, Icon = mark, Rule = rule}
     function data:Update(theme, w, surface, leftInset, rightInset)
         title.TextColor3 = small and theme.text or theme.muted:Lerp(theme.text, 0.25)
-        mark.ImageColor3 = theme.accent
+        mark.ImageColor3 = theme.detail
         local tw = title.TextBounds.X
         local iconX = pad
         local textX = iconX + kIcon + 8 + textNudge
@@ -1234,24 +1632,29 @@ local function header(window, parent, label, icon, width, height, opts)
         end
         size(mark, iconX, (h - kIcon) * 0.5, kIcon, kIcon)
         size(title, textX, 0, rightInset and w - textX - rightInset or math.max(tw + 4, w - textX), h)
-        size(rule, pad, h - 0.5, w - pad * 2, 2)
+        size(rule, pad, h - 1, w - pad * 2, 1)
         rule.BackgroundColor3 = (surface or theme.group):Lerp(theme.separator, 0.8)
     end
     return data
 end
 
 function Window:AddTab(name)
+    assert(not self.Destroyed, "Destroyed window")
+    assert(type(name) == "string", "Tab name must be a string")
     local tab = setmetatable({Window = self, Name = name, Index = #self.Tabs + 1, Groups = {}, Shown = 0}, Container)
     tab.Gui = instance("CanvasGroup", {
         Name = "Page_" .. name, BackgroundTransparency = 1, BorderSizePixel = 0,
         GroupTransparency = 1, Visible = false, Size = UDim2.fromScale(1, 1),
     }, self.PageLayer)
-    tab.ShadowLabel = text(self.Header, "TabShadow_" .. name, name, 0, 1, 60, 48, 20)
-    tab.ShadowLabel.ZIndex = 2
-    tab.ShadowLabel.TextTransparency = 1
-    tab.Label = text(self.Header, "Tab_" .. name, name, 0, 0, 60, 48, 20)
+    tab.HoverFill = frame(self.TabStrip, "TabHover", 0, 7, 60, 32, self.Theme.tabHover, 6)
+    tab.HoverFill.BackgroundTransparency = 1
+    tab.Label = text(self.TabStrip, "Tab_" .. name, name, 0, 0, 60, 46, TAB_SIZE)
+    tab.Label.TextTruncate, tab.Label.TextXAlignment = Enum.TextTruncate.AtEnd, Enum.TextXAlignment.Center
+    -- Reserve the heavier weight on every tab so selection never changes the strip width.
+    tab.Measure = text(self.TabStrip, "Measure", name, 0, 0, 0, 0, TAB_SIZE, 600)
+    tab.Measure.Visible = false
     tab.Label.ZIndex = 3
-    tab.Hit = button(self, self.Header, "Select_" .. name, 0, 0, 60, 48, function() self:SelectTab(tab.Index) end)
+    tab.Hit = button(self, self.TabStrip, "Select_" .. name, 0, 0, 60, 48, function() self:SelectTab(tab.Index) end)
     tab.Hit.ZIndex = 4
     tab.Hover = 0
     self.Tabs[#self.Tabs + 1] = tab
@@ -1267,18 +1670,22 @@ function Window:SelectTab(value)
             if t.Name == value then index = i; break end
         end
     end
-    assert(index and self.Tabs[index], "Unknown tab")
-    if self.ActiveTab ~= index then
-        if self.Binding then self.Binding.Waiting = false; self.Binding = nil end
-        for _, c in ipairs(self.Order) do
-            if c.Editor then c.Editor:ReleaseFocus() end
-            if c.Input then c.Input:ReleaseFocus() end
-        end
-    end
+    assert(index and self.Tabs[index] and (type(value) ~= "table" or self.Tabs[index] == value), "Unknown tab")
+    if self.ActiveTab == index and self.Tabs[index].Gui.Visible then self:_revealTab(); return self end
+    self:_stopEditing()
     self.ActiveTab = index
+    self.TabAge = 0
+    self:_queueSave()
+    local scroll = self.TabStrip.CanvasPosition.X
+    self:_revealTab()
+    -- Retain the indicator's screen position when revealing a distant tab.
+    local shiftX = self.TabStrip.CanvasPosition.X - scroll
+    self.TabFromLeft = self.PillLeft and self.PillLeft + shiftX
+    self.TabFromRight = self.PillRight and self.PillRight + shiftX
     self:ClosePopups()
     for i, t in ipairs(self.Tabs) do
         t.Gui.Visible = i == index
+        t.Label.FontFace = fonts()[i == index and 600 or 400]
         if i ~= index then t:_stepLayout(0, true) end
         if i == index then t.Shown = 0 end
     end
@@ -1303,6 +1710,8 @@ function Container:SetCollapsed(value)
     local initialized = self.Collapsed ~= nil
     self.Collapsed = collapsed
     if self.Collapsed then
+        if self.Window.Drag and self.Window.Drag.Group == self then self.Window.Drag = nil end
+        if self.Window.ScrollTouch and self.Window.ScrollTouch.Group == self then self.Window.ScrollTouch = nil end
         self.View.Interactable = false
         for _, c in ipairs(self.Controls) do c:_cancelInput() end
     end
@@ -1315,18 +1724,27 @@ function Container:ToggleCollapsed() return self:SetCollapsed(not self.Collapsed
 function Container:AddGroup(title, icon, column, opts)
     opts = opts or {}
     local w = self.Window
+    assert(not w.Destroyed and self.Groups, "Expected a live tab")
+    assert(type(title) == "string" and type(opts) == "table", "Expected a group title and optional settings")
     local g = setmetatable({
         Window = w, Tab = self, Title = title, Icon = icon or "Folder", Column = column or "Left",
         Controls = {}, Scroll = 0, ScrollTarget = 0, MaxScroll = 0, ThumbShown = 0, HeaderHover = 0,
     }, Container)
     self.Columns = self.Columns or {}
     assert(g.Column == "Left" or g.Column == "Right", "Invalid group column")
+    local iconUri = resolveIconSource(g.Icon)
     if not self.Columns[g.Column] then
         self.Columns[g.Column] = instance("ScrollingFrame", {
             Name = g.Column, BackgroundTransparency = 1, BorderSizePixel = 0, CanvasSize = U(0, 0),
             ScrollingDirection = Enum.ScrollingDirection.Y, ScrollBarThickness = 0,
             ElasticBehavior = Enum.ElasticBehavior.Never, ScrollingEnabled = false,
         }, self.Gui)
+        local columnView = self.Columns[g.Column]
+        columnView:GetPropertyChangedSignal("CanvasPosition"):Connect(function()
+            for _, popup in ipairs(w.Popups) do
+                if popup.Open and popup.Anchor:IsDescendantOf(columnView) then popup:Close() end
+            end
+        end)
     end
     local holder = self.Columns[g.Column]
     g.Gui = frame(holder, "Group_" .. title, 0, 0, 278, 200, w.Theme.group, 3)
@@ -1336,7 +1754,7 @@ function Container:AddGroup(title, icon, column, opts)
     g.Shadow.ZIndex = 1
     g.Shadow.ImageTransparency = 0.74
     g.Gradient = gradient(g.Gui, light(w.Theme.group, 0.018), w.Theme.group)
-    g.Header = header(w, g.Gui, title, g.Icon, 278, 36, {Centered = true, CenterOnText = true, Shift = 2})
+    g.Header = header(w, g.Gui, title, g.Icon, 278, 36, {Centered = true, CenterOnText = true, Shift = 2, IconUri = iconUri})
     g.View = transparent(g.Gui, "ContentView", 0, 36, 278, 164)
     g.View.Active = true
     g.View.ClipsDescendants = true
@@ -1348,17 +1766,14 @@ function Container:AddGroup(title, icon, column, opts)
     g.CollapseHit.ZIndex = 6
     g.CollapseHit.Visible = opts.Collapsible ~= false
     g.Arrow.Visible = g.CollapseHit.Visible
-    connect(w, g.CollapseHit.MouseEnter, function() g.OverHeader = true end)
-    connect(w, g.CollapseHit.MouseLeave, function() g.OverHeader = false end)
+    g.CollapseHit.MouseEnter:Connect(function() g.OverHeader = true end)
+    g.CollapseHit.MouseLeave:Connect(function() g.OverHeader = false end)
     g:SetRisky(opts.Risky == true)
     self.Groups[#self.Groups + 1] = g
     w.Groups[#w.Groups + 1] = g
     g:SetCollapsed(opts.Collapsed == true and opts.Collapsible ~= false)
     return g
 end
-
-local GROUP_HEADER, GROUP_GAP, ROW_GAP = 36, 12, 8
-local GROUP_DURATION = 0.22
 
 local function rowButtonsWidth(c)
     local space = c.Kind == "ColorToggle" and 66 or c.Kind == "Toggle" and 31 or 0
@@ -1367,8 +1782,8 @@ end
 
 local function reserveRisk(c, width)
     if not c.Risky then return 0 end
-    if c.Kind == "Toggle" or c.Kind == "ColorToggle" or c.Kind == "Label" then
-        c.InlineRisk = width - rowButtonsWidth(c) >= 148
+    if c.RiskMeasure then
+        c.InlineRisk = width - rowButtonsWidth(c) >= math.max(148, c.RiskMeasure.TextBounds.X + 54)
     else
         c.InlineRisk = false
     end
@@ -1423,12 +1838,13 @@ end
 
 -- Compute the complete column before interpolation, including the last open
 -- group's share of unused space. Every sibling moves on the same time curve.
-local function planColumn(tab, col, holder, width, space, animate)
+local function planColumn(tab, col, holder, width, space, animate, stacked)
     local groups, minimum, extra = {}, 0, 0
-    local cw = math.max(1, (width - 44) * 0.5)
-    size(holder, col == "Left" and 10 or width - cw - 22, 64, cw + 12, space)
+    local cw = stacked and width - 32 or (width - 44) * 0.5
+    size(holder, (stacked or col == "Left") and 10 or width - cw - 22, 64, cw + 12, space)
     for _, g in ipairs(tab.Groups) do
-        if g.Column ~= col then continue end
+        if not stacked and g.Column ~= col then continue end
+        if g.Gui.Parent ~= holder then g.Gui.Parent, g.Shadow.Parent = holder, holder end
         table.insert(groups, g)
         g.Width, g.MovingRows = cw, false
         g.RowHeight = measureRows(g, cw - 28, animate and not g.Collapsed)
@@ -1441,7 +1857,7 @@ local function planColumn(tab, col, holder, width, space, animate)
     end
     local gaps = math.max(0, #groups - 1) * GROUP_GAP
     local spare = math.max(0, space - gaps - minimum)
-    local fraction = minimum + gaps > space and 1 or math.min(1, spare / math.max(1, extra))
+    local fraction = (minimum + gaps > space or (stacked and #groups > 1)) and 1 or math.min(1, spare / math.max(1, extra))
     local moving = false
     for _, g in ipairs(groups) do
         local goal = g.Minimum + (g:NaturalHeight() - g.Minimum) * fraction
@@ -1496,92 +1912,194 @@ function Container:_stepLayout(dt, finish)
     if progress == 1 then self.InMotion = false end
 end
 
+function Container:_stepExtras(dt)
+    local popup = self.OwnerControl.ExtrasPopup
+    local width = self.Width - 20
+    local height = self.RowHeight
+    if self.MovingRows then
+        self.LayoutTime += dt
+        local progress = ease(self.LayoutTime / GROUP_DURATION)
+        height = placeRows(self, width, progress)
+        if progress == 1 then self.MovingRows = false end
+    end
+    local full = math.max(32, height + 20)
+    popup.Height = math.min(full, math.max(32, (self.Window.Viewport.Y - 16) / self.Window.DisplayScale))
+    size(self.Content, 10, 10, width, height)
+    size(self.ScrollView, 0, 0, self.Width, popup.Height)
+    self.ScrollView.CanvasSize = U(0, full)
+    self.ScrollView.ScrollingEnabled = full > popup.Height
+    self.ScrollView.ScrollBarImageColor3 = self.Window.Theme.muted
+    if self.ScrollView.CanvasPosition.Y > full - popup.Height then
+        self.ScrollView.CanvasPosition = V(0, full - popup.Height)
+    end
+end
+
 function Container:Layout(animate)
     if self.Tab then return self.Tab:Layout(animate) end
     if self.IsExtras then
         local width = self.Width - 20
-        self.RowHeight = measureRows(self, width, false)
-        placeRows(self, width, 1)
-        size(self.Content, 10, 10, width, self.RowHeight)
-        if self.OwnerControl then self.OwnerControl.ExtrasPopup.Height = math.max(32, self.RowHeight + 20) end
+        local popup = self.OwnerControl.ExtrasPopup
+        local moving = popup.Open and (animate or self.MovingRows)
+        self.MovingRows, self.LayoutTime = false, 0
+        self.RowHeight = measureRows(self, width, moving)
+        if not self.MovingRows then placeRows(self, width, 1) end
+        self:_stepExtras(0)
         return
     end
     if not self.Columns then return end
     local w = self.Window
     local moving = (animate or self.InMotion) and self.Gui.Visible and w.Open and w.OpenShown > 0.005
     self.LayoutTime, self.InMotion, self.LayoutColumns = 0, false, {}
+    local stacked = w.Width < COMPACT_WIDTH
+    local first = self.Columns.Left or self.Columns.Right
     for col, holder in pairs(self.Columns) do
-        local plan = planColumn(self, col, holder, w.Width, math.max(1, w.Height - 122), moving)
+        holder.Visible = not stacked or holder == first
+        if not holder.Visible then continue end
+        local plan = planColumn(self, col, holder, w.Width, w.Height - 122, moving, stacked)
         self.LayoutColumns[col] = plan
         if plan.Moving then self.InMotion = true end
         placeColumn(plan, plan.Moving and 0 or 1)
     end
 end
 
+function Window:_revealTab()
+    local tab = self.Tabs[self.ActiveTab]
+    if not tab or not tab.MarkX then return end
+    local strip, width = self.TabStrip, self.TabViewWidth
+    local x = strip.CanvasPosition.X
+    local left = tab.TabX
+    local right = left + tab.TabWidth
+    x = clamp(x, math.max(0, right - width), left)
+    if strip.ScrollingEnabled then
+        -- Keep the visible neighbors together and center the complete labels.
+        for _, item in ipairs(self.Tabs) do
+            if item.TabX >= x and item.TabX + item.TabWidth <= x + width then
+                left, right = math.min(left, item.TabX), math.max(right, item.TabX + item.TabWidth)
+            end
+        end
+        x = round((left + right - width) / 2)
+    end
+    strip.CanvasPosition = V(clamp(x, 0, math.max(0, strip.CanvasSize.X.Offset - width)), 0)
+end
+
 function Window:_layoutTabs()
+    local logoWidth = math.min(30 * self.LogoAspect, self.Width * 0.25)
+    local logoHeight = logoWidth / self.LogoAspect
+    size(self.Logo, 16, (48 - logoHeight) / 2, logoWidth, logoHeight)
+    -- CanvasPosition and UDim offsets must agree on whole layout pixels.
+    local start = math.max(60, round(32 + logoWidth))
+    local available = math.floor(self.Width) - start - 16
     local span = 0
     for _, t in ipairs(self.Tabs) do
-        local n = t.Label.TextBounds.X
+        local n = t.Measure.TextBounds.X
         if n < 1 then n = #t.Name * 10 end
         t.TextWidth = n
-        t.TabWidth = n + 18
-        span += t.TabWidth + 6
+        t.TabWidth = math.min(math.max(46, math.ceil(n) + 28), available)
+        span += t.TabWidth + 2
     end
-    span = math.max(0, span - 6)
-    local x = self.Width - 16 - span
+    span = math.max(0, span - 2)
+    local overflow = span > available
+    local pad = overflow and 24 or 0
+    local viewWidth = available - pad * 2
+    local single = overflow and viewWidth < 232
+    self.TabViewWidth = viewWidth
+    self.TabStrip.ClipsDescendants = overflow
+    self.TabStrip.ScrollingEnabled = overflow and not single
+    size(self.TabStrip, start + pad, 0, viewWidth, 48)
+    size(self.DragHit, 0, 0, overflow and start or self.Width - 16 - span, 48)
+    self.Pill.Visible, self.PillShadow.Visible, self.TabLine.Visible = #self.Tabs > 0, #self.Tabs > 0, #self.Tabs > 0
+    for i, arrow in ipairs(self.TabArrows) do
+        arrow.Hit.Visible, arrow.Icon.Visible = overflow, overflow
+        local ax = i == 1 and start or self.Width - 40
+        size(arrow.Hit, ax, 0, 24, 48)
+        size(arrow.Icon, ax + 5, 17, 14, 14)
+    end
+    local x = math.max(0, viewWidth - span)
+    local tail = 0
+    if overflow and not single then
+        local function endPadding(first, last, step)
+            local used = -2
+            for i = first, last, step do
+                local nextWidth = used + 2 + math.min(viewWidth, self.Tabs[i].TabWidth)
+                if nextWidth > viewWidth then break end
+                used = nextWidth
+            end
+            return math.floor((viewWidth - used) / 2)
+        end
+        x, tail = endPadding(1, #self.Tabs, 1), endPadding(#self.Tabs, 1, -1)
+    end
     for _, t in ipairs(self.Tabs) do
+        local natural = math.min(t.TabWidth, viewWidth)
+        t.TabX, t.TabWidth = x, single and viewWidth or natural
         size(t.Hit, x, 0, t.TabWidth, 48)
-        size(t.Label, round(x + (t.TabWidth - t.TextWidth) * 0.5), 0, t.TextWidth + 4, 48)
-        size(t.ShadowLabel, round(x + (t.TabWidth - t.TextWidth) * 0.5), 1, t.TextWidth + 4, 48)
-        t.MarkX = x + 2
-        t.MarkWidth = t.TextWidth + 14
-        x += t.TabWidth + 6
+        size(t.Label, x + 8, 0, t.TabWidth - 16, 46)
+        t.MarkX = x + (t.TabWidth - natural) * 0.5 + 2
+        t.MarkWidth = natural - 4
+        size(t.HoverFill, t.MarkX, 7, t.MarkWidth, 32)
+        x += t.TabWidth + 2
     end
+    self.TabStrip.CanvasSize = U(math.max(viewWidth, x - 2 + tail), 0)
+    self.TabFromLeft, self.TabFromRight = nil, nil
+    self:_revealTab()
 end
 
 function Window:Layout()
     local oldWidth = self.Width
-    self.Width = self.BaseWidth * self.SizeX / 100
-    self.Height = self.BaseHeight * self.SizeY / 100
+    local requested = self.DPI / 100
+    self.Width = math.max(300, math.min(self.BaseWidth * self.SizeX / 100, self.Viewport.X / requested))
+    self.Height = math.max(250, math.min(self.BaseHeight * self.SizeY / 100, self.Viewport.Y / requested))
+    local scale = math.min(requested, self.Viewport.X / self.Width, self.Viewport.Y / self.Height)
+    self.DisplayScale = scale
+    self.Scale.Scale, self.PopupScale.Scale, self.HudScale.Scale, self.ToastScale.Scale = scale, scale, scale, scale
     size(self.Panel, 0, 0, self.Width, self.Height)
     size(self.Header, 0, 0, self.Width, 48)
-    size(self.HeaderDivider, 0, 46.5, self.Width, 2)
+    size(self.HeaderDivider, 0, 47, self.Width, 1)
     size(self.Footer, 0, self.Height - 42, self.Width, 42)
     size(self.PageLayer, 0, 0, self.Width, self.Height)
     if not self.UserMoved then
-        self.Position = V((self.Viewport.X - self.Width * self.DPI / 100) * 0.5, (self.Viewport.Y - self.Height * self.DPI / 100) * 0.5)
+        self.Position = V((self.Viewport.X - self.Width * scale) * 0.5, (self.Viewport.Y - self.Height * scale) * 0.5)
     end
-    local scale = self.DPI / 100
     self.Position = V(clamp(self.Position.X, 0, math.max(0, self.Viewport.X - self.Width * scale)), clamp(self.Position.Y, 0, math.max(0, self.Viewport.Y - self.Height * scale)))
     self.Root.Position = U(self.Position.X, self.Position.Y)
-    self.Root.Size = U(self.Width * scale, self.Height * scale)
+    self.Root.Size = U(self.Width, self.Height)
     if self.PopupLayer then
-        size(self.PopupLayer, 0, 0, self.Viewport.X, self.Viewport.Y)
-        size(self.HudLayer, 0, 0, self.Viewport.X, self.Viewport.Y)
-        size(self.ToastLayer, 0, 0, self.Viewport.X, self.Viewport.Y)
+        for _, layer in ipairs({self.PopupLayer, self.HudLayer, self.ToastLayer}) do
+            size(layer, 0, 0, self.Viewport.X / scale, self.Viewport.Y / scale)
+        end
     end
     self:_layoutTabs()
     if self.Width ~= oldWidth then self.PillLeft, self.PillRight = nil, nil end
     for _, t in ipairs(self.Tabs) do t:Layout() end
-    local dragW = math.max(120, self.Tabs[1] and (self.Tabs[1].Hit.Position.X.Offset - 8) or 180)
-    size(self.DragHit, 0, 0, dragW, 48)
     for i, b in ipairs(self.FooterButtons) do
         size(b.Hit, 12 + (i - 1) * 38, 0, 30, 42)
         size(b.Icon, 16 + (i - 1) * 38, 10 + (i == 1 and 2 or 1), 22, 22)
     end
-    size(self.Greeting, 0, 0, self.Width - 16, 42)
+    size(self.Greeting, 128, 0, self.Width - 144, 42)
 end
 
 local function createcontrol(parent, kind, label, options)
     local w = parent.Window
+    assert(not w.Destroyed and parent.Controls and not (parent.OwnerControl and parent.OwnerControl.Destroyed), "Expected a live container")
     options = options or {}
+    assert(type(label) == "string", "Control label must be a string")
+    assert(options.Id == nil or (type(options.Id) == "string" and options.Id ~= ""), "Expected a non-empty control ID")
+    assert(options.Callback == nil or type(options.Callback) == "function", "Expected a control callback")
+    assert(options.Placeholder == nil or type(options.Placeholder) == "string", "Invalid placeholder")
+    assert(options.EmptyText == nil or type(options.EmptyText) == "string", "Invalid empty text")
     w.NextId += 1
     local prefix = parent.Tab and (parent.Tab.Name .. "/" .. parent.Title .. "/")
         or parent.OwnerControl and (parent.OwnerControl.Id .. "/extra/")
         or "control/"
-    local id = options.Id or (prefix .. (label or kind))
-    if w.Controls[id] then id = id .. "#" .. w.NextId end
-    local defaultVal = type(options.Value) == "table" and table.clone(options.Value) or options.Value
+    local base = options.Id or (prefix .. (label or kind))
+    local id = base
+    if w.Controls[id] then
+        id = base .. "#" .. w.NextId
+        while w.Controls[id] do
+            w.NextId += 1
+            id = base .. "#" .. w.NextId
+        end
+    end
+    local defaultVal = copyValue(options.Value)
     local c = setmetatable({
         Window = w, Parent = parent, Kind = kind, Id = id, Label = label or "",
         Value = options.Value, DefaultValue = defaultVal, Visible = true, Disabled = false, Height = 32,
@@ -1602,7 +2120,7 @@ local function createcontrol(parent, kind, label, options)
         if c.Disabled then return end
         if kind == "Toggle" or kind == "ColorToggle" then
             c:Set(not c.Value)
-            c.Pressing = true
+            c.PressAge = 0
             if not c.Transient or c.Parent.IsTransient then w:NotifyToggle(c.Label, c.Value) end
         elseif kind == "Dropdown" then
             c:_dropdown()
@@ -1618,13 +2136,13 @@ local function createcontrol(parent, kind, label, options)
             end
         end
     end)
-    connect(w, c.Hit.MouseEnter, function() c.HoverTarget = 1 end)
-    connect(w, c.Hit.MouseLeave, function() c.HoverTarget = 0 end)
+    c.Hit.MouseEnter:Connect(function() c.HoverTarget = 1 end)
+    c.Hit.MouseLeave:Connect(function() c.HoverTarget = 0 end)
     if options.Callback then c:OnChanged(options.Callback) end
     parent.Controls[#parent.Controls + 1] = c
     w.Controls[id] = c
     w.Order[#w.Order + 1] = c
-    w.Flags[id] = c.Value
+    c:_publish()
     if options.Risky then c:SetRisky(true) else relayout(c) end
     return c
 end
@@ -1635,6 +2153,7 @@ local function checkbox(c)
     c.BoxGlow.ImageColor3 = c.Window.Theme.accent
     c.Box = frame(c.Gui, "Box", 0, 3.5, 23, 23, c.Window.Theme.panel, 5)
     c.Box.ZIndex = 2
+    c.BoxEdge = outline(c.Box)
     c.BoxGradient = gradient(c.Box, light(c.Window.Theme.panel, 0.07), c.Window.Theme.panel)
     c.BoxShine = frame(c.Box, "BoxGloss", 2.76, 2.76, 17.48, 9.66, light(c.Window.Theme.panel, 0.55), 4)
     c.BoxShine.BackgroundTransparency = 0.84
@@ -1642,23 +2161,24 @@ local function checkbox(c)
     c.FillGradient = gradient(c.Fill, light(c.Window.Theme.accent, 0.07), c.Window.Theme.accent)
     c.Shine = frame(c.Fill, "Gloss", 2.76, 2.76, 17.48, 9.66, light(c.Window.Theme.accent, 0.55), 4)
     c.Shine.BackgroundTransparency = 0.58
+    c.Check = image(c.Fill, "Check", 3, 3, 17, 17)
+    c.Check.ZIndex, c.Check.Visible = 3, c.Value
     c.Knob = c.Value and 1 or 0
 end
 
 function Container:Toggle(label, value, callbackfn)
-    local o = type(value) == "table" and value or {Value = value == true, Callback = callbackfn}
+    local o = type(value) == "table" and table.clone(value) or {Value = value, Callback = callbackfn}
+    o.Value = o.Value == true
     local c = createcontrol(self, "Toggle", label, o)
-    c.Value = o.Value == true
-    c.DefaultValue = c.Value
     checkbox(c)
     return c
 end
 
 function Container:ColorToggle(label, enabled, color, callbackfn)
-    local o = type(enabled) == "table" and enabled or {Value = enabled == true, Color = color, Callback = callbackfn}
+    local o = type(enabled) == "table" and table.clone(enabled) or {Value = enabled, Color = color, Callback = callbackfn}
+    o.Value = o.Value == true
+    assert(o.Color == nil or validColor(o.Color), "Invalid toggle color")
     local c = createcontrol(self, "ColorToggle", label, o)
-    c.Value = o.Value == true
-    c.DefaultValue = c.Value
     c.Color = o.Color or C(112, 196, 92)
     c.DefaultColor = c.Color
     c.Hue, c.Sat, c.Brightness = c.Color:ToHSV()
@@ -1675,8 +2195,8 @@ function Container:ColorToggle(label, enabled, color, callbackfn)
         if not c.Disabled then c:_colorpopup() end
     end)
     c.SwatchHit.ZIndex = 3
-    connect(c.Window, c.SwatchHit.MouseEnter, function() c.SwatchHoverTarget = 1 end)
-    connect(c.Window, c.SwatchHit.MouseLeave, function() c.SwatchHoverTarget = 0 end)
+    c.SwatchHit.MouseEnter:Connect(function() c.SwatchHoverTarget = 1 end)
+    c.SwatchHit.MouseLeave:Connect(function() c.SwatchHoverTarget = 0 end)
     return c
 end
 
@@ -1685,34 +2205,35 @@ local function sliderText(value)
 end
 
 function Container:Slider(label, value, min, max, callbackfn)
-    local o = type(value) == "table" and value or {Value = value or 0, Min = min or 0, Max = max or 100, Callback = callbackfn}
+    local o = type(value) == "table" and table.clone(value) or {Value = value, Min = min, Max = max, Callback = callbackfn}
     o.Min = o.Min or 0
     o.Max = o.Max or 100
-    assert(o.Max > o.Min, "Slider range must increase")
-    assert(type(o.Step or 0) == "number" and (o.Step or 0) >= 0 and (o.Step or 0) < math.huge, "Invalid slider step")
-    o.Value = clamp(o.Value or o.Min, o.Min, o.Max)
-    if (o.Step or 0) > 0 then o.Value = clamp(o.Min + round((o.Value - o.Min) / o.Step) * o.Step, o.Min, o.Max) end
+    assert(finite(o.Min) and finite(o.Max) and o.Max > o.Min and finite(o.Max - o.Min), "Slider range must be finite and increase")
+    o.Step = o.Step or 0
+    assert(finite(o.Step) and (o.Step == 0 or (o.Step > 0 and finite((o.Max - o.Min) / o.Step))), "Invalid slider step")
+    o.Value = sliderValue(o.Value or o.Min, o.Min, o.Max, o.Step)
     local c = createcontrol(self, "Slider", label, o)
     c.Shown = o.Value
-    c.LabelGui.Text = label .. " / "
     c.Editor = instance("TextBox", {
         Name = "Value", Text = sliderText(c.Value), ClearTextOnFocus = false,
-        TextXAlignment = Enum.TextXAlignment.Left, TextSize = 20 * FONT_SCALE, FontFace = fonts()[400],
+        TextXAlignment = Enum.TextXAlignment.Right, TextSize = 16 * FONT_SCALE, FontFace = fonts()[600],
         TextColor3 = c.Window.Theme.text, BackgroundTransparency = 1, BorderSizePixel = 0,
         Size = U(80, 24), ZIndex = 4,
     }, c.Gui)
     c.ValueGui = c.Editor
     c.Editor.TextTruncate = Enum.TextTruncate.AtEnd
     radius(c.Editor, 3)
-    connect(c.Window, c.Editor.MouseEnter, function() c.OverValue = true end)
-    connect(c.Window, c.Editor.MouseLeave, function() c.OverValue = false end)
-    connect(c.Window, c.Editor.Focused, function()
+    c.EditorEdge = outline(c.Editor)
+    instance("UIPadding", {PaddingRight = UDim.new(0, 6)}, c.Editor)
+    c.Editor.MouseEnter:Connect(function() c.OverValue = true end)
+    c.Editor.MouseLeave:Connect(function() c.OverValue = false end)
+    c.Editor.Focused:Connect(function()
         c.Editing = true
         c.Editor.TextTruncate = Enum.TextTruncate.None
         c.Editor.Text = sliderText(c.Value)
         c.Editor.CursorPosition, c.Editor.SelectionStart = #c.Editor.Text + 1, 1
     end)
-    connect(c.Window, c.Editor.FocusLost, function(enter)
+    c.Editor.FocusLost:Connect(function(enter)
         c.Editing = false
         c.Editor.TextTruncate = Enum.TextTruncate.AtEnd
         if enter and not c.Disabled then
@@ -1731,11 +2252,14 @@ function Container:Slider(label, value, min, max, callbackfn)
     c.FillGlow.ImageColor3 = c.Window.Theme.accent
     c.Track = frame(c.Gui, "Track", 0, 24, c.Width or 250, 8, c.Window.Theme.separator, 4)
     c.Track.ZIndex = 2
+    c.Hit.ZIndex = 4
     c.Fill = frame(c.Track, "Fill", 0, 0, 1, 8, c.Window.Theme.accent, 4)
     c.FillGradient = gradient(c.Fill, c.Window.Theme.accent:Lerp(c.Window.Theme.group, 0.4), c.Window.Theme.accent, false)
-    connect(c.Window, c.Hit.InputBegan, function(i)
-        if not c.Disabled and (i.UserInputType == Enum.UserInputType.MouseButton1 or i.UserInputType == Enum.UserInputType.Touch) then
-            c.Window.Drag = {Kind = "Slider", Control = c, Touch = i.UserInputType == Enum.UserInputType.Touch and i or nil}
+    c.Thumb = frame(c.Track, "Handle", 0, -3, 12, 12, c.Window.Theme.trackAccent, 9)
+    c.Thumb.ZIndex = 2
+    c.ThumbCenter = frame(c.Thumb, "Center", 3, 3, 6, 6, c.Window.Theme.group, 5)
+    c.Hit.InputBegan:Connect(function(i)
+        if not c.Disabled and c.Window:_beginDrag(i, c.Hit, {Kind = "Slider", Control = c}) then
             c:_frompointer(inputPosition(i))
         end
     end)
@@ -1750,7 +2274,7 @@ end
 function Container:Dropdown(label, options, value, callbackfn)
     local o = (type(options) == "table" and options.Options) and options or {Options = options, Value = value, Callback = callbackfn}
     o = table.clone(o)
-    local values, labels, colors = optionsFor(o.Options or {})
+    local values, labels, colors = optionsFor(o.Options or {}, o.OptionColors)
     o.Options = values
     o.Value = selection(values, labels, o.Multi == true, o.Value)
     local c = createcontrol(self, "Dropdown", label, o)
@@ -1762,6 +2286,7 @@ function Container:Dropdown(label, options, value, callbackfn)
     c.Field = frame(c.Gui, "Field", 0, 2, 130, 28, c.Window.Theme.panel, 3)
     c.Field.ClipsDescendants = true
     c.Hit.ZIndex = 3
+    c.FieldEdge = outline(c.Field)
     c.FieldText = text(c.Field, "Selected", "", 10, 0, 100, 28, 20)
     c.FieldText.TextTruncate = Enum.TextTruncate.AtEnd
     c.Chevron = image(c.Field, "ChevronDown", 108, 6, 16, 16)
@@ -1769,9 +2294,10 @@ function Container:Dropdown(label, options, value, callbackfn)
 end
 
 function Container:TextField(label, placeholder, value, callbackfn)
-    local o = type(placeholder) == "table" and placeholder or {Placeholder = placeholder or "", Value = value or "", Callback = callbackfn}
-    o.Value = o.Value or ""
+    local o = type(placeholder) == "table" and table.clone(placeholder) or {Placeholder = placeholder or "", Value = value, Callback = callbackfn}
+    o.Value = tostring(o.Value or "")
     local c = createcontrol(self, "TextField", label, o)
+    c.FullField = o.FullField == true
     c.FieldGlow = glow(c.Gui, 3, 5)
     c.FieldGlow.ZIndex = 1
     c.FieldGlow.ImageColor3 = c.Window.Theme.accent
@@ -1779,6 +2305,7 @@ function Container:TextField(label, placeholder, value, callbackfn)
     c.Field = frame(c.Gui, "Field", 0, 2, 130, 28, c.Window.Theme.panel, 3)
     c.Field.ZIndex = 2
     c.Field.ClipsDescendants = true
+    c.FieldEdge = outline(c.Field)
     c.Input = instance("TextBox", {
         Name = "Input", Text = c.Value, PlaceholderText = o.Placeholder or "",
         ClearTextOnFocus = false, MultiLine = o.MultiLine == true, TextEditable = true,
@@ -1788,11 +2315,13 @@ function Container:TextField(label, placeholder, value, callbackfn)
         TextXAlignment = Enum.TextXAlignment.Left, TextYAlignment = Enum.TextYAlignment.Center,
     }, c.Field)
     c.Hit.Visible = false
-    connect(c.Window, c.Input:GetPropertyChangedSignal("Text"), function()
+    c.Input.MouseEnter:Connect(function() c.HoverTarget = 1 end)
+    c.Input.MouseLeave:Connect(function() c.HoverTarget = 0 end)
+    c.Input:GetPropertyChangedSignal("Text"):Connect(function()
         if c.Input.Text ~= c.Value then c.Value = c.Input.Text; c:_emit(false) end
     end)
-    connect(c.Window, c.Input.Focused, function() c.Focused = true end)
-    connect(c.Window, c.Input.FocusLost, function(enter)
+    c.Input.Focused:Connect(function() c.Focused = true end)
+    c.Input.FocusLost:Connect(function(enter)
         c.Focused = false
         if o.OnSubmit and enter then callback(c.Window, o.OnSubmit, c.Value, c) end
     end)
@@ -1800,7 +2329,7 @@ function Container:TextField(label, placeholder, value, callbackfn)
 end
 
 function Container:Keybind(label, key, callbackfn)
-    local o = type(key) == "table" and key or {Value = keystring(key), Callback = callbackfn}
+    local o = type(key) == "table" and table.clone(key) or {Value = keystring(key), Callback = callbackfn}
     o.Value = keystring(o.Value)
     local c = createcontrol(self, "Keybind", label, o)
     c.ChipWidth = 64
@@ -1812,6 +2341,7 @@ function Container:Keybind(label, key, callbackfn)
     c.ChipGlow.ImageTransparency = 1
     c.Field = frame(c.Gui, "Chip", 0, 3, 64, 26, c.Window.Theme.panel, 3)
     c.Field.ZIndex = 2
+    c.FieldEdge = outline(c.Field)
     c.ChipText = text(c.Field, "Key", Holy.KeyName(c.Value), 0, 0, 64, 26, 13, 600)
     c.ChipText.TextXAlignment = Enum.TextXAlignment.Center
     if o.Mode then c.Mode = o.Mode end
@@ -1819,13 +2349,18 @@ function Container:Keybind(label, key, callbackfn)
 end
 
 function Container:ButtonRow(labels, handler)
-    local o = type(labels) == "table" and labels.Labels and labels or {Labels = labels}
+    local o = type(labels) == "table" and labels.Labels and table.clone(labels) or {Labels = labels}
+    denseArray(o.Labels, "Button labels must be a dense array")
+    for _, label in ipairs(o.Labels) do assert(type(label) == "string", "Button label must be a string") end
+    local pressed = handler or o.Callback
+    assert(pressed == nil or type(pressed) == "function", "Expected a button handler")
+    o.Callback = nil
     local c = createcontrol(self, "ButtonRow", "", o)
     c.LabelGui.Visible = false
     c.Hit.Visible = false
-    c.Labels = o.Labels or {}
+    c.Labels = table.clone(o.Labels)
     c.Primary = o.Primary ~= false
-    c.Handler = handler or o.Callback
+    c.Handler = pressed
     c.Buttons = {}
     c.Flash = {}
     c.ButtonHover = {}
@@ -1846,10 +2381,10 @@ function Container:ButtonRow(labels, handler)
         gr.Enabled = c.Primary and i == 1
         local hit = button(c.Window, b, "Press", 0, 0, 100, 30, function() return c:Press(i) end)
         hit.ZIndex = 4
-        connect(c.Window, hit.MouseEnter, function() c.ButtonHover[i] = 1 end)
-        connect(c.Window, hit.MouseLeave, function() c.ButtonHover[i] = 0; c.ButtonDown[i] = false end)
-        connect(c.Window, hit.MouseButton1Down, function() c.ButtonDown[i] = true end)
-        connect(c.Window, hit.MouseButton1Up, function() c.ButtonDown[i] = false end)
+        hit.MouseEnter:Connect(function() c.ButtonHover[i] = 1 end)
+        hit.MouseLeave:Connect(function() c.ButtonHover[i] = 0; c.ButtonDown[i] = false end)
+        hit.MouseButton1Down:Connect(function() c.ButtonDown[i] = true end)
+        hit.MouseButton1Up:Connect(function() c.ButtonDown[i] = false end)
         c.Buttons[i] = {Gui = b, Flash = flash, Text = tx, Gradient = gr, Glow = gl, Hit = hit}
         c.Flash[i] = 0
     end
@@ -1866,20 +2401,38 @@ function Container:Separator()
 end
 
 function Control:AddExtra(kind, ...)
+    assert(self.Box and not self.Destroyed, "Extras require a toggle")
+    assert(Container[kind] and table.find({"Toggle", "ColorToggle", "Slider", "Dropdown", "TextField", "Keybind",
+        "Label", "ButtonRow", "Separator"}, kind), "Unknown extra control kind")
     if not self.Extras then
-        self.Extras = setmetatable({Window = self.Window, Controls = {}, IsExtras = true, IsTransient = self.Transient, OwnerControl = self, Width = 200}, Container)
-        self.ExtrasPopup = self.Window:_popup(200, 52, self.Box, "Below")
+        self.Extras = setmetatable({Window = self.Window, Controls = {}, IsExtras = true, IsTransient = self.Transient, OwnerControl = self, Width = EXTRAS_WIDTH}, Container)
+        self.ExtrasPopup = self.Window:_popup(EXTRAS_WIDTH, 52, self.Box, "Below")
         self.ExtrasPopup.ExtrasContainer = self.Extras
-        self.Extras.Content = transparent(self.ExtrasPopup.Content, "Extras", 10, 10, 180, 32)
+        self.Extras.ScrollView = instance("ScrollingFrame", {
+            Name = "ExtraScroll", BackgroundTransparency = 1, BorderSizePixel = 0, CanvasSize = U(0, 0),
+            ScrollingDirection = Enum.ScrollingDirection.Y, ScrollBarThickness = 3,
+            ElasticBehavior = Enum.ElasticBehavior.Never, ScrollingEnabled = false,
+        }, self.ExtrasPopup.Content)
+        self.Extras.ScrollView:GetPropertyChangedSignal("CanvasPosition"):Connect(function()
+            for _, child in ipairs(self.Window.Popups) do
+                if child.Owner == self.ExtrasPopup then child:Close() end
+            end
+        end)
+        self.Extras.Content = transparent(self.Extras.ScrollView, "Extras", 10, 10, EXTRAS_WIDTH - 20, 32)
         self.DotsHolder, self.Dots = makeDots(self.Gui)
         self.DotsHit = button(self.Window, self.Gui, "Extras", 0, 0, 24, 30, function()
             if not self.Disabled then self.ExtrasPopup:Toggle() end
         end)
-        connect(self.Window, self.DotsHit.MouseEnter, function() self.DotsHoverTarget = 1 end)
-        connect(self.Window, self.DotsHit.MouseLeave, function() self.DotsHoverTarget = 0 end)
+        self.DotsHit.ZIndex = 3
+        self.ExtrasPopup.Trigger = self.DotsHit
+        self.DotsHit.MouseEnter:Connect(function() self.DotsHoverTarget = 1 end)
+        self.DotsHit.MouseLeave:Connect(function() self.DotsHoverTarget = 0 end)
     end
-    local method = assert(self.Extras[kind], "Unknown extra control kind")
-    local c = method(self.Extras, ...)
+    local ok, c = pcall(Container[kind], self.Extras, ...)
+    if not ok then
+        removeEmptyExtras(self)
+        error(c, 2)
+    end
     self.Extras:Layout()
     if self.Risky then relayout(self) end
     return c
@@ -1889,32 +2442,44 @@ function Control:_filter(query)
     local p = self.Popup
     local needle = string.lower(query)
     local count = 0
+    table.clear(p.Filtered)
     for _, row in ipairs(p.Rows) do
         local match = string.find(row.Keywords, needle, 1, true) ~= nil
         row.Gui.Visible = match
         if not match then row.Over, row.Hover = false, 0 end
         if match then
-            row.Gui.Position = U(4, 4 + count * 26)
+            row.Gui.Position = U(4, count * 26)
             count += 1
+            p.Filtered[count] = row
         end
     end
     p.Empty.Visible = count == 0
     p.Matches = count
     p.OptionScroll.CanvasPosition = V(0, 0)
-    p.OptionScroll.CanvasSize = U(0, 8 + count * 26)
+    p.OptionScroll.CanvasSize = U(0, count * 26)
+    if p.IsThemeList then p.RevealOption = needle == "" end
     if p.All then p.All.Text = needle == "" and "Select all" or "Select results" end
 end
 
-local function trackHover(window, hit)
+local function trackHover(hit)
     local state = {Hover = 0}
-    connect(window, hit.MouseEnter, function() state.Over = true end)
-    connect(window, hit.MouseLeave, function() state.Over = false end)
+    hit.MouseEnter:Connect(function() state.Over = true end)
+    hit.MouseLeave:Connect(function() state.Over = false end)
     return state
 end
 
 local function updateHover(state, active, dt)
     state.Hover = approach(state.Hover, active and state.Over and 1 or 0, 14, dt)
     return state.Hover
+end
+
+local function paletteSample(parent, theme, x, y)
+    local sample = frame(parent, "Palette", x, y, 38, 18, theme.group, 4)
+    local border = outline(sample)
+    border.Color, border.Transparency = theme.muted, 0.48
+    local primaryChip = frame(sample, "Primary", 4, 4, 14, 10, theme.accent, 3)
+    local detailChip = frame(sample, "Detail", 21, 4, 13, 10, theme.companion or theme.muted, 3)
+    return {Gui = sample, Border = border, Primary = primaryChip, Detail = detailChip}
 end
 
 function Control:SelectAll(filtered)
@@ -1932,48 +2497,80 @@ function Control:ClearAll()
     return self:Set({})
 end
 
+local function optionSize(w, field, count, search, multi, anchorY)
+    local width = math.max(multi and 224 or 156, round(field.AbsoluteSize.X / w.DisplayScale))
+    local top, bottom = search and 38 or 0, multi and 38 or 0
+    -- Keep the field visible and avoid a partial final row on short screens.
+    local y = anchorY or guiPosition(field).Y
+    local side = math.max(y, w.Viewport.Y - y - field.AbsoluteSize.Y)
+    local space = (math.min(side, w.Viewport.Y) - 8) / w.DisplayScale - 6
+    local rows = clamp(math.floor((space - top - bottom - 8) / 26), 1, 8)
+    return math.min(width, math.max(150, (w.Viewport.X - 16) / w.DisplayScale)),
+        8 + math.min(math.max(1, count), rows) * 26 + top + bottom, top, bottom
+end
+
+function Popup:_fitOptions(anchorY)
+    local width, height, top, bottom = optionSize(self.Window, self.Anchor, #self.Rows, self.Search, self.All, anchorY)
+    if self.Width == width and self.Height == height and not self.RevealOption then return end
+    local resized = width ~= self.Width
+    self.Width, self.Height = width, height
+    if self.Search then size(self.Search, 8, 8, width - 16, 28) end
+    if self.All then
+        local half = (width - 24) / 2
+        size(self.All, 8, height - 34, half, 26)
+        size(self.Clear, 16 + half, height - 34, half, 26)
+    end
+    size(self.OptionScroll, 0, top + 4, width, height - top - bottom - 8)
+    if self.IsThemeList and self.Search.Text == "" then
+        local shown = (height - top - bottom - 8) / 26
+        local start = clamp(self.Window.ThemeIndex - 1 - math.floor(shown / 2), 0, math.max(0, self.Matches - shown))
+        self.OptionScroll.CanvasPosition = V(0, start * 26)
+        self.RevealOption = nil
+    end
+    if not resized then return end
+    size(self.Empty, 12, 0, width - 24, 26)
+    for _, row in ipairs(self.Rows) do
+        row.Gui.Size, row.Hit.Size = U(width - 8, 26), U(width - 8, 26)
+        row.Label.Size, row.Check.Position = U(width - (row.Sample and 88 or 42), 26), U(width - 30, 6)
+    end
+end
+
 function Control:_dropdown()
     local w = self.Window
     if self.Disabled then return end
-    local width = math.max(self.Multi and 224 or 156, self.Field.AbsoluteSize.X / (w.DPI / 100))
-    width = math.min(round(width), math.max(150, w.Viewport.X * 100 / w.DPI - 16))
-    if self.Popup and not self.Popup.Open and self.Popup.Width ~= width then
-        self.Popup:Destroy()
-        self.Popup = nil
-    end
     if not self.Popup then
         local n = #self.Options
         local search = self.Searchable == true or (self.Searchable == nil and n > 8)
-        local top = search and 38 or 0
-        local bottom = self.Multi and 38 or 0
-        local space = math.max(34, w.Viewport.Y * 100 / w.DPI - top - bottom - 16)
-        local height = math.min(8 + math.max(1, n) * 26, 216, space) + top + bottom
+        local width, height, top, bottom = optionSize(w, self.Field, n, search, self.Multi)
         local p = w:_popup(width, height, self.Field, "Below")
         self.Popup = p
+        p.IsThemeList = self.Palettes ~= nil
         if search then
             p.Search = instance("TextBox", {
-                Name = "Search", Text = "", PlaceholderText = "Search options", ClearTextOnFocus = false,
+                Name = "Search", Text = "", PlaceholderText = self.Palettes and "Search themes" or "Search options", ClearTextOnFocus = false,
                 Position = U(8, 8), Size = U(width - 16, 28), BorderSizePixel = 0,
                 FontFace = fonts()[400], TextSize = 16 * FONT_SCALE, TextXAlignment = Enum.TextXAlignment.Left,
                 BackgroundColor3 = w.Theme.panel, TextColor3 = w.Theme.text, PlaceholderColor3 = w.Theme.muted,
             }, p.Content)
             radius(p.Search, 3)
-            p.SearchHover = trackHover(w, p.Search)
-            connect(w, p.Search.Focused, function() p.Focused = true end)
-            connect(w, p.Search.FocusLost, function() p.Focused = false end)
+            p.SearchEdge = outline(p.Search)
+            p.SearchHover = trackHover(p.Search)
+            p.Search.Focused:Connect(function() p.Focused = true end)
+            p.Search.FocusLost:Connect(function() p.Focused = false end)
             instance("UIPadding", {PaddingLeft = UDim.new(0, 8)}, p.Search)
-            connect(w, p.Search:GetPropertyChangedSignal("Text"), function()
+            p.Search:GetPropertyChangedSignal("Text"):Connect(function()
                 if self.Popup == p then self:_filter(p.Search.Text) end
             end)
         end
         local scroll = instance("ScrollingFrame", {
             Name = "Options", BorderSizePixel = 0, BackgroundTransparency = 1,
-            Position = U(0, top), Size = U(width, height - top - bottom),
+            Position = U(0, top + 4), Size = U(width, height - top - bottom - 8),
             ScrollBarThickness = 3, ScrollBarImageColor3 = w.Theme.muted,
             ScrollingDirection = Enum.ScrollingDirection.Y, ElasticBehavior = Enum.ElasticBehavior.Never,
         }, p.Content)
-        p.OptionScroll, p.Rows = scroll, {}
-        p.Empty = text(scroll, "Empty", n == 0 and self.EmptyText or "No matches", 12, 4, width - 24, 26, 15)
+        p.OptionScroll, p.Rows, p.Filtered = scroll, {}, {}
+        if self.Multi then p.Marks = {} end
+        p.Empty = text(scroll, "Empty", n == 0 and self.EmptyText or "No matches", 12, 0, width - 24, 26, 15)
         if self.Multi then
             local half = (width - 24) / 2
             p.All = button(w, p.Content, "SelectAll", 8, height - 34, half, 26, function()
@@ -1988,7 +2585,7 @@ function Control:_dropdown()
                 b.TextTruncate = Enum.TextTruncate.AtEnd
                 radius(b, 3)
             end
-            p.AllHover, p.ClearHover = trackHover(w, p.All), trackHover(w, p.Clear)
+            p.AllHover, p.ClearHover = trackHover(p.All), trackHover(p.Clear)
             p.Clear.Text = "Clear all"
         end
         for i, opt in ipairs(self.Options) do
@@ -1997,6 +2594,7 @@ function Control:_dropdown()
             local label = text(row, "Text", self.OptionLabels[opt], 8, 0, width - 42, 26, 18)
             label.TextTruncate = Enum.TextTruncate.AtEnd
             local check = image(row, "Check", width - 30, 6, 14, 14)
+            check.Visible = false
             local hit = button(w, row, "Select", 0, 0, width - 8, 26, function()
                 if self.Disabled or not p.Open then return end
                 if self.Multi then
@@ -2010,23 +2608,30 @@ function Control:_dropdown()
                 end
                 callback(w, self.OnSelected, opt, self)
             end)
-            local data = trackHover(w, hit)
-            data.Gui, data.Label, data.Check, data.Option = row, label, check, opt
+            local data = trackHover(hit)
+            data.Gui, data.Label, data.Check, data.Option, data.Hit = row, label, check, opt, hit
+            if self.Palettes and self.Palettes[opt] then
+                data.Sample = paletteSample(row, self.Palettes[opt], 8, 4)
+                label.TextSize = 16 * FONT_SCALE
+                size(label, 54, 0, width - 88, 26)
+                hit.ZIndex = 3
+            end
             data.Keywords = string.lower(label.Text .. " " .. opt)
             p.Rows[i] = data
         end
         self:_filter("")
     end
     if not self.Popup.Open and self.Popup.Search then self.Popup.Search.Text = "" end
+    if self.Palettes and not self.Popup.Open then self.Popup.RevealOption = true end
     self.Popup:Toggle()
 end
 
 function Control:_colorpopup()
     if not self.Popup then
         local w = self.Window
-        local p = w:_popup(152, 146, self.Box, "Below")
+        local p = w:_popup(152, 146, self.Swatch, "Below")
         self.Popup = p
-        p.SV = frame(p.Content, "SaturationValue", 8, 8, 136, 108, Color3.fromHSV(self.Hue, 1, 1))
+        p.SV = frame(p.Content, "SaturationValue", 8, 8, 136, 108, Color3.new(1, 1, 1))
         p.White = gradient(p.SV, Color3.new(1, 1, 1), Color3.fromHSV(self.Hue, 1, 1), false)
         local black = frame(p.SV, "ValueShade", 0, 0, 136, 108, Color3.new())
         p.BlackGradient = instance("UIGradient", {Transparency = NumberSequence.new(1, 0), Rotation = 90}, black)
@@ -2040,13 +2645,12 @@ function Control:_colorpopup()
         local svhit = button(w, p.SV, "Choose", 0, 0, 136, 108)
         local huehit = button(w, p.Hue, "Choose", 0, 0, 136, 14)
         local function begin(kind, i)
-            if i.UserInputType == Enum.UserInputType.MouseButton1 or i.UserInputType == Enum.UserInputType.Touch then
-                w.Drag = {Kind = kind, Control = self, Touch = i.UserInputType == Enum.UserInputType.Touch and i or nil}
+            if p.Open and not self.Disabled and w:_beginDrag(i, p.Gui, {Kind = kind, Control = self}) then
                 self:_colorfrompointer(kind, inputPosition(i))
             end
         end
-        connect(w, svhit.InputBegan, function(i) begin("SV", i) end)
-        connect(w, huehit.InputBegan, function(i) begin("Hue", i) end)
+        svhit.InputBegan:Connect(function(i) begin("SV", i) end)
+        huehit.InputBegan:Connect(function(i) begin("Hue", i) end)
     end
     self.Popup:Toggle()
 end
@@ -2054,13 +2658,18 @@ end
 function Control:_colorfrompointer(kind, p)
     local r = kind == "SV" and self.Popup.SV or self.Popup.Hue
     local a, s = guiPosition(r), r.AbsoluteSize
+    if s.X <= 0 or s.Y <= 0 then return end
     if kind == "SV" then
         self.Sat = clamp((p.X - a.X) / s.X, 0, 1)
         self.Brightness = clamp(1 - (p.Y - a.Y) / s.Y, 0, 1)
     else
         self.Hue = clamp((p.X - a.X) / s.X, 0, 1)
     end
-    self:SetColor(Color3.fromHSV(self.Hue % 1, self.Sat, self.Brightness))
+    local color = Color3.fromHSV(self.Hue % 1, self.Sat, self.Brightness)
+    if self.Color ~= color then
+        self.Color = color
+        self:_emit(false)
+    end
 end
 
 function Control:_update(dt)
@@ -2069,8 +2678,6 @@ function Control:_update(dt)
     local width = self.Width or 250
     local kind = self.Kind
     self.Hover = approach(self.Hover, self.Disabled and 0 or self.HoverTarget or 0, 14, dt)
-    self.PressAmount = approach(self.PressAmount, self.Pressing and 1 or 0, 28, dt)
-    self.Pressing = false
     self.Dim = approach(self.Dim or 0, self.Disabled and 1 or 0, 14, dt)
     self.LabelGui.TextColor3 = t.text
     self.LabelGui.TextTransparency = self.Dim * 0.5
@@ -2087,6 +2694,12 @@ function Control:_update(dt)
     end
 
     if kind == "Toggle" or kind == "ColorToggle" then
+        if self.PressAge then
+            self.PressAge += dt
+            local fraction = math.min(1, self.PressAge / PRESS_DURATION)
+            self.PressAmount = 0.52 * math.sin(math.pi * ease(fraction))
+            if fraction == 1 then self.PressAge, self.PressAmount = nil, 0 end
+        end
         self.Knob = approach(self.Knob, self.Value and 1 or 0, 10, dt)
         local k = self.Knob
         self.LabelGui.TextColor3 = t.muted:Lerp(t.text, math.max(k, self.Hover))
@@ -2097,12 +2710,14 @@ function Control:_update(dt)
         local bx = width - 23 + (23 - shellSz) * 0.5
         local by = 3.5 + (23 - shellSz) * 0.5
         size(self.Box, bx, by, shellSz, shellSz)
+        self.BoxEdge.Color = t.muted:Lerp(t.accentText, self.Hover)
+        self.BoxEdge.Transparency = 1 - (0.36 + self.Hover * 0.55) * (1 - k) * (1 - self.Dim * 0.5)
         local off = fieldcolor(t, self.Hover)
         self.Box.BackgroundColor3 = Color3.new(1, 1, 1)
-        self.BoxGradient.Color = ColorSequence.new(light(off, 0.07), off)
+        self.BoxGradient.Color = self.Hover == 0 and t.boxGradient or ColorSequence.new(light(off, 0.07), off)
         local boxInset = math.max(1.5, shellSz * 0.12)
         size(self.BoxShine, boxInset, boxInset, math.max(0, shellSz - boxInset * 2), shellSz * 0.42)
-        self.BoxShine.BackgroundColor3 = light(off, 0.55)
+        self.BoxShine.BackgroundColor3 = light(off, 0.36)
         size(self.BoxGlow, bx - 14, by - 14, shellSz + 28, shellSz + 28)
         self.BoxGlow.ImageColor3 = t.accent
         self.BoxGlow.ImageTransparency = 1 - 0.34 * k
@@ -2110,11 +2725,17 @@ function Control:_update(dt)
         size(self.Fill, (shellSz - sz) * 0.5, (shellSz - sz) * 0.5, sz, sz)
         self.Fill.BackgroundColor3 = Color3.new(1, 1, 1)
         self.Fill.BackgroundTransparency = 1 - k
-        self.FillGradient.Color = ColorSequence.new(light(t.accent, 0.07), t.accent)
+        self.FillGradient.Color = t.toggleGradient
         local inset = math.max(1.5, sz * 0.12)
         size(self.Shine, inset, inset, math.max(0, sz - inset * 2), sz * 0.42)
         self.Shine.BackgroundColor3 = light(t.accent, 0.55)
-        self.Shine.BackgroundTransparency = 1 - 0.42 * k
+        self.Shine.BackgroundTransparency = 1 - 0.12 * k
+        local check = ease((k - 0.32) / 0.68)
+        self.Check.Visible = check > 0
+        self.Check.ImageColor3 = t.on_accent
+        self.Check.ImageTransparency = 1 - check * (1 - 0.25 * self.Dim)
+        local side = round(shellSz * 0.78 * check)
+        size(self.Check, (sz - side) * 0.5, (sz - side) * 0.5, side, side)
         if self.Dots then
             self.DotsHover = approach(self.DotsHover or 0, self.DotsHoverTarget or 0, 14, dt)
             local dotsX = (kind == "ColorToggle" and (width - 23 - 6 - 29.9) or (width - 23)) - 8 - 15.6
@@ -2130,15 +2751,20 @@ function Control:_update(dt)
             size(self.SwatchHit, sx, 3.5, 29.9, 23)
             local sc = light(self.Color, 0.1 * self.SwatchHover)
             self.Swatch.BackgroundColor3 = Color3.new(1, 1, 1)
-            self.SwatchGradient.Color = ColorSequence.new(light(sc, 0.07), sc)
+            if self.SwatchColor ~= sc then
+                self.SwatchColor = sc
+                self.SwatchGradient.Color = ColorSequence.new(light(sc, 0.07), sc)
+            end
             self.SwatchShine.BackgroundColor3 = light(sc, 0.55)
             size(self.SwatchGlow, sx - 8, 3.5 - 6, 29.9 + 16, 23 + 16)
             self.SwatchGlow.ImageColor3 = self.Color
             self.SwatchGlow.ImageTransparency = 1 - (0.25 + 0.2 * self.SwatchHover)
             if self.Popup and (self.Popup.Open or self.Popup.Shown > 0.005) then
                 local p = self.Popup
-                p.SV.BackgroundColor3 = Color3.fromHSV(self.Hue % 1, 1, 1)
-                p.White.Color = ColorSequence.new(Color3.new(1, 1, 1), p.SV.BackgroundColor3)
+                if p.LastHue ~= self.Hue then
+                    p.LastHue = self.Hue
+                    p.White.Color = ColorSequence.new(Color3.new(1, 1, 1), Color3.fromHSV(self.Hue % 1, 1, 1))
+                end
                 p.MarkInner.BackgroundColor3 = self.Color
                 size(p.SVMark, 8 + 136 * self.Sat - 6, 8 + 108 * (1 - self.Brightness) - 6, 12, 12)
                 size(p.HueMark, 8 + 136 * self.Hue - 2, 122, 4, 18)
@@ -2149,41 +2775,60 @@ function Control:_update(dt)
         self.Active = approach(self.Active, (dragging or self.Editing) and 1 or 0, 14, dt)
         local overValue = self.Editing or (self.OverValue and not self.Disabled)
         self.ValueHover = approach(self.ValueHover or 0, overValue and 1 or 0, 14, dt)
-        self.Shown = approach(self.Shown, self.Value, dragging and 26 or 12, dt)
-        size(self.LabelGui, 0, -4, width, 24)
-        self.LabelGui.Text = self.Label .. " / "
-        size(self.Hit, 0, 18, width, 14)
+        self.Shown = dragging and self.Value or approach(self.Shown, self.Value, 12, dt)
+        size(self.Hit, 0, 19, width, 16)
         if not self.Editing then self.ValueGui.Text = sliderText(self.Value) end
-        local labelWidth = math.min(self.LabelGui.TextBounds.X + 1, math.max(0, width - 65))
-        size(self.LabelGui, 0, -4, labelWidth, 24)
-        local valueWidth = math.min(width - labelWidth, math.max(56, self.ValueGui.TextBounds.X + 10))
-        size(self.ValueGui, labelWidth, -4, self.Editing and width - labelWidth or valueWidth, 24)
-        self.ValueGui.TextColor3 = t.text:Lerp(t.accent, math.max(self.Active, self.ValueHover * 0.72))
+        local valueWidth = math.min(width * 0.58, math.max(self.Editing and 84 or 42, self.Editor.TextBounds.X + 12))
+        size(self.LabelGui, 0, -3, width - valueWidth - 8, 23)
+        size(self.ValueGui, width - valueWidth, -2, valueWidth, 22)
+        self.ValueGui.TextColor3 = t.accentText:Lerp(t.panelAccent, self.ValueHover)
         self.ValueGui.TextTransparency = self.Dim * 0.5
         self.ValueGui.BackgroundColor3 = t.panel
         self.ValueGui.BackgroundTransparency = 1 - self.ValueHover * 0.85
-        size(self.Track, 0, 24, width, 8)
-        self.Track.BackgroundColor3 = t.separator:Lerp(shift(t, t.separator, 0.08), self.Hover)
+        self.EditorEdge.Color = t.panelAccent
+        self.EditorEdge.Transparency = 1 - math.max(self.ValueHover * 0.45, self.Editing and self.Active or 0)
+        size(self.Track, 0, 24, width, 6)
+        self.Track.BackgroundColor3 = t.separator:Lerp(shift(t, t.separator, 0.06), self.Hover)
         local frac = clamp((self.Shown - self.Min) / (self.Max - self.Min), 0, 1)
         local fw = width * frac
-        size(self.Fill, 0, 0, fw, 8)
+        size(self.Fill, 0, 0, fw, 6)
         self.Fill.Visible = frac > 0.002
         self.Fill.BackgroundColor3 = Color3.new(1, 1, 1)
-        self.FillGradient.Color = ColorSequence.new(t.accent:Lerp(t.group, 0.4), t.accent)
+        self.FillGradient.Color = t.sliderGradient
         self.FillGlow.Visible = frac > 0.002
-        size(self.FillGlow, -10, 24 - 9, fw + 20, 8 + 20)
+        size(self.FillGlow, -10, 24 - 9, fw + 20, 6 + 20)
         self.FillGlow.ImageColor3 = t.accent
-        self.FillGlow.ImageTransparency = 0.7 - 0.2 * self.Hover
+        self.FillGlow.ImageTransparency = 0.84 - 0.16 * math.max(self.Hover, self.Active)
+        local grip = math.max(self.Hover * 0.65, self.Active)
+        local r = round(5 + grip * 2)
+        self.Thumb.BackgroundColor3 = t.trackAccent
+        self.ThumbCenter.BackgroundColor3 = t.group
+        self.ThumbCenter.BackgroundTransparency = 0.22 * (1 - grip)
+        size(self.Thumb, clamp(round(fw), r, width - r) - r, 3 - r, r * 2, r * 2)
+        size(self.ThumbCenter, 3, 3, r * 2 - 6, r * 2 - 6)
     elseif kind == "Dropdown" or kind == "TextField" then
-        local fw = self.FullField and width or clamp(math.min(width * 0.52, width - self.LabelGui.TextBounds.X - 12), 96, math.max(96, width - 8))
+        local compact = not self.FullField and width < 240
+        local fieldSize = (compact and (width < 216 and 16 or 18) or 20) * FONT_SCALE
+        if not self.Palettes then
+            self.LabelGui.TextSize = fieldSize
+            if self.Input then self.Input.TextSize = fieldSize else self.FieldText.TextSize = fieldSize end
+        end
+        local fieldWidth = width * (compact and 0.70 or 0.52)
+        if kind == "Dropdown" then
+            fieldWidth = math.max(fieldWidth, math.min(width * 0.75, self.FieldText.TextBounds.X + 38))
+        end
+        local fw = self.FullField and width or clamp(math.min(fieldWidth, width - self.LabelGui.TextBounds.X - 12), 96, math.max(96, width - 8))
         size(self.Field, width - fw, (32 - 28) * 0.5, fw, 28)
         self.LabelGui.Visible = not self.FullField
         self.LabelGui.TextTruncate = Enum.TextTruncate.AtEnd
         size(self.LabelGui, 0, 0, width - fw - 10, 32)
         size(self.Hit, width - fw, 2, fw, 28)
         self.FocusShown = approach(self.FocusShown or 0, self.Focused and 1 or 0, 14, dt)
-        local emphasis = math.max(self.Hover, self.FocusShown, self.Popup and self.Popup.Shown or 0)
+        local focus = math.max(self.FocusShown, self.Popup and self.Popup.Shown or 0)
+        local emphasis = math.max(self.Hover, focus)
         self.Field.BackgroundColor3 = fieldcolor(t, emphasis)
+        self.FieldEdge.Color = t.muted:Lerp(t.panelAccent, focus)
+        self.FieldEdge.Transparency = 1 - math.max(0.19 + self.Hover * 0.26, focus * 0.95) * (1 - self.Dim * 0.65)
         if kind == "Dropdown" then
             local summary = self.OptionLabels[self.Value]
             if self.Multi then
@@ -2191,27 +2836,30 @@ function Control:_update(dt)
                 elseif #self.Value > 1 then summary = tostring(#self.Value) .. " selected" end
             end
             self.FieldText.Text = summary or (#self.Options == 0 and self.EmptyText or self.Placeholder)
-            size(self.FieldText, 10, 0, fw - 34, 28)
-            self.FieldText.TextColor3 = summary and t.text or t.muted
+            local offset = self.Palettes and 56 or 10
+            size(self.FieldText, offset, 0, fw - offset - 24, 28)
+            self.FieldText.TextColor3 = summary and t.fieldText or t.fieldHint
             self.FieldText.TextTransparency = self.Dim * 0.5
             self.Chevron.ImageTransparency = self.Dim * 0.5
             size(self.Chevron, fw - 22, 6, 16, 16)
             self.Chevron.Rotation = (self.Popup and self.Popup.Shown or 0) * 180
-            self.Chevron.ImageColor3 = t.muted:Lerp(t.text, emphasis)
+            self.Chevron.ImageColor3 = t.fieldHint:Lerp(t.panelAccent, emphasis)
             local p = self.Popup
             if p and (p.Open or p.Shown > 0.005) then
                 if p.Theme ~= t then
                     p.Theme = t
-                    p.OverColor = shift(t, popcolor(t), 0.06)
-                    p.SelectedInk = readableInk(t.accent, p.OverColor)
-                    p.ActionInk = readableInk(t.accent, fieldcolor(t, 1))
+                    p.OverColor = t.popHover
+                    p.SelectedInk = t.optionAccent
+                    p.ActionInk = t.panelAccent
                 end
                 p.OptionScroll.ScrollBarImageColor3 = t.muted
                 if p.Search then
                     local hover = updateHover(p.SearchHover, p.Open, dt)
                     p.Focus = approach(p.Focus or 0, p.Focused and 1 or 0, 14, dt)
-                    p.Search.TextColor3, p.Search.PlaceholderColor3 = t.text, t.muted
                     p.Search.BackgroundColor3 = fieldcolor(t, hover):Lerp(t.accent, p.Focus * 0.12)
+                    p.SearchEdge.Color = t.muted:Lerp(t.panelAccent, p.Focus)
+                    p.SearchEdge.Transparency = 1 - math.max(0.19 + hover * 0.26, p.Focus * 0.95)
+                    p.Search.TextColor3, p.Search.PlaceholderColor3 = t.focusText, t.focusHint
                 end
                 if p.All then
                     local canAdd, canClear = p.Matches > 0, #self.Value > 0
@@ -2222,32 +2870,42 @@ function Control:_update(dt)
                     p.All.TextColor3 = canAdd and p.ActionInk:Lerp(t.text, addHover * 0.35) or t.muted
                     p.Clear.TextColor3 = t.muted:Lerp(t.text, canClear and (0.55 + clearHover * 0.45) or 0)
                 end
-                p.Empty.TextColor3 = t.muted
-                local marks = {}
-                if self.Multi then for _, key in ipairs(self.Value) do marks[key] = true end end
-                for _, r in ipairs(p.Rows) do
-                    if not r.Gui.Visible then continue end
-                    local selected = marks[r.Option] == true or self.Value == r.Option
+                p.Empty.TextColor3 = t.popMuted
+                local marks = p.Marks
+                if marks and p.MarkedValue ~= self.Value then
+                    p.MarkedValue = self.Value
+                    table.clear(marks)
+                    for _, key in ipairs(self.Value) do marks[key] = true end
+                end
+                local top = p.OptionScroll.CanvasPosition.Y
+                local first = math.max(1, math.floor(top / 26) - 1)
+                local last = math.min(p.Matches, math.ceil((top + p.OptionScroll.Size.Y.Offset) / 26) + 2)
+                for index = first, last do
+                    local r = p.Filtered[index]
+                    local selected = self.Value == r.Option or (marks and marks[r.Option])
                     local hover = updateHover(r, p.Open, dt)
                     r.Chosen = approach(r.Chosen or 0, selected and 1 or 0, 20, dt)
-                    r.Gui.BackgroundColor3 = p.OverColor
-                    r.Gui.BackgroundTransparency = 1 - hover
-                    local custom = (self.OptionColors and self.OptionColors[r.Option]) or self.RecordColors[r.Option]
+                    local override = type(self.OptionColors) == "table" and self.OptionColors[r.Option]
+                    local custom = validColor(override) and override or self.RecordColors[r.Option]
+                    -- A second tint behind a custom ink can force the original color to change.
+                    local wash = custom and 0 or r.Chosen
+                    r.Gui.BackgroundColor3 = p.OverColor:Lerp(t.popSelected, wash)
+                    r.Gui.BackgroundTransparency = 1 - math.max(hover, wash)
                     if r.Custom ~= custom or r.Theme ~= t then
                         r.Custom, r.Theme = custom, t
                         r.Ink = custom and readableInk(custom, popcolor(t))
                         r.HoverInk = custom and readableInk(custom, p.OverColor)
                     end
-                    r.Label.TextColor3 = r.Ink and r.Ink:Lerp(r.HoverInk, hover) or t.text:Lerp(p.SelectedInk, r.Chosen)
+                    r.Label.TextColor3 = r.Ink and r.Ink:Lerp(r.HoverInk, hover) or t.optionText:Lerp(p.SelectedInk, r.Chosen)
                     r.Check.Visible = r.Chosen > 0.005
                     r.Check.ImageTransparency = 1 - r.Chosen
                     r.Check.ImageColor3 = p.SelectedInk
                 end
             end
         else
-            self.Input.TextColor3 = t.text
+            self.Input.TextColor3 = t.fieldText
             self.Input.TextTransparency = self.Dim * 0.5
-            self.Input.PlaceholderColor3 = t.muted
+            self.Input.PlaceholderColor3 = t.fieldHint
             size(self.FieldGlow, width - fw - 10, 2 - 10, fw + 20, 28 + 20)
             self.FieldGlow.ImageColor3 = t.accent
             self.FieldGlow.ImageTransparency = 1 - self.FocusShown * 0.4
@@ -2258,15 +2916,18 @@ function Control:_update(dt)
         local conflict = self.ConflictUntil and os.clock() < self.ConflictUntil
         self.ChipText.Text = self.Waiting and "PRESS KEY" or conflict and "IN USE" or Holy.KeyName(self.Value)
         local target = math.max(64, self.ChipText.TextBounds.X + 24)
-        self.ChipWidth = approach(self.ChipWidth, target, 18, dt)
+        self.ChipWidth = math.min(width, approach(self.ChipWidth, math.min(width, target), 18, dt))
+        self.ChipText.TextTruncate = Enum.TextTruncate.AtEnd
         size(self.Field, width - self.ChipWidth, 3, self.ChipWidth, 26)
         size(self.Hit, width - self.ChipWidth, 3, self.ChipWidth, 26)
         size(self.ChipText, 0, 0, self.ChipWidth, 26)
         size(self.LabelGui, 0, 0, width - self.ChipWidth - 8, 32)
         self.Field.BackgroundColor3 = fieldcolor(t, math.max(self.Hover, self.WaitShown))
         self.ConflictShown = approach(self.ConflictShown or 0, conflict and not self.Waiting and 1 or 0, 18, dt)
-        local chipInk = t.muted:Lerp(t.text, 0.35 + 0.65 * self.Hover):Lerp(t.accent, self.WaitShown)
-        self.ChipText.TextColor3 = chipInk:Lerp(warningInk(t.panel), self.ConflictShown)
+        self.FieldEdge.Color = t.muted:Lerp(t.panelAccent, self.WaitShown):Lerp(t.conflictText, self.ConflictShown)
+        self.FieldEdge.Transparency = 1 - math.max(0.18 + self.Hover * 0.32, self.WaitShown, self.ConflictShown)
+        local chipInk = t.muted:Lerp(t.text, 0.35 + 0.65 * self.Hover):Lerp(t.panelAccent, self.WaitShown)
+        self.ChipText.TextColor3 = chipInk:Lerp(t.conflictText, self.ConflictShown)
         self.ChipText.TextTransparency = self.Dim * 0.5
         size(self.ChipGlow, width - self.ChipWidth - 12, 3 - 12, self.ChipWidth + 24, 26 + 24)
         self.ChipGlow.ImageColor3 = t.accent:Lerp(warningInk(t.panel), self.ConflictShown)
@@ -2275,6 +2936,7 @@ function Control:_update(dt)
         local bw = (width - 8 * (#self.Buttons - 1)) / math.max(1, #self.Buttons)
         for i, b in ipairs(self.Buttons) do
             local disabled = self.Disabled or b.Disabled
+            local primary = i == 1 and self.Primary and not disabled
             b.Hit.Interactable = not disabled
             b.Hover = approach(b.Hover or 0, disabled and 0 or self.ButtonHover[i] or 0, 14, dt)
             local hover = b.Hover
@@ -2286,9 +2948,10 @@ function Control:_update(dt)
             self.Flash[i] = approach(self.Flash[i], 0, 5, dt)
             b.Flash.BackgroundTransparency = 1 - 0.16 * self.Flash[i]
             b.Text.TextSize = math.clamp(math.floor((bw - 10) / 3.35), 13, 20) * FONT_SCALE
-            if i == 1 and self.Primary then
+            b.Gradient.Enabled = primary
+            if primary then
                 b.Gui.BackgroundColor3 = Color3.new(1, 1, 1)
-                b.Gradient.Color = ColorSequence.new(light(t.accent, 0.16 + 0.1 * hover), light(t.accent, 0.08 * hover))
+                b.Gradient.Color = hover == 0 and t.primaryGradient or primaryGradient(t, hover)
                 b.Text.TextColor3 = t.on_accent
                 if b.Glow then
                     size(b.Glow, (i - 1) * (bw + 8) + inset - 14, 3 + inset - 11, bw - inset * 2 + 28, 30 - inset * 2 + 28)
@@ -2298,9 +2961,14 @@ function Control:_update(dt)
             else
                 b.Gui.BackgroundColor3 = fieldcolor(t, hover)
                 b.Text.TextColor3 = t.muted:Lerp(t.text, 0.55 + 0.45 * hover)
+                if b.Glow then b.Glow.ImageTransparency = 1 end
             end
             b.Dim = approach(b.Dim or 0, disabled and 1 or 0, 14, dt)
-            b.Text.TextTransparency = b.Dim * 0.5
+            if primary then
+                b.Text.TextTransparency = 0
+            else
+                dimText(b.Text, b.Gui.BackgroundColor3, b.Dim * 0.5)
+            end
         end
     elseif kind == "Label" then
         self.LabelGui.Text = self.Value
@@ -2309,24 +2977,133 @@ function Control:_update(dt)
             self.LabelGui.TextSize = 15 * FONT_SCALE
             self.LabelGui.TextColor3 = t.muted
             self.StatusText.Text = self.Value
-            self.StatusText.TextColor3 = w.CurrentConfig and t.accent or t.muted
+            self.StatusText.TextColor3 = w.CurrentConfig and t.accentText or t.muted
             size(self.StatusText, 62, 0, width - 62, self.Height)
         end
     elseif kind == "Separator" then
         size(self.Line, 0, 3, width, 2)
         self.Line.BackgroundColor3 = t.separator
     end
+    if self.Dim > 0 or self.StatusText then
+        local parent = self.Parent
+        local surface = (parent.OwnerControl or parent.Popup) and popcolor(t) or t.groupTextSurface
+        dimText(self.LabelGui, surface, self.Dim * 0.5)
+        if kind == "Slider" then dimText(self.ValueGui, surface, self.Dim * 0.5) end
+        if kind == "Dropdown" then dimText(self.FieldText, self.Field.BackgroundColor3, self.Dim * 0.5) end
+        if kind == "TextField" then dimText(self.Input, self.Field.BackgroundColor3, self.Dim * 0.5) end
+        if kind == "Keybind" then dimText(self.ChipText, self.Field.BackgroundColor3, self.Dim * 0.5) end
+        if self.StatusText then dimText(self.StatusText, surface, self.Dim * 0.5) end
+    end
+end
+
+local function buildThemePicker(p, control)
+    local w = p.Window
+    p.ThemeTiles = {}
+    p.ThemeStatus = text(p.Content, "ThemeCount", "", 94, 0, p.Width - 106, 34, 12, 600)
+    p.ThemeStatus.TextXAlignment = Enum.TextXAlignment.Right
+    p.ThemeGrid = instance("ScrollingFrame", {
+        Name = "ThemeGrid", BackgroundTransparency = 1, BorderSizePixel = 0,
+        ScrollBarThickness = 2, ScrollingDirection = Enum.ScrollingDirection.Y,
+        ElasticBehavior = Enum.ElasticBehavior.Never, CanvasSize = U(0, 0),
+    }, p.Content)
+    local width = (p.Width - 32) * 0.5
+    for i = firstNewTheme, #Holy.Themes do
+        local theme = Holy.Themes[i]
+        local slot = i - firstNewTheme
+        local tile = frame(p.ThemeGrid, theme.name, 2 + (slot % 2) * (width + 8), 2 + math.floor(slot / 2) * 36,
+            width, 30, theme.panel, 5)
+        local chip = frame(tile, "Sample", 7, 7, 16, 16, theme.accent, 5)
+        local chipGradient = gradient(chip, theme.accent, theme.companion or theme.muted, false)
+        chip.BackgroundColor3 = Color3.new(1, 1, 1)
+        chipGradient.Rotation = 45
+        local title = text(tile, "Name", theme.name, 29, 0, width - 34, 30, 14, 600)
+        title.TextColor3 = theme.text
+        title.TextTruncate = Enum.TextTruncate.AtEnd
+        local check = image(tile, "Check", 8, 8, 14, 14)
+        check.ImageColor3, check.Visible = theme.on_accent, false
+        local hit = button(w, tile, "ChooseTheme", 0, 0, width, 30, function()
+            if p.Open and not p.Destroyed then control:Set(theme.name) end
+        end)
+        hit.ZIndex = 3
+        local state = trackHover(hit)
+        state.Theme, state.Gui, state.Check, state.Hit = theme, tile, check, hit
+        state.Edge, state.Chip, state.Gradient = outline(tile), chip, chipGradient
+        table.insert(p.ThemeTiles, state)
+    end
+    p.GridHeight = math.ceil(#p.ThemeTiles / 2) * 36 - 2
+    p.ThemeGrid.CanvasSize = U(0, p.GridHeight)
+end
+
+function Popup:_updateThemes(dt, anchorY)
+    local w, t = self.Window, self.Window.Theme
+    local above = (anchorY - 8) / w.DisplayScale - 8
+    local available = math.min((w.Viewport.Y - 16) / w.DisplayScale, math.max(164, above))
+    local height = math.min(self.GridHeight, math.max(1, math.floor((available - 92) / 36)) * 36 - 2)
+    local grid = self.ThemeGrid
+    if self.GridViewHeight ~= height or self.GridTheme ~= t then
+        self.GridViewHeight, self.GridTheme = height, t
+        self.Height = 94 + height
+        size(grid, 10, 82, self.Width - 20, height)
+        grid.ScrollingEnabled = self.GridHeight > height
+        grid.ScrollBarImageColor3 = t.popMuted
+        local top = math.min(grid.CanvasPosition.Y, self.GridHeight - height)
+        if w.ThemeIndex >= firstNewTheme then
+            local y = math.floor((w.ThemeIndex - firstNewTheme) / 2) * 36
+            top = clamp(top, math.max(0, y + 34 - height), y)
+        end
+        grid.CanvasPosition = V(0, top)
+        self.ThemeStatus.Text = w.Settings.override_accent and "Custom accent" or #Holy.Themes .. " themes"
+        self.ThemeStatus.TextColor3 = t.popMuted
+    end
+    for _, item in ipairs(self.ThemeTiles) do
+        local active = t.name == item.Theme.name
+        local prior = item.Hover
+        local hover = updateHover(item, self.Open, dt)
+        if item.Palette == t and prior == hover then continue end
+        item.Palette = t
+        item.Gui.BackgroundColor3 = item.Theme.panel:Lerp(item.Theme.group, hover)
+        item.Edge.Color = active and t.optionAccent or item.Theme.muted
+        item.Edge.Transparency = active and 0 or 0.74 - 0.5 * hover
+        item.Check.Visible = active
+        item.Gradient.Enabled = not active
+        item.Chip.BackgroundColor3 = active and item.Theme.accent or Color3.new(1, 1, 1)
+    end
+end
+
+function Window:_syncFooter()
+    if self.AccentControl and not self.AccentControl.Destroyed then
+        self.AccentControl:_setPair(self.Settings.override_accent, self.Accent, true)
+    end
+    local p = self.FooterPopup
+    if not p or p.Destroyed then return end
+    local controls = p.Container.Controls
+    if self.FooterPopupIndex == 1 then
+        controls[1]:Set(self.DPI, true)
+        controls[2]:Set(self.SizeX, true)
+        controls[3]:Set(self.SizeY, true)
+    elseif self.FooterPopupIndex == 2 then
+        controls[1]:Set(self.Theme.name, true)
+        local list = controls[1].Popup
+        if list and list.Open and list.Search.Text == "" then list.RevealOption = true end
+        local sample = controls[1].Sample
+        sample.Gui.BackgroundColor3, sample.Border.Color = self.Theme.group, self.Theme.muted
+        sample.Primary.BackgroundColor3 = self.Theme.accent
+        sample.Detail.BackgroundColor3 = self.Theme.companion or self.Theme.muted
+    else
+        controls[4]:_setPair(self.Settings.override_accent, self.Accent, true)
+    end
 end
 
 function Window:_footerpopup(index)
     if self.FooterPopup and self.FooterPopupIndex == index then
+        self:_syncFooter()
         self.FooterPopup:Toggle()
         return
     end
     if self.FooterPopup then self.FooterPopup:Destroy() end
     local anchor = self.FooterButtons[index].Hit
-    local height = index == 1 and 183 or index == 2 and 84 or 204
-    local width = index == 1 and 230 or index == 2 and 220 or 272
+    local height = index == 1 and 183 or index == 2 and 272 or 204
+    local width = index == 1 and 230 or index == 2 and 276 or 272
     local p = self:_popup(width, height, anchor, "Bottom")
     self.FooterPopup = p
     self.FooterPopupIndex = index
@@ -2356,11 +3133,15 @@ function Window:_footerpopup(index)
         con:Slider("Y", {Value = self.SizeY, Min = 50, Max = 150, Step = 1, Callback = function(v) self:SetScale(nil, nil, v) end})
         p.Height = 34 + 10 + 3 * 40 + 6
     elseif index == 2 then
-        local list = {}
-        for _, theme in ipairs(Holy.Themes) do list[#list + 1] = theme.name end
-        local c = con:Dropdown("", {Options = list, Value = self.Theme.name, Callback = function(v) self:SetTheme(v) end})
-        c.FullField = true
-        p.Height = 34 + 10 + 28 + 12
+        local list, palettes = {}, {}
+        for i, theme in ipairs(Holy.Themes) do list[i], palettes[theme.name] = theme.name, theme end
+        local c = con:Dropdown("", {Options = list, Value = self.Theme.name, FullField = true, Searchable = true,
+            Callback = function(v) self:SetTheme(v) end})
+        c.Palettes = palettes
+        c.FieldText.TextSize = 17 * FONT_SCALE
+        c.Sample = paletteSample(c.Field, self.Theme, 9, 5)
+        con.Content.Size = U(width - 24, 32)
+        buildThemePicker(p, c)
     else
         con:Toggle("Watermark", self.Settings.watermark):BindFlag(self.Settings, "watermark")
         con:Toggle("Hotkeys", self.Settings.key_states):BindFlag(self.Settings, "key_states")
@@ -2385,15 +3166,17 @@ local NOTICE = {
 }
 
 function Window:_pushToast(kind, lead, emphasis, rest, life)
-    if not self.Settings.notifications then return self end
+    if self.Destroyed or not self.Settings.notifications then return self end
+    kind = NOTICE[kind] and kind or "Info"
     local style = NOTICE[kind] or NOTICE.Info
     lead, emphasis, rest = tostring(lead or ""), tostring(emphasis or ""), tostring(rest or "")
     local plain = lead .. emphasis .. rest
     local measure = text(self.ToastLayer, "Measure", plain, 0, 0, 1000, 42, 15)
-    local logoW = 16 * self.LogoAspect
+    local logoW = math.min(64, 16 * self.LogoAspect)
     local width = clamp(12 + logoW + 10 + measure.TextBounds.X + 18, 220, 520)
     measure:Destroy()
-    local toast = {Age = 0, Life = life or 4.2, Y = -28, Width = width, Kind = kind}
+    local toast = {Age = 0, Life = finite(life) and math.max(0.22, life) or 4.2, Y = -28,
+        Width = width, NaturalWidth = width, Kind = kind}
     toast.Gui = instance("CanvasGroup", {
         Name = "Notice_" .. kind, BackgroundTransparency = 1, BorderSizePixel = 0,
         Size = U(width, 42), GroupTransparency = 1,
@@ -2407,13 +3190,17 @@ function Window:_pushToast(kind, lead, emphasis, rest, life)
     toast.Logo.ImageColor3 = style[4]
     toast.Text = text(toast.Surface, "Text", "", 12 + logoW + 10, 0, width - (12 + logoW + 22), 42, 15)
     toast.Text.TextColor3 = style[2]
+    toast.Text.TextTruncate = Enum.TextTruncate.AtEnd
     toast.Text.RichText = true
     local parts = {}
     if lead ~= "" then parts[#parts + 1] = escapeXml(lead) end
     if emphasis ~= "" then parts[#parts + 1] = '<b><font color="' .. rgbTag(style[3]) .. '">' .. escapeXml(emphasis) .. "</font></b>" end
     if rest ~= "" then parts[#parts + 1] = escapeXml(rest) end
     toast.Text.Text = table.concat(parts)
-    button(self, toast.Surface, "Dismiss", 0, 0, width, 42, function() toast.Age = toast.Life end)
+    toast.Hit = button(self, toast.Surface, "Dismiss", 0, 0, width, 42, function()
+        toast.Life = math.min(toast.Life, toast.Age)
+        toast.Hit.Interactable = false
+    end)
     table.insert(self.Toasts, 1, toast)
     if #self.Toasts > 5 then
         local old = table.remove(self.Toasts)
@@ -2439,7 +3226,11 @@ function Window:PreviewNotice(kind)
 end
 
 function Window:SetSpectators(list) self.Spectators = table.clone(list or {}); return self end
-function Window:BindSpectatorProvider(fn) assert(type(fn) == "function"); self.SpectatorProvider = fn; return self end
+function Window:BindSpectatorProvider(fn)
+    assert(type(fn) == "function", "Expected a spectator provider")
+    self.SpectatorProvider, self.SpectatorPoll, self.SpectatorPolling = fn, nil, nil
+    return self
+end
 
 local function makeRoll(parent, count, numericMask)
     local cols = {}
@@ -2541,7 +3332,12 @@ local function hud(window, name, width, height, icon, x, y)
     h.Shadow.ZIndex = 0
     h.Surface = frame(h.Gui, "Surface", 0, 0, width, height, window.Theme.panel, 3)
     h.Surface.Active = true
-    h.Body = frame(h.Surface, "Body", 0, 40, width, math.max(0, height - 40), dark(window.Theme.panel, 0.08))
+    h.Body = instance("ScrollingFrame", {
+        Name = "Body", Position = U(0, 40), Size = U(width, math.max(0, height - 40)),
+        BackgroundColor3 = dark(window.Theme.panel, 0.08), BorderSizePixel = 0,
+        CanvasSize = U(0, 0), ScrollingDirection = Enum.ScrollingDirection.Y, ScrollBarThickness = 3,
+        ElasticBehavior = Enum.ElasticBehavior.Never, ScrollingEnabled = false,
+    }, h.Surface)
     if icon then
         h.Header = header(window, h.Surface, name, icon, width, 40, {
             Small = true, Pad = 14, Centered = true, CenterOnText = false,
@@ -2551,14 +3347,12 @@ local function hud(window, name, width, height, icon, x, y)
         h.Divider, h.DivGradient, h.DivGlow = divider(h.Surface, 14, 39.5, width - 28, window.Theme.accent)
     end
     h.Hit = button(window, h.Surface, "DragPanel", 0, 0, width, 40)
-    connect(window, h.Hit.InputBegan, function(i)
-        if window.Open and (i.UserInputType == Enum.UserInputType.MouseButton1 or i.UserInputType == Enum.UserInputType.Touch) then
+    h.Hit.InputBegan:Connect(function(i)
+        if inside(window.Panel, inputPosition(i)) then return end
+        if window:_beginDrag(i, h.Hit, {Kind = "Hud", Hud = h, Offset = inputPosition(i) - guiPosition(h.Gui)}) then
+            if window.Settings.align then window:_queueSave() end
             window.Settings.align = false
-            window.Drag = {
-                Kind = "Hud", Hud = h,
-                Offset = inputPosition(i) - guiPosition(h.Gui),
-                Touch = i.UserInputType == Enum.UserInputType.Touch and i or nil,
-            }
+            h.Moved = true
         end
     end)
     return h
@@ -2571,6 +3365,7 @@ function Window:_huds()
     mark.Logo = image(mark.Surface, "Logo", 8, 8, 16 * self.LogoAspect, 16, self.LogoAsset)
     mark.Brand = text(mark.Surface, "Brand", self.Brand, 28, 0, 120, 32, 15)
     mark.Domain = text(mark.Surface, "Domain", self.BrandAccent, 106, 0, 60, 32, 15)
+    mark.Brand.TextTruncate, mark.Domain.TextTruncate = Enum.TextTruncate.AtEnd, Enum.TextTruncate.AtEnd
     mark.ClockRoll = makeRoll(mark.Surface, 11, {true, true, false, true, true, false, true, true, false, false, false})
     mark.FpsRoll = makeRoll(mark.Surface, 5, true)
     mark.DigitMeasure = text(mark.Surface, "DigitMeasure", "0", 0, 0, 20, 20, 15)
@@ -2602,16 +3397,35 @@ function Window:_commitStats(fps, animate)
     end
 end
 
-function Window:_updatehuds(dt)
+local function placeHud(w, h, fullHeight, dt)
+    local scale = w.DisplayScale
+    h.Height = math.min(fullHeight, w.Viewport.Y / scale)
+    local maxX = math.max(0, w.Viewport.X - h.Width * scale)
+    local maxY = math.max(0, w.Viewport.Y - h.Height * scale)
+    local tx, ty = clamp(h.Target.X, 0, maxX), clamp(h.Target.Y, 0, maxY)
+    h.Position = V(clamp(approach(h.Position.X, tx, 20, dt), 0, maxX), clamp(approach(h.Position.Y, ty, 20, dt), 0, maxY))
+    local x, y = h.Position.X / scale, h.Position.Y / scale
+    size(h.Gui, x, y, h.Width, h.Height)
+    size(h.Surface, 0, 0, h.Width, h.Height)
+    size(h.Shadow, x - 32, y - 24, h.Width + 64, h.Height + 64)
+    if h.Body.Visible then
+        size(h.Body, 0, 40, h.Width, h.Height - 40)
+        h.Body.ScrollBarImageColor3 = w.Theme.muted
+        h.Body.CanvasSize = U(0, math.max(0, fullHeight - 40))
+        h.Body.ScrollingEnabled = w.Open and fullHeight > h.Height
+    end
+end
+
+function Window:_updatehuds(dt, elapsed)
     local t = self.Theme
-    local scale = self.DPI / 100
-    local now = os.clock()
-    self.FpsTime += dt
+    local scale = self.DisplayScale
+    self.FpsTime += elapsed or dt
     self.FpsFrames += 1
     if not self.StatsReady then
         self:_commitStats(0, false)
         self.StatsReady = true
-    elseif self.FpsTime >= 1 then
+    end
+    if self.FpsTime >= 1 then
         self.FPS = round(self.FpsFrames / self.FpsTime)
         self.FpsFrames = 0
         self.FpsTime = 0
@@ -2623,58 +3437,75 @@ function Window:_updatehuds(dt)
         mark.Target = V(self.Position.X + (self.Width * scale - mark.Width * scale) * 0.5, self.Position.Y - 44 * scale)
         self.Huds.key_states.Target = V(self.Position.X - 222 * scale, self.Position.Y)
         self.Huds.spectators.Target = V(self.Position.X + (self.Width + 12) * scale, self.Position.Y)
+    elseif not self.Huds.spectators.Moved then
+        self.Huds.spectators.Target = V(self.Viewport.X - 176 * scale - 12, 68)
     end
 
     for setting, h in pairs(self.Huds) do
+        local enabled = self.Settings[setting]
+        if not enabled and self.Drag and self.Drag.Hud == h then self.Drag = nil end
+        if not enabled and h.Shown == 0 and not h.Gui.Visible then continue end
         h.Shown = approach(h.Shown, self.Settings[setting] and 1 or 0, 14, dt)
         h.Gui.Visible = h.Shown > 0.005
+        local active = self.Open and enabled and not self.DialogGui
+        h.Gui.Active, h.Surface.Active, h.Hit.Active = active, active, active
+        h.Gui.Interactable = active
         h.Gui.GroupTransparency = 1 - ease(h.Shown)
         h.Shadow.Visible = h.Gui.Visible
+        if not h.Gui.Visible then continue end
         h.Shadow.ImageTransparency = 1 - 0.4 * ease(h.Shown)
         h.Surface.BackgroundColor3 = t.panel
         h.Body.BackgroundColor3 = dark(t.panel, 0.08)
-        h.Position = V(approach(h.Position.X, h.Target.X, 20, dt), approach(h.Position.Y, h.Target.Y, 20, dt))
-        h.Gui.Position = U(h.Position.X / scale, h.Position.Y / scale)
-        size(h.Shadow, h.Position.X / scale - 32, h.Position.Y / scale - 24, h.Width + 64, h.Height + 64)
         if h.Header then
             h.Header:Update(t, h.Width, t.panel)
-            h.Divider.BackgroundColor3 = t.accent
-            h.DivGradient.Color = ColorSequence.new(t.accent)
+            h.Divider.BackgroundColor3 = Color3.new(1, 1, 1)
+            h.DivGradient.Color = t.dividerGradient
             if h.DivGlow then h.DivGlow.ImageColor3 = t.accent end
         end
     end
 
+    if mark.Gui.Visible then self:_drawWatermark(dt) end
+    if self.Huds.key_states.Gui.Visible then self:_drawHotkeys(dt) end
+    if self.Huds.spectators.Gui.Visible then self:_drawSpectators(dt) end
+end
+
+function Window:_drawWatermark(dt)
+    local t, scale, mark = self.Theme, self.DisplayScale, self.Huds.watermark
     local function rule(o, x)
         size(o, x + 7, 10, 1, 12)
         o.BackgroundColor3 = t.accent
         o.BackgroundTransparency = 0.28
         return x + 15
     end
-    local logoW = 16 * self.LogoAspect
+    local logoW = math.min(64, 16 * self.LogoAspect)
     local digitW = math.max(8, mark.DigitMeasure.TextBounds.X)
     local lineH = 19
     local textY = (32 - lineH) * 0.5
     local x = 8
-    size(mark.Logo, x, 8, logoW, 16)
-    mark.Logo.ImageColor3 = t.accent
+    local logoH = logoW / self.LogoAspect
+    size(mark.Logo, x, (32 - logoH) / 2, logoW, logoH)
+    mark.Logo.ImageColor3 = t.panelAccent
     x += logoW + 7
     mark.Brand.Text = self.Brand
     mark.Brand.TextColor3 = t.text
-    size(mark.Brand, x, 0, math.max(10, mark.Brand.TextBounds.X + 2), 32)
-    x += mark.Brand.TextBounds.X
+    local brandSpace = math.max(36, self.Viewport.X / scale - x - 182)
+    local brandWidth = math.min(brandSpace, mark.Brand.TextBounds.X)
+    size(mark.Brand, x, 0, brandWidth + 2, 32)
+    x += brandWidth
     mark.Domain.Text = self.BrandAccent
-    mark.Domain.TextColor3 = t.accent
+    mark.Domain.TextColor3 = t.panelAccent
     mark.Domain.Visible = self.BrandAccent ~= ""
     if self.BrandAccent ~= "" then
-        size(mark.Domain, x, 0, math.max(4, mark.Domain.TextBounds.X + 2), 32)
-        x += mark.Domain.TextBounds.X
+        local domainWidth = math.min(brandSpace - brandWidth, mark.Domain.TextBounds.X)
+        size(mark.Domain, x, 0, domainWidth + 2, 32)
+        x += domainWidth
     end
     x = rule(mark.Rules[1], x)
-    x = updateRoll(mark.ClockRoll, x, textY, lineH, digitW, t.text, t.accent, dt, false)
+    x = updateRoll(mark.ClockRoll, x, textY, lineH, digitW, t.text, t.panelAccent, dt, false)
     x = rule(mark.Rules[2], x)
     x = updateRoll(mark.FpsRoll, x, textY, lineH, digitW, t.text, t.accent, dt, true)
     x += 4
-    mark.FpsTag.TextColor3 = t.accent
+    mark.FpsTag.TextColor3 = t.panelAccent
     size(mark.FpsTag, x, 0, math.max(20, mark.FpsTag.TextBounds.X + 2), 32)
     x += mark.FpsTag.TextBounds.X + 8
     if not self.WatermarkSized or x > mark.Width then
@@ -2683,18 +3514,20 @@ function Window:_updatehuds(dt)
     else
         mark.Width = approach(mark.Width, x, 12, dt)
     end
-    size(mark.Gui, mark.Position.X / scale, mark.Position.Y / scale, mark.Width, 32)
-    size(mark.Surface, 0, 0, mark.Width, 32)
-    size(mark.Shadow, mark.Position.X / scale - 32, mark.Position.Y / scale - 24, mark.Width + 64, 32 + 64)
+    mark.Width = math.min(mark.Width, self.Viewport.X / scale)
+    placeHud(self, mark, 32, dt)
+end
 
-    local hot = self.Huds.key_states
+function Window:_drawHotkeys(dt)
+    local t, hot = self.Theme, self.Huds.key_states
     local y = 46
     for i, slot in ipairs(self.Hotkeys) do
-        local active = slot.Control and not slot.Control.Destroyed and slot.Control.Value == true and slot.Key ~= "None"
+        local active = slot.Control and not slot.Control.Disabled and not slot.Control.Destroyed and slot.Control.Value == true and slot.Key ~= "None"
         slot.Shown = approach(slot.Shown, active and 1 or 0, 12, dt)
         if not hot.Rows[i] then
             hot.Rows[i] = {Label = text(hot.Body, "Action", "", 14, 0, 140, 26, 15), Key = text(hot.Body, "Key", "", 120, 0, 76, 26, 15)}
             hot.Rows[i].Key.TextXAlignment = Enum.TextXAlignment.Right
+            hot.Rows[i].Key.TextTruncate, hot.Rows[i].Label.TextTruncate = Enum.TextTruncate.AtEnd, Enum.TextTruncate.AtEnd
         end
         local r = hot.Rows[i]
         r.Label.Text = slot.Label
@@ -2702,32 +3535,50 @@ function Window:_updatehuds(dt)
         r.Label.Visible = slot.Shown > 0.01
         r.Key.Visible = r.Label.Visible
         r.Label.TextColor3 = t.text
-        r.Key.TextColor3 = t.accent
+        r.Key.TextColor3 = t.panelAccent
         r.Label.TextTransparency = 1 - slot.Shown
         r.Key.TextTransparency = 1 - slot.Shown
-        size(r.Label, 14, y - 40, 135, 26)
-        size(r.Key, 132, y - 40, 64, 26)
+        local keyWidth = clamp(r.Key.TextBounds.X + 2, 44, 94)
+        size(r.Label, 14, y - 40, 174 - keyWidth, 26)
+        size(r.Key, 196 - keyWidth, y - 40, keyWidth, 26)
         y += slot.Shown * 26
     end
-    hot.Height = y + 6
-    size(hot.Gui, hot.Position.X / scale, hot.Position.Y / scale, 210, hot.Height)
-    size(hot.Surface, 0, 0, 210, hot.Height)
-    size(hot.Body, 0, 40, 210, hot.Height - 40)
-    size(hot.Shadow, hot.Position.X / scale - 32, hot.Position.Y / scale - 24, 210 + 64, hot.Height + 64)
+    placeHud(self, hot, y + 6, dt)
+end
 
-    local spec = self.Huds.spectators
+function Window:_drawSpectators(dt)
+    local t, spec = self.Theme, self.Huds.spectators
+    local now, provider = os.clock(), self.SpectatorProvider
+    if self.Settings.spectators and provider and not self.SpectatorPolling
+        and (not self.SpectatorPoll or now - self.SpectatorPoll >= 1) then
+        local requestId = {}
+        self.SpectatorPoll, self.SpectatorPolling = now, requestId
+        task.spawn(function()
+            if self.SpectatorPolling ~= requestId then return end
+            if self.Destroyed or not self.Settings.spectators then self.SpectatorPolling = nil; return end
+            local ok, data = pcall(provider)
+            if self.SpectatorPolling ~= requestId then return end
+            self.SpectatorPolling = nil
+            if ok and not self.Destroyed and self.Settings.spectators and type(data) == "table" then
+                self:SetSpectators(data)
+            end
+        end)
+        if self.Destroyed then return end
+    end
     for i, s in ipairs(self.Spectators) do
         if not spec.Rows[i] then
             spec.Rows[i] = {Label = text(spec.Body, "Name", "", 14, 0, 104, 22, 15), Time = text(spec.Body, "Time", "", 120, 0, 42, 22, 15)}
             spec.Rows[i].Time.TextXAlignment = Enum.TextXAlignment.Right
+            spec.Rows[i].Label.TextTruncate, spec.Rows[i].Time.TextTruncate = Enum.TextTruncate.AtEnd, Enum.TextTruncate.AtEnd
         end
         local r = spec.Rows[i]
         r.Label.Text = type(s) == "table" and tostring(s.Name or s.name or "") or tostring(s)
         r.Time.Text = type(s) == "table" and tostring(s.Time or s.time or "") or ""
         r.Label.TextColor3 = t.text
-        r.Time.TextColor3 = t.accent
-        size(r.Label, 14, 6 + (i - 1) * 22, 104, 22)
-        size(r.Time, 120, 6 + (i - 1) * 22, 42, 22)
+        r.Time.TextColor3 = t.panelAccent
+        local timeWidth = r.Time.Text == "" and 0 or clamp(r.Time.TextBounds.X + 2, 30, 62)
+        size(r.Label, 14, 6 + (i - 1) * 22, 140 - timeWidth, 22)
+        size(r.Time, 162 - timeWidth, 6 + (i - 1) * 22, timeWidth, 22)
         r.Label.Visible = true
         r.Time.Visible = true
     end
@@ -2735,30 +3586,27 @@ function Window:_updatehuds(dt)
         spec.Rows[i].Label.Visible = false
         spec.Rows[i].Time.Visible = false
     end
-    spec.Height = 52 + #self.Spectators * 22
-    size(spec.Gui, spec.Position.X / scale, spec.Position.Y / scale, 176, spec.Height)
-    size(spec.Surface, 0, 0, 176, spec.Height)
-    size(spec.Body, 0, 40, 176, spec.Height - 40)
-    size(spec.Shadow, spec.Position.X / scale - 32, spec.Position.Y / scale - 24, 176 + 64, spec.Height + 64)
-    if self.SpectatorProvider and now - (self.SpectatorPoll or 0) > 1 then
-        self.SpectatorPoll = now
-        local ok, data = pcall(self.SpectatorProvider)
-        if ok and type(data) == "table" then self:SetSpectators(data) end
-    end
+    placeHud(self, spec, 52 + #self.Spectators * 22, dt)
 end
 
 local function cleanname(name)
-    assert(type(name) == "string" and #name > 0 and #name <= 80, "Config name must contain 1 to 80 characters")
+    assert(type(name) == "string" and #name > 0 and (utf8.len(name) or 81) <= 80, "Config name must contain 1 to 80 characters")
+    local stem = string.upper(name:match("^[^.]*")):gsub(" +$", "")
+    assert(stem ~= "CON" and stem ~= "PRN" and stem ~= "AUX" and stem ~= "NUL"
+        and not stem:match("^COM[1-9]$") and not stem:match("^LPT[1-9]$"), "Reserved config filename")
     assert(not name:find('[%c<>:"/\\|?*]') and not name:find("..", 1, true) and not name:match("[. ]$"), "Invalid config filename")
     return name
 end
 function Window:SetConfigFolder(dir)
     assert(type(dir) == "string" and #dir > 0, "Config folder must be a non-empty string")
     assert(not dir:find("..", 1, true) and not dir:match("^[/\\]") and not dir:find(":"), "Config folder must be a relative executor-workspace path")
+    dir = dir:gsub("\\", "/"):gsub("/+", "/"):gsub("/$", "")
     if self.ConfigFolder ~= dir then
+        if self.DialogMotion and self.DialogMotion.ProfileAction then self:_closeDialog() end
         self.ConfigFolder, self.ConfigMemory = dir, {}
-        self.CurrentConfig, self.SaveDue, self.AutoSave = nil, nil, false
+        self.CurrentConfig, self.SaveDue, self.SaveTarget, self.AutoSave = nil, nil, nil, false
         self.AutoLoadName, self.AutoLoadChecked = nil, false
+        if self.ProfileRefresh then self.ProfileRefresh() end
     end
     return self
 end
@@ -2779,7 +3627,8 @@ function Window:GetConfigData()
     local values = {}
     for id, c in pairs(self.Controls) do
         if not c.Destroyed and not c.Transient and c.Value ~= nil and c.Kind ~= "ButtonRow" and c.Kind ~= "Separator" and c.Kind ~= "Label" then
-            local val = type(c.Value) == "table" and table.clone(c.Value) or c.Value
+            local val = copyValue(c.Value)
+            if c.Hotkey and c.Hotkey.Held then val = false end
             local v = {value = val, kind = c.Kind}
             if c.Color then v.color = {c.Color.R, c.Color.G, c.Color.B} end
             if c.Hotkey then v.key = c.Hotkey.Key; v.mode = c.Hotkey.Mode end
@@ -2794,83 +3643,124 @@ function Window:GetConfigData()
         author = self.ConfigAuthor or self.Username, updated = os.time(),
     }
 end
-local function applyData(self, data)
-    assert(type(data) == "table" and data.format == "holy-ui" and data.version == 1 and type(data.values) == "table", "Invalid Holy UI config")
-    local changes = {}
-    for id, v in pairs(data.values) do
-        local c = self.Controls[id]
-        if c and not c.Destroyed and not c.Transient and type(v) == "table" and v.kind == c.Kind
-            and c.Kind ~= "ButtonRow" and c.Kind ~= "Separator" and c.Kind ~= "Label" then
-            local value = v.value
-            if c.Kind == "Slider" then
-                assert(type(value) == "number" and value == value and math.abs(value) < math.huge, "Invalid slider value")
-                value = clamp(value, c.Min, c.Max)
-            elseif c.Kind == "Toggle" or c.Kind == "ColorToggle" then
-                assert(type(value) == "boolean", "Invalid toggle value")
-            elseif c.Kind == "Dropdown" then
-                if c.Multi then
-                    assert(type(value) == "table", "Invalid multi selection")
-                else
-                    if value == nil and #c.Options == 0 then continue end
-                    assert(c.OptionLabels[value], "Invalid dropdown value for " .. id)
-                end
-            elseif c.Kind == "TextField" or c.Kind == "Keybind" then
-                assert(type(value) == "string" and #value < 65536, "Invalid text or key value")
-            end
-            if v.key ~= nil then assert(type(v.key) == "string", "Invalid hotkey") end
-            if v.mode ~= nil then assert(v.mode == "Hold" or v.mode == "Toggle", "Invalid hotkey mode") end
-            if v.color then
-                assert(type(v.color) == "table" and #v.color == 3, "Invalid color")
-                for _, x in ipairs(v.color) do assert(type(x) == "number" and x == x and x >= 0 and x <= 1, "Invalid color channel") end
-            end
-            changes[#changes + 1] = {Control = c, Value = value, Data = v}
-        end
+local function validateTriple(value, min, max, what)
+    assert(type(value) == "table" and #value == 3, "Invalid " .. what)
+    for i = 1, 3 do
+        local n = value[i]
+        assert(finite(n) and n >= min and n <= max, "Invalid " .. what .. " component")
     end
-    if data.theme then
+end
+
+local function validateConfig(self, data)
+    assert(type(data) == "table" and data.format == "holy-ui" and data.version == 1
+        and type(data.values) == "table", "Invalid Holy UI config")
+    local changes = {}
+    for _, c in ipairs(self.Order) do
+        local id = c.Id
+        local v = data.values[id]
+        if v == nil or c.Destroyed or c.Transient or c.Kind == "ButtonRow" or c.Kind == "Separator" or c.Kind == "Label" then
+            continue
+        end
+        assert(type(v) == "table" and v.kind == c.Kind, "Invalid control type for " .. id)
+        local value = v.value
+        if c.Kind == "Slider" then
+            assert(finite(value), "Invalid slider value for " .. id)
+        elseif c.Kind == "Toggle" or c.Kind == "ColorToggle" then
+            assert(type(value) == "boolean", "Invalid toggle value for " .. id)
+        elseif c.Kind == "Dropdown" then
+            if c.Multi then
+                assert(type(value) == "table", "Invalid multi selection for " .. id)
+                -- Saved options can disappear between versions. Normalize before changing any controls.
+                v = table.clone(v)
+                v.value = selection(c.Options, c.OptionLabels, true, value, true)
+            else
+                if value == nil and #c.Options == 0 then continue end
+                assert(c.OptionLabels[value], "Invalid dropdown value for " .. id)
+            end
+        elseif c.Kind == "TextField" or c.Kind == "Keybind" then
+            assert(type(value) == "string" and #value <= 4 * 1024 * 1024, "Invalid text or key value for " .. id)
+        end
+        if v.key ~= nil then assert(type(v.key) == "string", "Invalid hotkey for " .. id) end
+        if v.mode ~= nil then assert(v.mode == "Hold" or v.mode == "Toggle", "Invalid hotkey mode for " .. id) end
+        if v.color ~= nil then validateTriple(v.color, 0, 1, "color for " .. id) end
+        changes[c] = v
+    end
+    if data.theme ~= nil then
         local found = false
-        for _, t in ipairs(Holy.Themes) do if t.name == data.theme then found = true end end
+        for _, t in ipairs(Holy.Themes) do if t.name == data.theme then found = true; break end end
         assert(found, "Invalid theme")
     end
-    if data.scale then
-        assert(type(data.scale) == "table" and #data.scale == 3, "Invalid scale")
-        for _, x in ipairs(data.scale) do assert(type(x) == "number" and x == x and x >= 50 and x <= 150, "Invalid scale component") end
+    if data.scale ~= nil then validateTriple(data.scale, 50, 150, "scale") end
+    if data.accent ~= nil then validateTriple(data.accent, 0, 1, "accent") end
+    if data.settings ~= nil then
+        assert(type(data.settings) == "table", "Invalid settings")
+        for k, v in pairs(data.settings) do
+            assert(self.Settings[k] == nil or type(v) == type(self.Settings[k]), "Invalid setting " .. tostring(k))
+        end
     end
-    if data.accent then
-        assert(type(data.accent) == "table" and #data.accent == 3, "Invalid accent")
-        for _, x in ipairs(data.accent) do assert(type(x) == "number" and x == x and x >= 0 and x <= 1, "Invalid accent channel") end
-    end
-    assert(data.settings == nil or type(data.settings) == "table", "Invalid settings")
     assert(data.menuKey == nil or type(data.menuKey) == "string", "Invalid menu key")
-    assert(data.tab == nil or type(data.tab) == "number", "Invalid tab")
-    for _, change in ipairs(changes) do
-        local c, v = change.Control, change.Data
-        c:Set(change.Value)
-        if v.color and c.Kind == "ColorToggle" then c:SetColor(Color3.new(unpack(v.color))) end
-        if c.Hotkey and v.key then c:BindHotkey(v.key, v.mode) end
+    assert(data.tab == nil or (finite(data.tab) and data.tab >= 1 and data.tab % 1 == 0), "Invalid tab")
+    return changes
+end
+
+local function applyData(self, data, changes)
+    self:_stopEditing()
+    self:ClosePopups()
+    local order = table.clone(self.Order)
+    local batch = {}
+    self.Batch = batch
+    for _, c in ipairs(order) do
+        local v = changes[c]
+        if not v then continue end
+        -- A saved hotkey owns its mirrors, regardless of profile key order.
+        if c.Hotkey then
+            c.Hotkey.Held = nil
+            if v.key then c:BindHotkey(v.key, v.mode) end
+        end
+        if c.Mirrored then
+            local owner = changes[c.Mirrored.Control]
+            c:Set(owner and owner.key or v.value)
+        elseif c.Kind == "ColorToggle" then
+            c:_setPair(v.value, v.color and Color3.new(v.color[1], v.color[2], v.color[3]) or c.Color)
+        else
+            c:Set(v.value)
+        end
     end
     if data.settings then
         for k, v in pairs(data.settings) do
-            if self.Settings[k] ~= nil and type(v) == type(self.Settings[k]) then self.Settings[k] = v end
+            if self.Settings[k] ~= nil then self.Settings[k] = v end
         end
     end
-    if data.accent then self.Accent = Color3.new(unpack(data.accent)) end
-    if data.theme then self:SetTheme(data.theme) end
-    if data.scale then self:SetScale(unpack(data.scale)) end
+    if data.accent then self.Accent = Color3.new(data.accent[1], data.accent[2], data.accent[3]) end
+    if data.theme or data.accent or data.settings then self:SetTheme(data.theme or self.ThemeIndex) end
+    if data.scale then self:SetScale(data.scale[1], data.scale[2], data.scale[3]) end
     if data.menuKey then self:SetMenuKey(data.menuKey) end
     if data.tab and self.Tabs[data.tab] then self:SelectTab(data.tab) end
-    return self
+    self:_syncControls()
+    for _, c in ipairs(order) do
+        if not c.Destroyed and (c.VisibilityRule or c.EnableRule) then c:_conditions() end
+    end
+    self.Batch = nil
+    for _, c in ipairs(order) do
+        if batch[c] and not c.Destroyed then c:_notify() end
+    end
 end
+
 function Window:ApplyConfigData(data)
-    local wasApplying = self.Applying
+    assert(not self.Destroyed and not self.Applying, "Profile update unavailable")
+    local changes = validateConfig(self, data)
     self.Applying = true
-    local ok, err = pcall(applyData, self, data)
-    self.Applying = wasApplying
+    local ok, err = pcall(applyData, self, data, changes)
+    self.Applying, self.Batch = nil, nil
     if not ok then error(err, 2) end
-    self.SaveDue = nil
+    self.AutoLoadPending = nil
+    self.SaveDue, self.SaveTarget = nil, nil
     return self
 end
 function Window:ExportConfig()
-    return HTTP:JSONEncode(self:GetConfigData())
+    local body = HTTP:JSONEncode(self:GetConfigData())
+    assert(#body <= 4 * 1024 * 1024, "Config exceeds 4 MiB")
+    return body
 end
 function Window:ImportConfig(json)
     assert(type(json) == "string" and #json <= 4 * 1024 * 1024, "Config must be JSON under 4 MiB")
@@ -2878,33 +3768,108 @@ function Window:ImportConfig(json)
 end
 function Window:ConfigExists(name)
     name = cleanname(name)
-    if self.ConfigMemory[name] then return true end
     local path = self:_configdir() .. "/" .. name .. ".json"
-    return (isfile and isfile(path)) == true
+    if isfile and writefile then return isfile(path) == true end
+    if isfile and isfile(path) then return true end
+    if readfile and not isfile and pcall(readfile, path) then return true end
+    return self.ConfigMemory[name] ~= nil
 end
 function Window:_readProfile(name)
     local path = self:_configdir() .. "/" .. name .. ".json"
+    if isfile and writefile and not isfile(path) then error("Config does not exist: " .. name, 2) end
     if readfile and (not isfile or isfile(path)) then
         local ok, body = pcall(readfile, path)
-        if ok then return body end
+        if ok and type(body) == "string" then return body end
+        if ok and isfile then error("Could not read profile " .. name, 2) end
         if isfile then error(body) end
     end
     return assert(self.ConfigMemory[name], "Config does not exist: " .. name)
 end
 
+-- Where readback is available, verify a staging copy before touching the
+-- previous file. Retain the backup if the storage layer also fails rollback.
+local function writeVerified(path, body)
+    if not writefile then return end
+    local function write(target, content)
+        assert(writefile(target, content) ~= false, "Write failed for " .. target)
+        if readfile then assert(readfile(target) == content, "Verification failed for " .. target) end
+    end
+    if not (readfile and isfile and delfile) then return write(path, body) end
+    local original
+    if isfile(path) then
+        original = readfile(path)
+        assert(type(original) == "string", "Could not read existing file " .. path)
+    end
+    if original == body then return end
+    local temp = path .. "." .. HTTP:GenerateGUID(false)
+    local stage, backup = temp .. ".tmp", temp .. ".bak"
+    local started = false
+    local ok, err = pcall(function()
+        if original then
+            write(stage, body)
+            write(backup, original)
+        end
+        started = true
+        write(path, body)
+    end)
+    if original and isfile(stage) then pcall(delfile, stage) end
+    if not ok and started then
+        if original then
+            local restored = pcall(function()
+                if not isfile(path) or readfile(path) ~= original then write(path, original) end
+            end)
+            if not restored then error("Save failed. Previous contents retained in " .. backup, 2) end
+        elseif isfile(path) then
+            pcall(delfile, path)
+        end
+    end
+    if original and isfile(backup) then pcall(delfile, backup) end
+    if not ok then error(err, 2) end
+end
+
+local function removeVerified(path)
+    assert(delfile, "File deletion unavailable")
+    local ok, result = pcall(delfile, path)
+    -- Some file APIs report a late error after committing the removal.
+    if isfile and isfile(path) == false then return end
+    if not ok then error(result, 2) end
+    assert(not isfile and result ~= false, "Could not delete " .. path)
+end
+
+function Window:_checkActiveProfile(checkContents)
+    local name = self.CurrentConfig
+    if name and self.ConfigMemory[name] and isfile and writefile then
+        local missing = not self:ConfigExists(name)
+        if missing or (checkContents and readfile and self:_readProfile(name) ~= self.ConfigMemory[name]) then
+            self.ConfigMemory[name] = nil
+            self.CurrentConfig, self.SaveDue, self.SaveTarget, self.AutoSave = nil, nil, nil, false
+            return false, missing and "Active profile removed." or "Active profile changed on disk."
+        end
+    end
+    return true
+end
+
 function Window:SaveConfig(name)
     name = cleanname(name or self.CurrentConfig or "default")
     local body = self:ExportConfig()
-    if writefile then writefile(self:_configdir() .. "/" .. name .. ".json", body) end
-    self.CurrentConfig, self.SaveDue = name, nil
+    local refresh = self.CurrentConfig ~= name or not self.ConfigMemory[name]
+    writeVerified(self:_configdir() .. "/" .. name .. ".json", body)
+    self.AutoLoadPending = nil
+    self.CurrentConfig, self.SaveDue, self.SaveTarget = name, nil, nil
     self.ConfigMemory[name] = body
+    if refresh and self.ProfileRefresh then self.ProfileRefresh(name) end
     return name
 end
 
 function Window:LoadConfig(name)
     name = cleanname(name or self.CurrentConfig or "default")
-    self:ImportConfig(self:_readProfile(name))
+    local previous = self.CurrentConfig
+    local body = self:_readProfile(name)
     self.CurrentConfig = name
+    local ok, err = pcall(self.ImportConfig, self, body)
+    if not ok then self.CurrentConfig = previous; error(err, 2) end
+    self.ConfigMemory[name] = body
+    if self.ProfileRefresh then self.ProfileRefresh(name) end
     return name
 end
 
@@ -2924,6 +3889,11 @@ function Window:GetAutoLoad()
     return self.AutoLoadName
 end
 
+local function writeStartup(self, name)
+    writeVerified(self:_configdir() .. "/autoload.txt", name or "")
+    self.AutoLoadName, self.AutoLoadChecked = name, true
+end
+
 function Window:SetAutoLoad(name)
     if name ~= nil and name ~= false and name ~= "" then
         name = cleanname(name)
@@ -2931,18 +3901,20 @@ function Window:SetAutoLoad(name)
     else
         name = nil
     end
-    if writefile then writefile(self:_configdir() .. "/autoload.txt", name or "") end
-    self.AutoLoadName, self.AutoLoadChecked = name, true
+    writeStartup(self, name)
+    if self.ProfileRefresh then self.ProfileRefresh() end
     return self
 end
 
 function Window:LoadAutoConfig()
+    self.AutoLoadPending = nil
     local name = self:GetAutoLoad()
     if name then return self:LoadConfig(name) end
 end
 
 function Window:RenameConfig(oldName, newName)
     oldName, newName = cleanname(oldName), cleanname(newName)
+    assert(self:ConfigExists(oldName), "Profile does not exist")
     if oldName == newName then return oldName end
     assert(string.lower(oldName) ~= string.lower(newName), "Choose a different profile name")
     assert(not self:ConfigExists(newName), "That profile already exists")
@@ -2953,7 +3925,7 @@ function Window:RenameConfig(oldName, newName)
     if writefile then
         assert(isfile and readfile and delfile, "Rename needs file checks, read and delete support")
         local ok, err = pcall(function()
-            writefile(to, body)
+            assert(writefile(to, body) ~= false, "Rename write failed")
             assert(readfile(to) == body, "Rename verification failed")
         end)
         if not ok then
@@ -2963,22 +3935,32 @@ function Window:RenameConfig(oldName, newName)
     end
     self.ConfigMemory[newName] = body
     local ok, err = pcall(function()
-        if startup then self:SetAutoLoad(newName) end
+        if startup then writeStartup(self, newName) end
         if writefile and isfile(from) then
-            delfile(from)
-            assert(not isfile(from), "Could not remove the old profile")
+            assert(readfile(from) == body, "Original profile changed during rename")
+            removeVerified(from)
         end
     end)
     if not ok then
-        if startup and not pcall(self.SetAutoLoad, self, oldName) then
+        -- Never discard a verified copy unless the original still matches it.
+        if writefile then
+            local readable, original = pcall(readfile, from)
+            if not readable or original ~= body then
+                error("Rename incomplete. Verified copy retained in " .. to, 2)
+            end
+        end
+        if startup and not pcall(writeStartup, self, oldName) then
             error("Rename incomplete. Both copies retained. Check the startup profile.")
         end
-        if writefile then pcall(delfile, to) end
+        if writefile and not pcall(removeVerified, to) then
+            error("Rename incomplete. Both profile copies retained.", 2)
+        end
         self.ConfigMemory[newName] = nil
         error(err)
     end
     self.ConfigMemory[oldName] = nil
-    if self.CurrentConfig == oldName then self.CurrentConfig, self.SaveDue = newName, nil end
+    if self.CurrentConfig == oldName then self.CurrentConfig, self.SaveDue, self.SaveTarget = newName, nil, nil end
+    if self.ProfileRefresh then self.ProfileRefresh(newName) end
     return newName
 end
 
@@ -2986,36 +3968,39 @@ function Window:DeleteConfig(name)
     name = cleanname(name)
     local path = self:_configdir() .. "/" .. name .. ".json"
     local startup = self:GetAutoLoad() == name
+    if startup then writeStartup(self, nil) end
     if writefile and (not isfile or isfile(path)) then
-        assert(delfile, "File deletion unavailable")
-        delfile(path)
-        assert(not isfile or not isfile(path), "Could not delete profile")
+        local ok, err = pcall(removeVerified, path)
+        if not ok then
+            if startup and self:ConfigExists(name) then writeStartup(self, name) end
+            error(err, 2)
+        end
     end
-    if startup then self:SetAutoLoad(nil) end
     self.ConfigMemory[name] = nil
-    if self.CurrentConfig == name then self.CurrentConfig, self.SaveDue, self.AutoSave = nil, nil, false end
+    if self.CurrentConfig == name then self.CurrentConfig, self.SaveDue, self.SaveTarget, self.AutoSave = nil, nil, nil, false end
+    if self.ProfileRefresh then self.ProfileRefresh() end
     return name
 end
 function Window:ResetConfig()
+    local values = {}
     for _, c in ipairs(self.Order) do
-        if not c.Destroyed and not c.Transient and c.Kind ~= "ButtonRow" and c.Kind ~= "Separator" and c.Kind ~= "Label" then
-            if c.DefaultValue ~= nil then
-                local v = type(c.DefaultValue) == "table" and table.clone(c.DefaultValue) or c.DefaultValue
-                pcall(c.Set, c, v)
-            end
-            if c.DefaultColor and c.Kind == "ColorToggle" then
-                pcall(c.SetColor, c, c.DefaultColor)
-            end
-            if c.DefaultHotkey and c.Hotkey then
-                pcall(c.BindHotkey, c, c.DefaultHotkey.Key, c.DefaultHotkey.Mode)
-            end
-        end
+        if c.Transient or c.Destroyed or c.Kind == "ButtonRow" or c.Kind == "Separator" or c.Kind == "Label" then continue end
+        local value = copyValue(c.DefaultValue)
+        if c.Kind == "Dropdown" and not c.Multi and not c.OptionLabels[value] then value = c.Options[1] end
+        local v = {kind = c.Kind, value = value}
+        local color = c.DefaultColor
+        if color then v.color = {color.R, color.G, color.B} end
+        if c.DefaultHotkey then v.key, v.mode = c.DefaultHotkey.Key, c.DefaultHotkey.Mode end
+        values[c.Id] = v
     end
+    self:ApplyConfigData({format = "holy-ui", version = 1, values = values})
+    self:_queueSave()
     return self
 end
 function Window:SetAutoSave(enabled, configName)
     if configName then self.CurrentConfig = cleanname(configName) end
-    self.AutoSave, self.SaveDue = enabled == true, nil
+    self.AutoSave, self.SaveDue, self.SaveTarget = enabled == true, nil, nil
+    if self.ProfileRefresh then self.ProfileRefresh(configName) end
     return self
 end
 function Window:ListConfigs(sortBy)
@@ -3025,21 +4010,22 @@ function Window:ListConfigs(sortBy)
         if ok and type(files) == "table" then
             for _, path in ipairs(files) do
                 local name = path:gsub("\\", "/"):match("([^/]+)%.json$")
-                if name and not seen[name] then seen[name] = true; names[#names + 1] = name end
+                if name and not seen[name] and pcall(cleanname, name) then seen[name] = true; names[#names + 1] = name end
             end
         end
     end
     for name in pairs(self.ConfigMemory) do
-        if not seen[name] then seen[name] = true; names[#names + 1] = name end
+        if not seen[name] and self:ConfigExists(name) then seen[name] = true; names[#names + 1] = name end
     end
     if sortBy == "Date" or sortBy == "Author" then
         local meta = {}
         for _, name in ipairs(names) do
             local ok, d = pcall(function()
-                local raw = (readfile and (not isfile or isfile(self.ConfigFolder .. "/" .. name .. ".json"))) and readfile(self.ConfigFolder .. "/" .. name .. ".json") or self.ConfigMemory[name]
+                local raw = self:_readProfile(name)
                 return HTTP:JSONDecode(raw)
             end)
-            meta[name] = ok and d or {}
+            if not ok or type(d) ~= "table" then d = {} end
+            meta[name] = {updated = finite(d.updated) and d.updated or 0, author = type(d.author) == "string" and d.author or ""}
         end
         table.sort(names, function(a, b)
             local av = sortBy == "Date" and (meta[a].updated or 0) or tostring(meta[a].author or "")
@@ -3055,14 +4041,50 @@ end
 function Window:SetConfigProvider(provider)
     assert(type(provider) == "table" and type(provider.Save) == "function" and type(provider.Load) == "function", "Config provider requires Save(name,json) and Load(name)")
     self.ConfigProvider = provider
+    if self.CloudControl then self.CloudControl:SetDisabled(false) end
     return self
 end
 function Window:SyncConfig(name)
     name = cleanname(name or self.CurrentConfig or "default")
-    local body = self:ExportConfig()
-    if self.ConfigProvider then self.ConfigProvider.Save(name, body) else self:SaveConfig(name) end
+    if self.ConfigProvider then
+        assert(self.ConfigProvider.Save(name, self:ExportConfig()) ~= false, "Profile sync failed")
+    else
+        self:SaveConfig(name)
+    end
     return self
 end
+
+function Window:LoadSyncedConfig(name)
+    assert(not self.Destroyed, "Destroyed window")
+    local provider = self.ConfigProvider
+    assert(provider and type(provider.Load) == "function", "Config provider is unavailable")
+    name = cleanname(name or self.CurrentConfig or "default")
+    local folder, active = self.ConfigFolder, self.CurrentConfig
+    local body = provider.Load(name)
+    assert(self.ConfigProvider == provider and self.CurrentConfig == active and self.ConfigFolder == folder,
+        "Profile changed during provider load")
+    -- A provider import stays unsaved until the user chooses a local destination.
+    self:ImportConfig(body)
+    self.CurrentConfig = nil
+    self:SetAutoSave(false)
+    return name
+end
+
+function Window:_watchProfiles(refresh)
+    local previous = self.ProfileRefresh
+    self.ProfileRefresh = function(prefer)
+        if self.Destroyed then return end
+        if previous then previous(prefer) end
+        local ok, err = pcall(refresh, prefer)
+        if not ok then self:Notify("Error", "Could not refresh profiles. " .. tostring(err)) end
+    end
+    self.ProfileRefresh(self.CurrentConfig)
+end
+function Window:_profileDialog(title, message, accept, options)
+    self:Dialog(title, message, accept, options)
+    self.DialogMotion.ProfileAction = true
+end
+
 function Window:_transfer(exporting)
     local json = exporting and self:ExportConfig() or ""
     if exporting and setclipboard then
@@ -3072,7 +4094,7 @@ function Window:_transfer(exporting)
             return
         end
     end
-    self:Dialog(exporting and "Export settings" or "Import settings",
+    self:_profileDialog(exporting and "Export settings" or "Import settings",
         exporting and "Select and copy the JSON below." or "Paste JSON to replace current settings. Save to keep a copy.",
         function(value)
             if exporting then return end
@@ -3080,8 +4102,8 @@ function Window:_transfer(exporting)
             if not ok then
                 return false, "Check the JSON and profile values. " .. tostring(err)
             end
-            self:SetAutoSave(false)
             self.CurrentConfig = nil
+            self:SetAutoSave(false)
             self:Notify("Info", "Imported. Save as a profile to keep these settings.")
         end, {Text = json, ReadOnly = exporting, Multiline = true, Confirm = exporting and "Done" or "Import"})
 end
@@ -3098,6 +4120,8 @@ function Window:BuildConfigSection(target, opts)
         Searchable = true, EmptyText = "None", Placeholder = "Choose profile"})
     local automatic, startup, actions, manage
     local function refresh(prefer)
+        if status.Destroyed or selected.Destroyed or automatic.Destroyed or startup.Destroyed then return end
+        self:_checkActiveProfile()
         local names = self:ListConfigs()
         selected:SetOptions(names, table.find(names, prefer or "") and prefer or nil, true)
         automatic:Set(self.AutoSave == true, true)
@@ -3126,11 +4150,10 @@ function Window:BuildConfigSection(target, opts)
                 local function save()
                     self:SaveConfig(n)
                     name:Set("", true)
-                    refresh(n)
                     return "Saved " .. n
                 end
                 if self:ConfigExists(n) and n ~= self.CurrentConfig then
-                    self:Dialog("Overwrite profile", 'Replace "' .. n .. '"?', function() run(save) end)
+                    self:_profileDialog("Overwrite profile", 'Replace "' .. n .. '"?', function() return run(save) end)
                     return
                 end
                 return save()
@@ -3139,31 +4162,33 @@ function Window:BuildConfigSection(target, opts)
             if i == 2 then
                 self:LoadConfig(n)
                 name:Set("", true)
-                refresh(n)
                 return "Loaded " .. n
             end
-            self:Dialog("Delete profile", 'Delete "' .. n .. '"?', function()
-                run(function() self:DeleteConfig(n); refresh(); return "Deleted " .. n end)
+            self:_profileDialog("Delete profile", 'Delete "' .. n .. '"?', function()
+                return run(function() self:DeleteConfig(n); return "Deleted " .. n end)
             end)
             return
         end)
     end)
     manage = group:ButtonRow({Labels = {"Rename", "Refresh"}, Primary = false}, function(i)
-        if i == 2 then refresh(); return end
+        if i == 2 then
+            if readfile then self.AutoLoadName, self.AutoLoadChecked = nil, false end
+            self.ProfileRefresh()
+            return
+        end
         if not selected.Value then self:Notify("Warning", "Choose a profile first"); return end
         local old = selected.Value
-        self:Dialog("Rename profile", "Choose a new name for " .. old, function(value)
+        self:_profileDialog("Rename profile", "Choose a new name for " .. old, function(value)
             return run(function()
                 local n = self:RenameConfig(old, value)
-                refresh(n)
                 return "Renamed to " .. n
             end)
         end, {Text = old, Confirm = "Rename"})
     end)
     group:ButtonRow({Labels = {"Export", "Import", "Reset"}, Primary = false}, function(i)
         if i < 3 then self:_transfer(i == 1); return end
-        self:Dialog("Reset settings", "Restore the default control values?", function()
-            run(function() self:ResetConfig(); return "Defaults restored" end)
+        self:_profileDialog("Reset settings", "Restore the default control values?", function()
+            return run(function() self:ResetConfig(); return "Defaults restored" end)
         end)
     end)
     automatic = group:Toggle("Auto save", {Transient = true, Callback = function(enabled)
@@ -3184,9 +4209,9 @@ function Window:BuildConfigSection(target, opts)
     selected:OnChanged(function(value)
         startup:Set(value ~= nil and self:GetAutoLoad() == value, true)
     end)
-    self.ProfileRefresh = refresh
-    refresh(self.CurrentConfig)
-    if opts.AutoLoad ~= false then self.AutoLoadPending = true end
+    self:_watchProfiles(refresh)
+    -- False allows a manager to opt in. Nil means startup was already resolved.
+    if opts.AutoLoad ~= false and self.AutoLoadPending ~= nil then self.AutoLoadPending = true end
     return group
 end
 
@@ -3209,17 +4234,17 @@ function Window:_stepDialog(dt)
     d.Card.Position = UDim2.new(0.5, 0, 0.5, 8 * (1 - shown))
     d.Card.GroupTransparency = 1 - shown
     d.Card.BackgroundColor3 = surface
-    d.Title.TextColor3 = t.text
-    d.Message.TextColor3 = d.Invalid and warningInk(surface) or t.text:Lerp(t.muted, 0.25)
+    d.Title.TextColor3 = t.popText
+    d.Message.TextColor3 = d.Invalid and t.warningText or t.dialogMessage
     if d.Input then
         d.Focus = approach(d.Focus or 0, d.Focused and 1 or 0, 14, dt)
-        d.Input.TextColor3, d.Input.PlaceholderColor3 = t.text, t.muted
         d.Input.BackgroundColor3 = t.panel:Lerp(t.accent, d.Focus * 0.065)
+        d.Input.TextColor3, d.Input.PlaceholderColor3 = t.focusText, t.focusHint
     end
     for i, action in ipairs(d.Actions) do
         local hover = updateHover(action, not d.Closing, dt)
         if i == 1 then
-            action.Gradient.Color = ColorSequence.new(light(t.accent, 0.16 + 0.1 * hover), light(t.accent, 0.08 * hover))
+            action.Gradient.Color = hover == 0 and t.primaryGradient or primaryGradient(t, hover)
             action.Text.TextColor3 = t.on_accent
         else
             action.Gui.BackgroundColor3 = fieldcolor(t, hover)
@@ -3228,11 +4253,21 @@ function Window:_stepDialog(dt)
     end
 end
 
+function Window:_closeDialog()
+    local d = self.DialogMotion
+    if not d or d.Closing then return end
+    d.Closing, d.Start, d.Age = true, d.Shown, 0
+    if d.Input then d.Input:ReleaseFocus(false) end
+    self.DialogGui = nil
+    d.Cover.Interactable, d.Cover.Modal, d.Cover.Active = false, false, false
+    self.Panel.Interactable, self.HudLayer.Interactable = self.Open, self.Open
+end
+
 function Window:Dialog(title, message, onAccept, withInput)
+    self:_stopEditing()
     if self.DialogMotion then self.DialogMotion.Cover:Destroy() end
     self:ClosePopups()
-    if self.Binding then self.Binding.Waiting = false; self.Binding = nil end
-    self.Drag = nil
+    self.Panel.Interactable, self.HudLayer.Interactable = false, false
     local options = type(withInput) == "table" and withInput or {Multiline = true}
     local cover = instance("TextButton", {
         Name = "Dialog", Text = "", AutoButtonColor = false,
@@ -3250,6 +4285,7 @@ function Window:Dialog(title, message, onAccept, withInput)
     local scale = instance("UIScale", {Scale = 1}, box)
     local ti = text(box, "Title", title, 16, 8, 358, 32, 20, 600)
     ti.ZIndex = 502
+    ti.TextTruncate = Enum.TextTruncate.AtEnd
     local msg = text(box, "Message", message, 16, 44, 358, 40, 15)
     msg.TextWrapped = true
     msg.TextTruncate = Enum.TextTruncate.AtEnd
@@ -3270,14 +4306,14 @@ function Window:Dialog(title, message, onAccept, withInput)
         }, box)
         radius(input, 3)
         d.Input = input
-        connect(self, input.Focused, function() d.Focused = true end)
-        connect(self, input.FocusLost, function() d.Focused = false end)
+        input.Focused:Connect(function() d.Focused = true end)
+        input.FocusLost:Connect(function() d.Focused = false end)
         instance("UIPadding", {
             PaddingLeft = UDim.new(0, 8), PaddingRight = UDim.new(0, 8),
             PaddingTop = UDim.new(0, 6), PaddingBottom = UDim.new(0, 6),
         }, input)
         if options.ReadOnly then
-            connect(self, input:GetPropertyChangedSignal("Text"), function()
+            input:GetPropertyChangedSignal("Text"):Connect(function()
                 if input.Text ~= options.Text then input.Text = options.Text end
             end)
         end
@@ -3308,14 +4344,10 @@ function Window:Dialog(title, message, onAccept, withInput)
                     return
                 end
             end
-            if input then input:ReleaseFocus() end
-            d.Closing, d.Start, d.Age = true, d.Shown, 0
-            self.DialogGui = nil
-            cover.Interactable, cover.Modal = false, false
-            if self.ProfileRefresh then self.ProfileRefresh() end
+            self:_closeDialog()
         end)
         hit.ZIndex = 504
-        local state = trackHover(self, hit)
+        local state = trackHover(hit)
         state.Gui, state.Text = b, tx
         if i == 1 then
             b.BackgroundColor3 = Color3.new(1, 1, 1)
@@ -3331,9 +4363,9 @@ function Window:GetKeyConflicts(key, except)
     local result = {}
     key = keystring(key)
     if key == "None" then return result end
-    if key == self.MenuKey then table.insert(result, "Menu") end
+    if key == self.MenuKey and (not self.MenuControl or except ~= self.MenuControl) then table.insert(result, "Menu") end
     for _, c in ipairs(self.Order) do
-        if c ~= except and not c.Destroyed and (not except or not except.Mirrored or c.Hotkey ~= except.Mirrored) then
+        if c ~= self.MenuControl and c ~= except and not c.Destroyed and (not except or not except.Mirrored or c.Hotkey ~= except.Mirrored) then
             if (c.Hotkey and c.Hotkey.Key == key) or (c.Kind == "Keybind" and not c.Mirrored and c.Value == key) then
                 table.insert(result, c.Id)
             end
@@ -3353,21 +4385,40 @@ function Window:ListKeyConflicts()
     add(self.MenuKey, "Menu")
     for _, c in ipairs(self.Order) do
         if c.Hotkey then add(c.Hotkey.Key, c.Id) end
-        if c.Kind == "Keybind" and not c.Mirrored then add(c.Value, c.Id) end
+        if c ~= self.MenuControl and c.Kind == "Keybind" and not c.Mirrored then add(c.Value, c.Id) end
     end
     return conflicts
 end
 
 function Window:FeedInput(key, pressed)
     key = keystring(key)
-    if self.Destroyed or (self.DialogGui and pressed) then return end
+    if self.Destroyed or key == "None" or key == "Unknown" or key == "Touch" then return end
+    local focused = pressed and UIS:GetFocusedTextBox()
+    if focused and not focused:IsDescendantOf(self.Gui) then return end
+    if self.DialogGui and pressed then
+        if key == "Escape" and not self.DialogMotion.Busy then self:_closeDialog() end
+        return
+    end
+    if focused then
+        if key ~= "Escape" then return end
+        focused:ReleaseFocus(false)
+        for i = #self.Popups, 1, -1 do
+            local popup = self.Popups[i]
+            if popup.Open and focused:IsDescendantOf(popup.Gui) then popup:Close(); break end
+        end
+        return
+    end
     if self.Binding and pressed then
         local c = self.Binding
+        self.Binding, c.Waiting = nil, false
         if key == "Escape" or key == "MouseButton1" then
-            c.Waiting = false
+            return
         elseif key == "Backspace" or key == "Delete" then
-            c:Set("None")
-            c.Waiting = false
+            if c == self.MenuControl then
+                self:Notify("Warning", "Choose a key to reopen the menu")
+            else
+                c:Set("None")
+            end
         else
             local conflicts = self:GetKeyConflicts(key, c)
             if #conflicts > 0 then
@@ -3377,16 +4428,21 @@ function Window:FeedInput(key, pressed)
                 c.ConflictUntil = nil
                 c:Set(key)
             end
-            c.Waiting = false
         end
-        self.Binding = nil
         return
+    end
+    if pressed and key == "Escape" then
+        for i = #self.Popups, 1, -1 do
+            if self.Popups[i].Open then self.Popups[i]:Close(); return end
+        end
     end
     if pressed and key == self.MenuKey then
         self:Toggle()
         return
     end
-    for _, slot in ipairs(self.Hotkeys) do
+    -- A callback may remove itself or a sibling while handling this event.
+    local slots, controls = table.clone(self.Hotkeys), table.clone(self.Order)
+    for _, slot in ipairs(slots) do
         local c = slot.Control
         if c and not c.Destroyed and slot.Key == key and key ~= "None" and not c.Disabled then
             if slot.Mode == "Hold" and (pressed or slot.Held) then
@@ -3397,7 +4453,7 @@ function Window:FeedInput(key, pressed)
             end
         end
     end
-    for _, c in ipairs(self.Order) do
+    for _, c in ipairs(controls) do
         if not c.Destroyed and not c.Disabled and c.Kind == "Keybind" and not c.Mirrored
             and c.Value == key and key ~= "None" and c.TriggerHandler then
             if pressed and not c.PressedKey then
@@ -3411,49 +4467,56 @@ function Window:FeedInput(key, pressed)
 end
 function Window:BindInputProvider(provider) assert(type(provider) == "function"); self.InputProvider = provider; return self end
 
+function Window:_scrollGroupAt(p)
+    local page = self.Tabs[self.ActiveTab]
+    if not page or not self.Open or self.DialogGui or self.Drag then return end
+    -- Equal display orders follow creation order. A modal covers its whole screen.
+    for i = #Holy.Windows, 1, -1 do
+        local other = Holy.Windows[i]
+        if other == self then break end
+        if other:_isPointerOverUI(p) then return end
+    end
+    for _, toast in ipairs(self.Toasts) do
+        if toast.Hit.Interactable ~= false and inside(toast.Gui, p) then return end
+    end
+    for _, pop in ipairs(self.Popups) do
+        if pop.Open and inside(pop.Gui, p) then return end
+    end
+    for _, g in ipairs(page.Groups) do
+        if not g.Collapsed and g.MaxScroll > 0 and g.View.Interactable and not g.Gui.Parent.ScrollingEnabled
+            and inside(g.Gui.Parent, p) and inside(g.View, p) then return g end
+    end
+end
+
 function Window:_pointer(p)
     local d = self.Drag
     if not d then return end
-    if d.Kind == "Slider" then
+    if d.Kind == "Scroll" then
+        local g = d.Group
+        g.ScrollTarget = clamp(d.Start + (d.Y - p.Y) / self.DisplayScale, 0, g.MaxScroll)
+    elseif d.Kind == "Slider" then
         d.Control:_frompointer(p)
     elseif d.Kind == "SV" or d.Kind == "Hue" then
         d.Control:_colorfrompointer(d.Kind, p)
     elseif d.Kind == "Window" then
         self.UserMoved = true
-        self.Position = V(clamp(p.X - d.Offset.X, 0, math.max(0, self.Viewport.X - 80)), clamp(p.Y - d.Offset.Y, 0, math.max(0, self.Viewport.Y - 48)))
+        self.Position = V(clamp(p.X - d.Offset.X, 0, math.max(0, self.Viewport.X - self.Width * self.DisplayScale)),
+            clamp(p.Y - d.Offset.Y, 0, math.max(0, self.Viewport.Y - self.Height * self.DisplayScale)))
         self.Root.Position = U(self.Position.X, self.Position.Y)
     elseif d.Kind == "Hud" then
-        d.Hud.Target = V(clamp(p.X - d.Offset.X, 0, self.Viewport.X - d.Hud.Width * self.DPI / 100), clamp(p.Y - d.Offset.Y, 0, self.Viewport.Y - 40 * self.DPI / 100))
+        d.Hud.Target = V(clamp(p.X - d.Offset.X, 0, math.max(0, self.Viewport.X - d.Hud.Width * self.DisplayScale)),
+            clamp(p.Y - d.Offset.Y, 0, math.max(0, self.Viewport.Y - d.Hud.Height * self.DisplayScale)))
         d.Hud.Position = d.Hud.Target
     end
 end
 
-function Window:_update(dt)
-    if self.Destroyed then return end
-    if self.AutoLoadPending and #self.Order > 0 then
-        self.AutoLoadPending = nil
-        local ok, name = pcall(self.LoadAutoConfig, self)
-        if not ok then self:Notify("Error", tostring(name))
-        elseif name then
-            if self.ProfileRefresh then self.ProfileRefresh(name) end
-            self:Notify("Info", "Loaded " .. name)
-        end
-    end
-    dt = clamp(dt, 0, 0.1)
-    local camera = WS.CurrentCamera
-    if camera then
-        local vp = clone(camera).ViewportSize
-        if vp ~= self.Viewport then self.Viewport = vp; self:Layout() end
-    end
-
+function Window:_drawMenu(dt)
     local t = self.Theme
-    if self.DialogMotion then self:_stepDialog(dt) end
-    self.OpenShown = approach(self.OpenShown, self.Open and 1 or 0, 12, dt)
     local reveal = ease(self.OpenShown)
-    local effScale = (self.DPI / 100) * (0.97 + 0.03 * reveal)
+    local effScale = self.DisplayScale * (0.97 + 0.03 * reveal)
     self.Scale.Scale = effScale
-    local cx = self.Position.X + (self.Width * (self.DPI / 100)) * 0.5
-    local cy = self.Position.Y + (self.Height * (self.DPI / 100)) * 0.5
+    local cx = self.Position.X + self.Width * self.DisplayScale * 0.5
+    local cy = self.Position.Y + self.Height * self.DisplayScale * 0.5
     self.Root.Position = U(cx - (self.Width * effScale) * 0.5, cy - (self.Height * effScale) * 0.5)
     self.Panel.Visible = self.OpenShown > 0.005
     self.Panel.GroupTransparency = 1 - reveal
@@ -3463,15 +4526,16 @@ function Window:_update(dt)
     size(self.PanelShadow, -36, -36, self.Width + 72, self.Height + 72)
 
     self.Header.BackgroundColor3 = Color3.new(1, 1, 1)
-    self.HeaderGradient.Color = ColorSequence.new(light(t.surface, 0.03), t.surface)
+    self.HeaderGradient.Color = t.panelGradient
     self.Footer.BackgroundColor3 = t.surface
-    self.HeaderDivider.BackgroundColor3 = t.accent
-    self.HeaderDividerGradient.Color = ColorSequence.new(t.accent)
+    self.HeaderDivider.BackgroundColor3 = Color3.new(1, 1, 1)
+    self.HeaderDividerGradient.Color = t.dividerGradient
+    self.HeaderDivider.BackgroundTransparency = 0.65
     if self.HeaderDividerGlow then self.HeaderDividerGlow.ImageColor3 = t.accent end
-    self.Logo.ImageColor3 = t.accent
+    self.Logo.ImageColor3 = t.accentText
 
     for _, tab in ipairs(self.Tabs) do
-        local tb = tab.Label.TextBounds.X
+        local tb = tab.Measure.TextBounds.X
         if tb > 0 and math.abs(tb - (tab.TextWidth or 0)) > 0.5 then
             self:_layoutTabs()
             break
@@ -3480,48 +4544,64 @@ function Window:_update(dt)
 
     local selected = self.Tabs[self.ActiveTab]
     if selected then
-        local targetL, targetR = selected.MarkX, selected.MarkX + selected.MarkWidth
-        if not self.PillLeft then self.PillLeft, self.PillRight = targetL, targetR end
-        local mid = (self.PillLeft + self.PillRight) * 0.5
-        local targetmid = (targetL + targetR) * 0.5
-        local near = math.abs(mid - targetmid) < 0.4
-        self.PillLeft = approach(self.PillLeft, targetL, near and 24 or targetmid < mid and 26 or 8, dt)
-        self.PillRight = approach(self.PillRight, targetR, near and 24 or targetmid > mid and 26 or 8, dt)
-        local pw = math.max(12, self.PillRight - self.PillLeft)
-        local ph = clamp(32 * math.sqrt(selected.MarkWidth / pw), 16, 38)
-        local py = (48 - ph) * 0.5
-        size(self.Pill, self.PillLeft, py, pw, ph)
+        -- Keep the fill on the visible page. Only the underline travels across other labels.
+        self.TabAge = math.min(TAB_DURATION, self.TabAge + dt)
+        local progress = ease(self.TabAge / TAB_DURATION)
+        local center = selected.MarkX + selected.MarkWidth * 0.5
+        local half = clamp(selected.MarkWidth * 0.31, 12, 44)
+        local left, right = center - half, center + half
+        if self.TabFromLeft and self.TabAge < TAB_DURATION then
+            local delta = center - (self.TabFromLeft + self.TabFromRight) * 0.5
+            local stretch = math.min(10, math.abs(delta) * 0.1) * 4 * progress * (1 - progress)
+            left = self.TabFromLeft + (left - self.TabFromLeft) * progress - stretch
+            right = self.TabFromRight + (right - self.TabFromRight) * progress + stretch
+        end
+        self.PillLeft, self.PillRight = left, right
+        size(self.TabLine, left, 44, right - left, 3)
+        self.TabLine.BackgroundColor3 = t.tabAccent
+        local inset = (1 - progress) * 2
+        size(self.Pill, selected.MarkX + inset, 7 + inset, selected.MarkWidth - inset * 2, 32 - inset * 2)
         self.Pill.BackgroundColor3 = Color3.new(1, 1, 1)
-        self.PillGradient.Color = ColorSequence.new(light(t.accent, 0.16), t.accent)
-        size(self.PillShadow, self.PillLeft - 16, py - 13, pw + 32, ph + 32)
+        self.PillGradient.Color = t.primaryGradient
+        self.PillEdge.Color, self.PillEdge.Transparency = t.tabAccent, t.tabEdgeFade
+        size(self.PillShadow, selected.MarkX - 14, -5, selected.MarkWidth + 28, 60)
         self.PillShadow.ImageColor3 = t.accent
+        self.PillShadow.ImageTransparency = 0.83 - (1 - progress) * 0.15
     end
 
     local mouse = UIS:GetMouseLocation()
-    local activeInk = luminance(t.panel) > 0.5 and Color3.new() or Color3.new(1, 1, 1)
-    for i, tab in ipairs(self.Tabs) do
-        tab.Shown = approach(tab.Shown, i == self.ActiveTab and 1 or 0, 9, dt)
+    local interactive = self.Open and not self.DialogGui and not self.Drag
+    local overStrip = interactive and inside(self.TabStrip, mouse)
+    for i, arrow in ipairs(self.TabArrows) do
+        if not arrow.Hit.Visible then continue end
+        arrow.Hover = approach(arrow.Hover, interactive and inside(arrow.Hit, mouse) and 1 or 0, 16, dt)
+        arrow.Icon.ImageColor3 = t.muted:Lerp(t.tabAccent, arrow.Hover)
+        arrow.Icon.ImageTransparency = (i == 1 and self.ActiveTab == 1 or i == 2 and self.ActiveTab == #self.Tabs) and 0.55 or 0
+    end
+    local viewLeft = self.TabStrip.CanvasPosition.X
+    local viewRight = viewLeft + self.TabViewWidth
+    for _, tab in ipairs(self.Tabs) do
+        local active = tab == selected
+        -- During manual scrolling a very wide tab can occupy the entire viewport.
+        local overlap = math.min(viewRight, tab.TabX + tab.TabWidth) - math.max(viewLeft, tab.TabX)
+        local visible = active or overlap >= tab.TabWidth - 0.5 or overlap >= self.TabViewWidth * 0.5
+        tab.Hit.Visible, tab.Label.Visible = visible, visible
+        tab.Shown = approach(tab.Shown, active and 1 or 0, 9, dt)
         tab.Gui.GroupTransparency = 1 - ease(tab.Shown)
-        tab.Hover = approach(tab.Hover, inside(tab.Hit, mouse) and 1 or 0, 16, dt)
-        local coverage = self.PillLeft and clamp((math.min(self.PillRight, tab.MarkX + tab.MarkWidth) - math.max(self.PillLeft, tab.MarkX)) / tab.MarkWidth, 0, 1) or 0
-        local col = t.muted:Lerp(activeInk, math.max(coverage, tab.Hover * 0.35))
-        tab.Label.TextColor3 = col
-        local lift = clamp((luminance(col) - 0.45) / 0.55, 0, 1)
-        if lift > 0.08 then
-            tab.ShadowLabel.TextColor3 = luminance(col) > 0.55 and Color3.new() or Color3.new(1, 1, 1)
-            tab.ShadowLabel.TextTransparency = 1 - (luminance(col) > 0.55 and 0.5 or 0.4) * lift
-        else
-            tab.ShadowLabel.TextTransparency = 1
-        end
+        tab.Hover = approach(tab.Hover, not active and overStrip and inside(tab.Hit, mouse) and 1 or 0, 16, dt)
+        tab.HoverFill.Visible = visible and not active and tab.Hover > 0
+        tab.HoverFill.BackgroundColor3 = t.tabHover
+        tab.HoverFill.BackgroundTransparency = 1 - tab.Hover
+        tab.Label.TextColor3 = active and t.on_accent or t.muted:Lerp(t.tabHoverText, tab.Hover)
     end
 
-    self:_syncControls()
-    local drawing = self.Open or self.Panel.Visible
-    if selected then selected:_stepLayout(dt, not drawing) end
-    for _, group in ipairs(self.Groups) do
-        if drawing and group.Gui.Visible and group.Tab.Gui.Visible then
+    if selected then
+        selected:_stepLayout(dt)
+        for _, group in ipairs(selected.Groups) do
+            if not group.Gui.Visible then continue end
             group.Gui.BackgroundColor3 = Color3.new(1, 1, 1)
-            group.Gradient.Color = ColorSequence.new(light(t.group, 0.018), t.group)
+            group.Gradient.Color = t.groupGradient
+            group.Gui.Parent.ScrollBarImageColor3 = t.muted
             group.Header:Update(t, group.Width, t.group, group.Risky and 64 or 8, group.Arrow.Visible and 32 or 8)
             local hovering = group.OverHeader and group.CollapseHit.Visible and self.Open
             group.HeaderHover = approach(group.HeaderHover, hovering and 1 or 0, 14, dt)
@@ -3533,46 +4613,55 @@ function Window:_update(dt)
                 group.ThumbShown, group.Thumb.BackgroundTransparency = 0, 1
                 continue
             end
-            group.Scroll = approach(group.Scroll, group.ScrollTarget, 14, dt)
+            local swiping = self.Drag and self.Drag.Group == group
+            group.Scroll = swiping and group.ScrollTarget or approach(group.Scroll, group.ScrollTarget, 14, dt)
             group.Content.Position = U(14, 12 - group.Scroll)
-            local over = isvisible(group.Gui) and inside(group.Gui, mouse)
+            local over = swiping or (inside(group.Gui.Parent, mouse) and inside(group.Gui, mouse))
             group.ThumbShown = approach(group.ThumbShown, over and group.MaxScroll > 0.5 and group.Expansion == 1 and 1 or 0, 12, dt)
             group.Thumb.BackgroundColor3 = t.muted
             group.Thumb.BackgroundTransparency = 1 - 0.72 * group.ThumbShown
             local track = math.max(1, group.Height - 44)
-            local th = clamp(track * (group.Height / (group.Height + group.MaxScroll)), math.min(18, track), track)
+            local viewHeight = math.max(1, group.Height - GROUP_HEADER)
+            local th = clamp(track * viewHeight / (viewHeight + group.MaxScroll), math.min(18, track), track)
             size(group.Thumb, group.Width - 8, 4 + (track - th) * (group.MaxScroll > 0 and group.Scroll / group.MaxScroll or 0), 3, th)
         end
     end
 
-    if drawing then
-        for _, c in ipairs(self.Order) do
-            local parent = c.Parent
-            local popup = parent.OwnerControl and parent.OwnerControl.ExtrasPopup or parent.Popup
-            if not c.Destroyed and c.Gui.Visible and (not parent.Collapsed or parent.View.Visible)
-                and (not parent.Tab or parent.Tab.Gui.Visible)
-                and (not popup or popup.Open or popup.Shown > 0.005) then
-                c:_update(dt)
+    if selected then
+        for _, group in ipairs(selected.Groups) do
+            if not group.Gui.Visible or not group.View.Visible then continue end
+            for _, control in ipairs(group.Controls) do
+                if control.Gui.Visible then control:_update(dt) end
             end
         end
     end
     for _, p in ipairs(self.Popups) do
+        if not p.Open and not p.Gui.Visible then continue end
         p:Update(dt)
         if not p.Gui.Visible then continue end
+        local container = p.ExtrasContainer or p.Container
+        if container then
+            for _, control in ipairs(container.Controls) do
+                if control.Gui.Visible then control:_update(dt) end
+            end
+        end
         if p.Header then p.Header:Update(t, p.Width, popcolor(t)) end
         if p.Divider then
-            p.Divider.BackgroundColor3 = t.accent
-            p.DivGradient.Color = ColorSequence.new(t.accent)
+            p.Divider.BackgroundColor3 = Color3.new(1, 1, 1)
+            p.DivGradient.Color = t.dividerGradient
             if p.DivGlow then p.DivGlow.ImageColor3 = t.accent end
         end
     end
 
     local hoverIndex = nil
     for i, b in ipairs(self.FooterButtons) do
-        local over = inside(b.Hit, mouse)
+        local over = self.Open and not self.DialogGui and inside(b.Hit, mouse)
         if over then hoverIndex = i end
         b.Hover = approach(b.Hover, over and 1 or 0, 16, dt)
-        b.Icon.ImageColor3 = t.icon:Lerp(t.accent, math.max(b.Hover, self.FooterPopupIndex == i and self.FooterPopup and self.FooterPopup.Shown or 0))
+        local shown = self.FooterPopupIndex == i and self.FooterPopup and self.FooterPopup.Shown or 0
+        b.Icon.ImageColor3 = t.icon:Lerp(t.tabAccent, math.max(b.Hover, shown))
+        b.Highlight.BackgroundColor3 = t.tabAccent
+        b.Highlight.BackgroundTransparency = 1 - math.max(0.09 * b.Hover, 0.17 * shown)
     end
     if hoverIndex then
         if self.TooltipIndex == hoverIndex then self.TooltipTimer += dt else self.TooltipIndex = hoverIndex; self.TooltipTimer = 0 end
@@ -3588,31 +4677,41 @@ function Window:_update(dt)
         local index = hoverIndex or self.TooltipLastIndex or 1
         self.TooltipLastIndex = index
         self.TooltipText.Text = ({"Display", "Themes", "Settings"})[index]
-        self.TooltipText.TextColor3 = t.text
+        self.TooltipText.TextColor3 = t.tooltipText
         self.TooltipSurface.BackgroundColor3 = shift(t, popcolor(t), 0.05)
         local tw = self.TooltipText.TextBounds.X
         local width = tw + 18
         local ap, az = guiPosition(self.FooterButtons[index].Icon), self.FooterButtons[index].Icon.AbsoluteSize
-        local scale = self.DPI / 100
-        size(self.Tooltip, (ap.X + az.X * 0.5) / scale - width * 0.5, ap.Y / scale - 34 - 8 + (1 - ease(self.TooltipShown)) * 4, width, 24)
+        local scale = self.DisplayScale
+        local x = clamp((ap.X + az.X * 0.5) / scale - width * 0.5, 4, math.max(4, self.Viewport.X / scale - width - 4))
+        size(self.Tooltip, x, math.max(4, ap.Y / scale - 42 + (1 - ease(self.TooltipShown)) * 4), width, 24)
         size(self.TooltipSurface, 0, 0, width, 24)
         size(self.TooltipText, 9, 3, tw, 18)
     end
 
     self.Greeting.TextColor3 = t.text
     self.Greeting.RichText = true
-    self.Greeting.Text = 'Hello, <font color="' .. rgbTag(t.accent) .. '">' .. escapeXml(self.Username) .. "</font>"
+    self.Greeting.Text = 'Hello, <font color="' .. rgbTag(t.accentText) .. '">' .. escapeXml(self.Username) .. "</font>"
+end
 
-    self:_updatehuds(dt)
-
+function Window:_updateToasts(dt, elapsed)
     for i = #self.Toasts, 1, -1 do
         local toast = self.Toasts[i]
-        toast.Age += dt
+        toast.Age += elapsed
+        local toastWidth = math.min(toast.NaturalWidth, self.Viewport.X / self.DisplayScale - 36)
+        if toast.Width ~= toastWidth or toast.Aspect ~= self.LogoAspect then
+            toast.Width, toast.Aspect = toastWidth, self.LogoAspect
+            local logoW = math.min(64, self.LogoAspect * 16)
+            local logoH = logoW / self.LogoAspect
+            toast.Gui.Size, toast.Surface.Size, toast.Hit.Size = U(toastWidth, 42), U(toastWidth, 42), U(toastWidth, 42)
+            size(toast.Logo, 12, (42 - logoH) / 2, logoW, logoH)
+            size(toast.Text, 22 + logoW, 0, toastWidth - logoW - 32, 42)
+        end
         toast.Y = approach(toast.Y, 18 + (i - 1) * 52, 14, dt)
         local alpha = ease(toast.Age / 0.22) * (1 - ease((toast.Age - toast.Life) / 0.34))
         toast.Gui.GroupTransparency = 1 - alpha
         toast.Shadow.ImageTransparency = 1 - 0.38 * alpha
-        toast.Gui.Position = U(self.Viewport.X / (self.DPI / 100) - 18 - toast.Width, toast.Y + (1 - ease(toast.Age / 0.22)) * -18)
+        toast.Gui.Position = U(self.Viewport.X / self.DisplayScale - 18 - toast.Width, toast.Y + (1 - ease(toast.Age / 0.22)) * -18)
         size(toast.Shadow, toast.Gui.Position.X.Offset - 32, toast.Gui.Position.Y.Offset - 26, toast.Width + 64, 106)
         if toast.Age >= toast.Life + 0.34 then
             toast.Gui:Destroy()
@@ -3620,35 +4719,155 @@ function Window:_update(dt)
             table.remove(self.Toasts, i)
         end
     end
+end
+
+function Window:_update(dt)
+    if self.Destroyed then return end
+    if not self.Gui.Parent then self:Destroy(); return end
+    if self.ScrolledTouchUntil and os.clock() > self.ScrolledTouchUntil then
+        self.ScrolledTouch, self.ScrolledTouchUntil = nil, nil
+    end
+    if self.AutoLoadPending and #self.Order > 0 then
+        self.AutoLoadPending = nil
+        local ok, name = pcall(self.LoadAutoConfig, self)
+        if not ok then self:Notify("Error", tostring(name))
+        elseif name then self:Notify("Info", "Loaded " .. name) end
+    end
+    local elapsed = finite(dt) and math.max(0, dt) or 0
+    dt = math.min(elapsed, 0.1)
+    local vp = viewport()
+    if vp and vp ~= self.Viewport then self.Viewport = vp; self:Layout() end
+
+    self:_syncControls()
+    if self.Destroyed then return end
+    if self.DialogMotion then self:_stepDialog(dt) end
+    self.OpenShown = approach(self.OpenShown, self.Open and 1 or 0, 12, dt)
+    if self.Open or self.Panel.Visible then
+        self:_drawMenu(dt)
+        if not self.Panel.Visible then
+            local page = self.Tabs[self.ActiveTab]
+            if page then page:_stepLayout(0, true) end
+            for _, popup in ipairs(self.Popups) do
+                popup.Shown, popup.Gui.Visible, popup.Shadow.Visible = 0, false, false
+            end
+        end
+    end
+    self:_updatehuds(dt, elapsed)
+    if self.Destroyed then return end
+    if #self.Toasts > 0 then self:_updateToasts(dt, elapsed) end
 
     if self.InputProvider then
         local ok, changes = pcall(self.InputProvider)
         if ok and type(changes) == "table" then
-            for _, input in ipairs(changes) do self:FeedInput(input.Key, input.Pressed) end
+            for _, input in ipairs(changes) do
+                if type(input) == "table" and input.Key ~= nil and type(input.Pressed) == "boolean" then
+                    self:FeedInput(input.Key, input.Pressed)
+                end
+            end
         end
     end
+    if self.Destroyed then return end
     if self.SaveDue and os.clock() >= self.SaveDue then
         self.SaveDue = nil
         local ok, err = pcall(function()
             if self.AutoSave and self.CurrentConfig and self.CurrentConfig == self.SaveTarget then
-                self:SaveConfig(self.SaveTarget)
+                local current, reason = self:_checkActiveProfile(true)
+                if current then
+                    self:SaveConfig(self.SaveTarget)
+                else
+                    if self.ProfileRefresh then self.ProfileRefresh() end
+                    self:Notify("Warning", reason .. " Auto save is off.")
+                end
             end
         end)
         if not ok then self:Notify("Error", tostring(err)) end
     end
-    if self.CloudSync and os.clock() - (self.LastSync or os.clock()) >= self.SyncInterval then
+    if self.CloudSync and self.ConfigProvider and self.CurrentConfig and not self.Syncing
+        and os.clock() - (self.LastSync or os.clock()) >= self.SyncInterval then
         self.LastSync = os.clock()
-        local ok, err = pcall(function() self:SyncConfig() end)
-        if not ok then self:Notify("Error", tostring(err)) end
+        local name, provider, folder = self.CurrentConfig, self.ConfigProvider, self.ConfigFolder
+        self.Syncing = true
+        task.spawn(function()
+            if self.Destroyed or not self.CloudSync or self.CurrentConfig ~= name
+                or self.ConfigProvider ~= provider or self.ConfigFolder ~= folder then
+                self.Syncing = false
+                return
+            end
+            local ok, err = pcall(self.SyncConfig, self, name)
+            self.Syncing = false
+            if not ok then self:Notify("Error", tostring(err)) end
+        end)
+    end
+end
+
+function Window:_inputBegan(i, processed)
+    if self.DialogGui then
+        if i.KeyCode == Enum.KeyCode.Escape then self:FeedInput("Escape", true) end
+        return
+    end
+    if primary(i) then
+        local p = inputPosition(i)
+        -- A click in a parent popover dismisses only deeper menus.
+        for n = #self.Popups, 1, -1 do
+            local pop = self.Popups[n]
+            if not pop.Open then continue end
+            if inside(pop.Gui, p) or inside(pop.Trigger or pop.Anchor, p) then break end
+            pop:Close()
+        end
+        if self.Binding then
+            if not inside(self.Binding.Field, p) then self.Binding.Waiting, self.Binding = false, nil end
+            return
+        end
+        if i.UserInputType == Enum.UserInputType.Touch and not self.ScrollTouch then
+            local g = self:_scrollGroupAt(p)
+            if g then self.ScrollTouch = {Kind = "Scroll", Touch = i, Group = g, Start = g.Scroll, Y = p.Y} end
+        end
+        if self:_isPointerOverUI(p) then return end
+    end
+    local key = i.KeyCode ~= Enum.KeyCode.Unknown and i.KeyCode.Name or i.UserInputType.Name
+    if processed and not self.Binding and key ~= self.MenuKey and key ~= "Escape" then return end
+    self:FeedInput(key, true)
+end
+
+-- Resolve ownership once. A handler may clear focus, dismiss a popup or destroy
+-- a window before the next listener would see the same physical key.
+local function routeInputBegan(input, processed)
+    local windows = Holy.Windows
+    if not primary(input) then
+        local focused = UIS:GetFocusedTextBox()
+        local capture, popup
+        for index = #windows, 1, -1 do
+            local w = windows[index]
+            if w.Destroyed then continue end
+            if focused then
+                if focused:IsDescendantOf(w.Gui) then return w:_inputBegan(input, processed) end
+            elseif w.DialogGui then
+                return w:_inputBegan(input, processed)
+            elseif w.Binding then
+                capture = capture or w
+            elseif not popup and input.KeyCode == Enum.KeyCode.Escape then
+                for _, p in ipairs(w.Popups) do
+                    if p.Open then popup = w; break end
+                end
+            end
+        end
+        if focused then return end
+        local owner = capture or popup
+        if owner then return owner:_inputBegan(input, processed) end
+    end
+    for _, w in ipairs(#windows == 1 and windows or table.clone(windows)) do
+        if not w.Destroyed then w:_inputBegan(input, processed) end
     end
 end
 
 function Holy.new(options)
     options = options or {}
-    local vp = clone(WS.CurrentCamera).ViewportSize
+    local vp = viewport() or V(1280, 720)
+    assert(finite(options.Width or 600) and (options.Width or 600) > 0
+        and finite(options.Height or 610) and (options.Height or 610) > 0, "Invalid window size")
     local w = setmetatable({
         Connections = {}, Controls = {}, Order = {}, Groups = {}, Tabs = {}, Popups = {},
-        Flags = {}, Hotkeys = {}, ChangeCallbacks = {}, Errors = {}, NextId = 0, Toasts = {},
+        Flags = {}, BoundControls = {}, Hotkeys = {}, ChangeCallbacks = {}, Errors = {}, NextId = 0, Toasts = {},
         Viewport = vp, Open = true, OpenShown = 0, ActiveTab = 1,
         BaseWidth = options.Width or 600, BaseHeight = options.Height or 610,
         DPI = 100, SizeX = 100, SizeY = 100,
@@ -3656,8 +4875,7 @@ function Holy.new(options)
         Brand = options.Brand or "astralis",
         BrandAccent = options.BrandAccent ~= nil and options.BrandAccent or "",
         LogoAsset = resolveImageSource(options.Logo),
-        LogoAspect = options.LogoAspect or LOGO_ASPECT,
-        ConfigFolder = options.ConfigFolder or "Astralis/Configs",
+        LogoAspect = finite(options.LogoAspect) and options.LogoAspect > 0.1 and options.LogoAspect or LOGO_ASPECT,
         ConfigMemory = {}, MenuKey = "RightShift", AutoLoadPending = options.AutoLoad == true,
         Settings = {
             watermark = true, key_states = true, spectators = false,
@@ -3691,16 +4909,19 @@ function Holy.new(options)
         SetAutoSave = function(_, enabled, name) return w:SetAutoSave(enabled, name) end,
         SetProvider = function(_, provider) return w:SetConfigProvider(provider) end,
         Sync = function(_, name) return w:SyncConfig(name) end,
+        LoadSynced = function(_, name) return w:LoadSyncedConfig(name) end,
         BuildSection = function(_, target, opts) return w:BuildConfigSection(target, opts) end,
     }
 
+    w:SetConfigFolder(options.ConfigFolder or "Astralis/Configs")
     w:SetTheme(options.Theme or "Dark")
     local hui = gethui or get_hidden_gui
     local root = hui and clone(hui()) or service("CoreGui")
+    fonts()
     w.Gui = instance("ScreenGui", {
         Name = "AsterHolyUI", ResetOnSpawn = false, IgnoreGuiInset = true,
         DisplayOrder = 2147480000, ZIndexBehavior = Enum.ZIndexBehavior.Sibling,
-    }, root)
+    })
     local ok, err = pcall(function() w.Gui.ScreenInsets = Enum.ScreenInsets.None; w.Gui.ClipToDeviceSafeArea = false end)
     local _ = ok or err
 
@@ -3725,34 +4946,54 @@ function Holy.new(options)
     w.Header.Active = true
     w.Header.ZIndex = 2
     w.HeaderGradient = gradient(w.Header, light(w.Theme.surface, 0.03), w.Theme.surface)
-    w.Pill = frame(w.Header, "ActiveTab", 0, 8, 70, 32, w.Theme.accent, 3)
+    w.TabStrip = instance("ScrollingFrame", {
+        Name = "Tabs", BackgroundTransparency = 1, BorderSizePixel = 0, CanvasSize = U(0, 0),
+        ScrollingDirection = Enum.ScrollingDirection.X, ScrollBarThickness = 0,
+        ElasticBehavior = Enum.ElasticBehavior.Never, ScrollingEnabled = false, ZIndex = 3,
+    }, w.Header)
+    w.TabArrows = {}
+    for i, step in ipairs({-1, 1}) do
+        local icon = image(w.Header, "ChevronDown", 0, 0, 14, 14)
+        icon.Rotation, icon.ZIndex = -90 * step, 4
+        local hit = button(w, w.Header, step < 0 and "Previous" or "Next", 0, 0, 24, 48, function()
+            w:SelectTab(clamp(w.ActiveTab + step, 1, #w.Tabs))
+        end)
+        hit.ZIndex = 5
+        w.TabArrows[i] = {Hit = hit, Icon = icon, Hover = 0}
+    end
+    w.Pill = frame(w.TabStrip, "ActiveTab", 0, 7, 70, 32, w.Theme.accent, 6)
     w.Pill.ZIndex = 2
+    w.PillEdge = outline(w.Pill)
     w.PillGradient = gradient(w.Pill, light(w.Theme.accent, 0.16), w.Theme.accent)
-    w.PillShadow = glow(w.Header, 3, 8)
+    w.PillShadow = glow(w.TabStrip, 3, 8)
     w.PillShadow.ZIndex = 1
     w.PillShadow.ImageColor3 = w.Theme.accent
-    w.PillShadow.ImageTransparency = 0.6
+    w.PillShadow.ImageTransparency = 0.82
+    w.TabLine = frame(w.TabStrip, "TabIndicator", 0, 44, 36, 3, w.Theme.tabAccent, 2)
+    w.TabLine.ZIndex = 3
     w.Logo = image(w.Header, "Logo", 16, 9, 30 * w.LogoAspect, 30, w.LogoAsset)
     w.Logo.ZIndex = 3
     w.HeaderDivider, w.HeaderDividerGradient, w.HeaderDividerGlow = divider(w.Header, 0, 46.5, 600, w.Theme.accent)
     w.HeaderDivider.ZIndex = 3
     w.DragHit = button(w, w.Header, "DragWindow", 0, 0, 180, 48)
-    connect(w, w.DragHit.InputBegan, function(i)
-        if i.UserInputType == Enum.UserInputType.MouseButton1 or i.UserInputType == Enum.UserInputType.Touch then
-            w.Drag = {Kind = "Window", Offset = inputPosition(i) - w.Position, Touch = i.UserInputType == Enum.UserInputType.Touch and i or nil}
-        end
+    w.DragHit.ZIndex = 4
+    w.DragHit.InputBegan:Connect(function(i)
+        w:_beginDrag(i, w.DragHit, {Kind = "Window", Offset = inputPosition(i) - w.Position})
     end)
 
     w.Footer = frame(w.Panel, "BottomBar", 0, 568, 600, 42, w.Theme.surface)
     w.Footer.Active = true
     w.Footer.ZIndex = 2
     for i, icon in ipairs({"Monitor", "Brush", "Settings"}) do
-        local b = {Hover = 0, Icon = image(w.Footer, icon, 16 + (i - 1) * 38, 10 + (i == 1 and 2 or 1), 22, 22)}
+        local b = {Hover = 0, Highlight = frame(w.Footer, "Highlight", 11 + (i - 1) * 38, 5, 32, 32, w.Theme.tabAccent, 6)}
+        b.Highlight.BackgroundTransparency = 1
+        b.Icon = image(w.Footer, icon, 16 + (i - 1) * 38, 10 + (i == 1 and 2 or 1), 22, 22)
         b.Hit = button(w, w.Footer, "Open_" .. icon, 12 + (i - 1) * 38, 0, 30, 42, function() w:_footerpopup(i) end)
         w.FooterButtons[#w.FooterButtons + 1] = b
     end
     w.Greeting = text(w.Footer, "Greeting", "Hello, " .. w.Username, 0, 0, 584, 42, 20)
     w.Greeting.TextXAlignment = Enum.TextXAlignment.Right
+    w.Greeting.TextTruncate = Enum.TextTruncate.AtEnd
 
     w.PopupLayer = transparent(w.Gui, "Popovers", 0, 0, vp.X, vp.Y)
     w.PopupScale = instance("UIScale", {Scale = 1}, w.PopupLayer)
@@ -3766,75 +5007,57 @@ function Holy.new(options)
 
     w.HudLayer = transparent(w.Gui, "Overlays", 0, 0, vp.X, vp.Y)
     w.HudScale = instance("UIScale", {Scale = 1}, w.HudLayer)
-    w.HudLayer.ZIndex = 50
+    w.HudLayer.ZIndex = 1
+    w.Root.ZIndex = 2
     w.ToastLayer = transparent(w.Gui, "Notifications", 0, 0, vp.X, vp.Y)
     w.ToastScale = instance("UIScale", {Scale = 1}, w.ToastLayer)
     w.ToastLayer.ZIndex = 200
 
     w:_huds()
     w:Layout()
+    w.Gui.Parent = root
+    if w.Gui.Destroying then
+        w.Gui.Destroying:Connect(function() w:_dispose(true) end)
+    end
     if options.MenuKey then w:SetMenuKey(options.MenuKey) else w:_syncShiftLockGuard() end
     w:_bindInputSink()
 
-    connect(w, UIS.InputBegan, function(i, processed)
-        if w.DialogGui then return end
-        if i.UserInputType == Enum.UserInputType.MouseButton1 or i.UserInputType == Enum.UserInputType.Touch then
-            local p = inputPosition(i)
-            local covered = false
-            for _, pop in ipairs(w.Popups) do
-                if pop.Open and (inside(pop.Gui, p) or inside(pop.Anchor, p)) then covered = true end
-            end
-            if not covered then w:ClosePopups() end
-            if w.Binding and not inside(w.Binding.Field, p) then
-                w.Binding.Waiting = false
-                w.Binding = nil
-                return
-            end
-        end
-        local focused = UIS:GetFocusedTextBox()
-        if focused and not w.Binding then return end
-        if processed and not w.Binding and i.KeyCode.Name ~= w.MenuKey then return end
-        local key = i.KeyCode ~= Enum.KeyCode.Unknown and i.KeyCode.Name or i.UserInputType.Name
-        w:FeedInput(key, true)
-    end)
-    connect(w, UIS.InputEnded, function(i)
+    connectService(w, UIS.InputEnded, function(i)
+        if w.ScrollTouch and w.ScrollTouch.Touch == i then w.ScrollTouch = nil end
+        -- Activated may arrive on either side of InputEnded, even after a long swipe.
+        if w.ScrolledTouch == i then w.ScrolledTouchUntil = os.clock() + 0.12 end
         local key = i.KeyCode ~= Enum.KeyCode.Unknown and i.KeyCode.Name or i.UserInputType.Name
         w:FeedInput(key, false)
-        if w.Drag and (i.UserInputType == Enum.UserInputType.MouseButton1 or i.UserInputType == Enum.UserInputType.Touch) then
+        if w.Drag and (w.Drag.Touch == i or (not w.Drag.Touch and i.UserInputType == Enum.UserInputType.MouseButton1)) then
             w.Drag = nil
         end
     end)
-    connect(w, UIS.InputChanged, function(i)
-        if i.UserInputType == Enum.UserInputType.MouseMovement then
+    connectService(w, UIS.InputChanged, function(i)
+        if w.DialogGui then return end
+        if i.UserInputType == Enum.UserInputType.MouseMovement and w.Drag and not w.Drag.Touch then
             w:_pointer(inputPosition(i))
-        elseif i.UserInputType == Enum.UserInputType.Touch and w.Drag and w.Drag.Touch == i then
-            w:_pointer(inputPosition(i))
+        elseif i.UserInputType == Enum.UserInputType.Touch then
+            local p, touch = inputPosition(i), w.ScrollTouch
+            if touch and touch.Touch == i and not w.Drag and math.abs(touch.Y - p.Y) >= 6 then
+                w.Drag, w.ScrollTouch = touch, nil
+                w.ScrolledTouch, w.ScrolledTouchUntil = i, nil
+                w:ClosePopups()
+            end
+            if w.Drag and w.Drag.Touch == i then w:_pointer(p) end
         elseif i.UserInputType == Enum.UserInputType.MouseWheel and w.Open then
-            local p = UIS:GetMouseLocation()
-            for _, pop in ipairs(w.Popups) do
-                if pop.Open and inside(pop.Gui, p) then
-                    if pop.OptionScroll then
-                        local maxY = math.max(0, pop.OptionScroll.CanvasSize.Y.Offset - pop.OptionScroll.AbsoluteWindowSize.Y)
-                        pop.OptionScroll.CanvasPosition = V(0, clamp(pop.OptionScroll.CanvasPosition.Y - i.Position.Z * 36, 0, maxY))
-                    end
-                    return
-                end
-            end
-            for _, g in ipairs(w.Groups) do
-                if not g.Collapsed and isvisible(g.Gui) and inside(g.View, p) then
-                    local previous = g.ScrollTarget
-                    g.ScrollTarget = clamp(previous - i.Position.Z * 46, 0, g.MaxScroll)
-                    if g.ScrollTarget ~= previous then return end
-                    break
-                end
-            end
+            -- Popovers and overflowing columns already use native ScrollingFrames.
+            local g = w:_scrollGroupAt(UIS:GetMouseLocation())
+            if not g then return end
+            local y = clamp(g.ScrollTarget - i.Position.Z * 46, 0, g.MaxScroll)
+            if y ~= g.ScrollTarget then w:ClosePopups(); g.ScrollTarget = y end
         end
     end)
-    connect(w, UIS.WindowFocusReleased, function()
-        w.Drag = nil
-        for _, c in ipairs(w.Order) do c:_release() end
+    connectService(w, UIS.WindowFocusReleased, function()
+        w:_stopEditing()
+        w:ClosePopups()
+        for _, c in ipairs(table.clone(w.Order)) do c:_release() end
     end)
-    connect(w, RS.RenderStepped, function(dt)
+    connectService(w, RS.RenderStepped, function(dt)
         local ok, err = xpcall(function() w:_update(dt) end, debug.traceback)
         if not ok and err ~= w.LastError then
             w.LastError = err
@@ -3843,6 +5066,7 @@ function Holy.new(options)
         end
     end)
     Holy.Windows[#Holy.Windows + 1] = w
+    if not inputBeganConnection then inputBeganConnection = UIS.InputBegan:Connect(routeInputBegan) end
     return w
 end
 
@@ -3931,6 +5155,7 @@ function Window:_wireDemo()
     end
     local accentCtrl = ctrl("misc/Interface/Menu accent")
     if accentCtrl then
+        self.AccentControl = accentCtrl
         accentCtrl:Set(self.Settings.override_accent, true)
         accentCtrl.DefaultValue = self.Settings.override_accent
         accentCtrl:OnChanged(function(v, col)
@@ -3939,6 +5164,7 @@ function Window:_wireDemo()
     end
     local menu = ctrl("misc/Other/Menu key")
     if menu then
+        self.MenuControl = menu
         menu:Set(self.MenuKey, true)
         menu.DefaultValue = self.MenuKey
         menu:OnChanged(function(key)
@@ -3955,33 +5181,65 @@ function Window:_wireDemo()
         self:PreviewNotice(i == 1 and "Error" or "Warning")
     end)
     local function action(fn)
-        local ok, err = pcall(fn)
-        self:Notify(ok and "Info" or "Error", ok and tostring(err or "Done") or tostring(err))
+        local ok, result = pcall(fn)
+        if not ok or result then self:Notify(ok and "Info" or "Error", tostring(result)) end
+        return ok, result
     end
     local name = ctrl("configs/Current/Name")
     local selected = ctrl("configs/Current/Selected")
-    name.Transient, selected.Transient = true, true
-    ctrl("configs/Current/Auto save").Transient = true
-    local function current()
-        return name.Value ~= "" and name.Value or selected.Value or self.CurrentConfig or "default"
-    end
-    local function refresh()
+    local startup = ctrl("configs/Current/Auto load")
+    local automatic = ctrl("configs/Current/Auto save")
+    local actions = ctrl("configs/Current/Save+Load+Delete")
+    local confirm = ctrl("configs/Hotkeys/Confirm actions")
+    local hidden = ctrl("configs/Library/Show hidden")
+    local cloud = ctrl("configs/Library/Cloud sync")
+    local profileName = ctrl("aimbot/Profile/Config")
+    local profileAuto = ctrl("aimbot/Profile/Auto save")
+    self.CloudControl = cloud
+    cloud.Transient, profileName.Transient, profileAuto.Transient = true, true, true
+    cloud:Set(false, true):SetDisabled(not self.ConfigProvider)
+    cloud.DefaultValue = false
+    selected.EmptyText, name.Input.PlaceholderText = "None", "New"
+    name.Transient, selected.Transient, startup.Transient, automatic.Transient = true, true, true, true
+    local function refresh(prefer)
+        self:_checkActiveProfile()
         local names = self:ListConfigs(ctrl("configs/Library/Sort by").Value)
-        if #names == 0 then
-            names = {"legit", "rage", "closet"}
+        if not hidden.Value then
+            for i = #names, 1, -1 do
+                if names[i]:sub(1, 1) == "." and names[i] ~= self.CurrentConfig then table.remove(names, i) end
+            end
         end
-        selected:SetOptions(names, table.find(names, current()) and current() or names[1], true)
+        selected:SetOptions(names, table.find(names, prefer or "") and prefer or nil, true)
+        local empty = selected.Value == nil
+        selected:SetDisabled(empty)
+        startup:Set(not empty and self:GetAutoLoad() == selected.Value, true):SetDisabled(empty)
+        automatic:Set(self.AutoSave == true, true):SetDisabled(not self.CurrentConfig)
+        profileAuto:Set(self.AutoSave == true, true):SetDisabled(not self.CurrentConfig)
+        profileName.Input.PlaceholderText = self.CurrentConfig or selected.Value or "default"
+        actions.Buttons[2].Disabled, actions.Buttons[3].Disabled = empty, empty
     end
-    local function save()
-        local n = self:SaveConfig(current())
-        refresh()
-        return "Saved " .. n
+    local function save(field)
+        field = field or name
+        local n = field.Value ~= "" and field.Value or self.CurrentConfig or selected.Value or "default"
+        local function commit()
+            self:SaveConfig(n)
+            field:Set("", true)
+            return "Saved " .. n
+        end
+        if confirm.Value and n ~= self.CurrentConfig and self:ConfigExists(n) then
+            self:_profileDialog("Overwrite profile", 'Replace "' .. n .. '"?', function()
+                return action(commit)
+            end)
+            return
+        end
+        return commit()
     end
     local function load()
-        local n = self:LoadConfig(selected.Value)
+        local n = self:LoadConfig(assert(selected.Value, "Choose a profile first"))
+        name:Set("", true)
         return "Loaded " .. n
     end
-    ctrl("configs/Current/Save+Load+Delete"):SetOnPressed(function(i)
+    actions:SetOnPressed(function(i)
         if i == 1 then
             action(save)
         elseif i == 2 then
@@ -3989,14 +5247,13 @@ function Window:_wireDemo()
         else
             local n = selected.Value
             local del = function()
-                action(function()
+                return action(function()
                     self:DeleteConfig(n)
-                    refresh()
                     return "Deleted " .. n
                 end)
             end
-            if ctrl("configs/Hotkeys/Confirm actions").Value then
-                self:Dialog("Delete config", 'Delete "' .. n .. '"?', del)
+            if confirm.Value then
+                self:_profileDialog("Delete config", 'Delete "' .. n .. '"?', del)
             else
                 del()
             end
@@ -4020,39 +5277,46 @@ function Window:_wireDemo()
             self:Destroy()
         end
     end)
-    ctrl("configs/Current/Auto save"):OnChanged(function(value)
-        self:SetAutoSave(value)
+    local function autoSave(value)
+        self:SetAutoSave(value and self.CurrentConfig ~= nil)
+    end
+    automatic:OnChanged(autoSave)
+    profileAuto:OnChanged(autoSave)
+    startup:OnChanged(function(value)
+        local ok, err = pcall(self.SetAutoLoad, self, value and selected.Value or nil)
+        if not ok then self:Notify("Error", tostring(err)); refresh() end
     end)
-    ctrl("configs/Library/Sort by"):OnChanged(refresh)
-    ctrl("configs/Library/Cloud sync"):OnChanged(function(v)
-        self.CloudSync = v
+    selected:OnChanged(function(value)
+        startup:Set(value ~= nil and self:GetAutoLoad() == value, true)
+        profileName.Input.PlaceholderText = self.CurrentConfig or value or "default"
+    end)
+    hidden:OnChanged(function() refresh() end)
+    ctrl("configs/Library/Sort by"):OnChanged(function() refresh() end)
+    cloud:OnChanged(function(v)
+        self.CloudSync = v and self.ConfigProvider ~= nil
+        if v and not self.CloudSync then cloud:Set(false, true) end
         self.LastSync = os.clock()
     end)
     ctrl("configs/Library/Sync interval"):OnChanged(function(v)
         self.SyncInterval = v
     end)
     ctrl("configs/Sharing/Author"):OnChanged(function(v)
-        if v ~= "" then
-            self.ConfigAuthor = v
-        end
+        self.ConfigAuthor = v ~= "" and v or nil
     end)
-    local profileName = ctrl("aimbot/Profile/Config")
     ctrl("aimbot/Profile/Save+Load"):SetOnPressed(function(i)
-        local n = profileName.Value ~= "" and profileName.Value or "default"
         action(function()
-            if i == 1 then
-                self:SaveConfig(n)
-                return "Saved " .. n
-            else
-                self:LoadConfig(n)
-                return "Loaded " .. n
-            end
+            if i == 1 then return save(profileName) end
+            local n = profileName.Value ~= "" and profileName.Value or self.CurrentConfig or selected.Value or "default"
+            self:LoadConfig(n)
+            profileName:Set("", true)
+            return "Loaded " .. n
         end)
     end)
     self.AutoSave = ctrl("configs/Current/Auto save").Value
     self.CloudSync = ctrl("configs/Library/Cloud sync").Value
     self.LastSync = os.clock()
-    refresh()
+    self:_watchProfiles(refresh)
+    self.AutoLoadPending = true
 end
 
 return Holy
