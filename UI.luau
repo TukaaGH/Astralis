@@ -1,6 +1,6 @@
 local THEME_DATA = {{["name"]="Dark",["backdrop"]={34,170,84},["panel"]={18,18,18},["panel_border"]={58,58,58},["surface"]={24,24,24},["group"]={26,26,26},["separator"]={46,46,46},["accent"]={180,174,255},["text"]={255,255,255},["muted"]={158,158,158},["hover"]={236,236,236},["on_accent"]={20,20,24},["icon"]={214,214,214},["icon_hover"]={255,255,255}},{["name"]="Light",["backdrop"]={214,218,226},["panel"]={246,247,249},["panel_border"]={186,190,200},["surface"]={255,255,255},["group"]={232,234,239},["separator"]={206,210,218},["accent"]={108,102,214},["text"]={28,28,34},["muted"]={108,112,126},["hover"]={48,48,58},["on_accent"]={255,255,255},["icon"]={72,76,90},["icon_hover"]={20,20,24}},{["name"]="Tokyo Night",["backdrop"]={26,27,38},["panel"]={36,40,59},["panel_border"]={65,72,104},["surface"]={31,35,53},["group"]={41,46,66},["separator"]={65,72,104},["accent"]={122,162,247},["text"]={192,202,245},["muted"]={122,136,176},["hover"]={220,226,250},["on_accent"]={26,27,38},["icon"]={169,177,214},["icon_hover"]={192,202,245}},{["name"]="Gamesense",["backdrop"]={10,12,10},["panel"]={12,12,12},["panel_border"]={46,78,40},["surface"]={16,18,16},["group"]={22,24,20},["separator"]={40,64,36},["accent"]={154,205,50},["text"]={230,232,226},["muted"]={150,160,140},["hover"]={236,240,220},["on_accent"]={16,20,10},["icon"]={198,208,186},["icon_hover"]={236,240,220}},{["name"]="Nord",["backdrop"]={46,52,64},["panel"]={59,66,82},["panel_border"]={76,86,106},["surface"]={67,76,94},["group"]={67,76,94},["separator"]={76,86,106},["accent"]={136,192,208},["text"]={236,239,244},["muted"]={176,186,200},["hover"]={236,239,244},["on_accent"]={46,52,64},["icon"]={216,222,232},["icon_hover"]={236,239,244}},{["name"]="Catppuccin",["backdrop"]={30,30,46},["panel"]={30,30,46},["panel_border"]={69,71,90},["surface"]={49,50,68},["group"]={36,39,58},["separator"]={69,71,90},["accent"]={203,166,247},["text"]={205,214,244},["muted"]={147,153,178},["hover"]={205,214,244},["on_accent"]={30,30,46},["icon"]={186,194,222},["icon_hover"]={205,214,244}},{["name"]="Dracula",["backdrop"]={40,42,54},["panel"]={40,42,54},["panel_border"]={68,71,90},["surface"]={47,50,64},["group"]={44,47,62},["separator"]={68,71,90},["accent"]={189,147,249},["text"]={248,248,242},["muted"]={150,154,176},["hover"]={248,248,242},["on_accent"]={40,42,54},["icon"]={210,212,224},["icon_hover"]={248,248,242}},{["name"]="Gruvbox",["backdrop"]={40,40,40},["panel"]={40,40,40},["panel_border"]={80,73,69},["surface"]={50,48,47},["group"]={60,56,54},["separator"]={80,73,69},["accent"]={250,189,47},["text"]={235,219,178},["muted"]={168,153,132},["hover"]={235,219,178},["on_accent"]={40,40,40},["icon"]={213,196,161},["icon_hover"]={235,219,178}},{["name"]="Rose Pine",["backdrop"]={25,23,36},["panel"]={25,23,36},["panel_border"]={56,52,82},["surface"]={31,29,46},["group"]={38,35,58},["separator"]={56,52,82},["accent"]={196,167,231},["text"]={224,222,244},["muted"]={110,106,134},["hover"]={224,222,244},["on_accent"]={25,23,36},["icon"]={168,164,196},["icon_hover"]={224,222,244}},{["name"]="One Dark",["backdrop"]={40,44,52},["panel"]={33,37,43},["panel_border"]={62,68,81},["surface"]={40,44,52},["group"]={47,52,63},["separator"]={62,68,81},["accent"]={97,175,239},["text"]={171,178,191},["muted"]={92,99,112},["hover"]={209,213,219},["on_accent"]={33,37,43},["icon"]={150,156,170},["icon_hover"]={220,223,228}},{["name"]="Solarized",["backdrop"]={0,43,54},["panel"]={0,43,54},["panel_border"]={88,110,117},["surface"]={7,54,66},["group"]={8,66,78},["separator"]={7,54,66},["accent"]={38,139,210},["text"]={147,161,161},["muted"]={88,110,117},["hover"]={238,232,213},["on_accent"]={0,43,54},["icon"]={131,148,150},["icon_hover"]={238,232,213}},{["name"]="Monokai",["backdrop"]={39,40,34},["panel"]={30,31,28},["panel_border"]={73,72,62},["surface"]={39,40,34},["group"]={49,50,44},["separator"]={73,72,62},["accent"]={166,226,46},["text"]={248,248,242},["muted"]={117,113,94},["hover"]={248,248,242},["on_accent"]={39,40,34},["icon"]={186,184,168},["icon_hover"]={248,248,242}},{["name"]="Ayu",["backdrop"]={11,14,20},["panel"]={15,19,26},["panel_border"]={35,40,49},["surface"]={19,23,32},["group"]={25,30,40},["separator"]={35,40,49},["accent"]={230,180,80},["text"]={191,189,182},["muted"]={100,105,114},["hover"]={230,225,210},["on_accent"]={15,19,26},["icon"]={140,145,155},["icon_hover"]={230,225,210}},{["name"]="Silk",["backdrop"]={16,18,28},["panel"]={20,22,32},["panel_border"]={48,52,72},["surface"]={26,28,40},["group"]={30,32,46},["separator"]={52,56,78},["accent"]={186,198,230},["text"]={236,238,246},["muted"]={140,148,170},["hover"]={236,238,246},["on_accent"]={16,18,28},["icon"]={176,182,204},["icon_hover"]={236,238,246}},{["name"]="Stars",["backdrop"]={6,8,18},["panel"]={8,10,22},["panel_border"]={32,36,64},["surface"]={12,14,28},["group"]={16,18,34},["separator"]={36,42,74},["accent"]={232,196,96},["text"]={236,232,214},["muted"]={140,136,110},["hover"]={236,232,214},["on_accent"]={8,10,18},["icon"]={186,178,140},["icon_hover"]={236,232,214}},{["name"]="Snow",["backdrop"]={14,18,26},["panel"]={16,20,28},["panel_border"]={48,58,74},["surface"]={22,28,38},["group"]={26,32,44},["separator"]={52,64,80},["accent"]={186,220,245},["text"]={236,242,248},["muted"]={140,156,176},["hover"]={236,242,248},["on_accent"]={16,22,30},["icon"]={176,190,210},["icon_hover"]={236,242,248}},{["name"]="Ocean",["backdrop"]={6,16,22},["panel"]={8,18,26},["panel_border"]={24,64,74},["surface"]={12,26,36},["group"]={14,32,42},["separator"]={28,70,80},["accent"]={64,210,196},["text"]={226,240,236},["muted"]={120,150,146},["hover"]={226,240,236},["on_accent"]={8,20,24},["icon"]={150,186,180},["icon_hover"]={226,240,236}},{["name"]="Rain",["backdrop"]={14,16,24},["panel"]={18,20,28},["panel_border"]={42,50,66},["surface"]={22,26,36},["group"]={26,30,40},["separator"]={48,56,72},["accent"]={148,176,206},["text"]={226,230,238},["muted"]={130,140,156},["hover"]={226,230,238},["on_accent"]={16,18,26},["icon"]={160,170,188},["icon_hover"]={226,230,238}},{["name"]="Aurora",["backdrop"]={8,12,16},["panel"]={10,14,20},["panel_border"]={28,48,44},["surface"]={14,20,26},["group"]={16,24,30},["separator"]={32,52,48},["accent"]={110,230,168},["text"]={226,240,232},["muted"]={120,150,136},["hover"]={226,240,232},["on_accent"]={10,16,18},["icon"]={150,190,170},["icon_hover"]={226,240,232}},{["name"]="Clouds",["backdrop"]={24,26,32},["panel"]={28,30,38},["panel_border"]={56,60,74},["surface"]={34,36,46},["group"]={38,40,50},["separator"]={60,64,78},["accent"]={214,218,232},["text"]={236,238,244},["muted"]={150,154,170},["hover"]={236,238,244},["on_accent"]={26,28,36},["icon"]={180,184,200},["icon_hover"]={236,238,244}},{["name"]="Nebula",["backdrop"]={14,8,22},["panel"]={18,10,26},["panel_border"]={52,28,68},["surface"]={24,14,34},["group"]={28,16,40},["separator"]={58,34,76},["accent"]={220,110,196},["text"]={240,226,238},["muted"]={150,120,150},["hover"]={240,226,238},["on_accent"]={16,10,22},["icon"]={190,150,180},["icon_hover"]={240,226,238}},{["name"]="Prism",["backdrop"]={12,10,22},["panel"]={16,14,26},["panel_border"]={46,40,72},["surface"]={20,18,34},["group"]={24,20,40},["separator"]={52,44,78},["accent"]={168,140,255},["text"]={232,228,246},["muted"]={140,132,170},["hover"]={232,228,246},["on_accent"]={14,12,24},["icon"]={176,168,210},["icon_hover"]={232,228,246}},{["name"]="Fireflies",["backdrop"]={12,14,8},["panel"]={16,18,10},["panel_border"]={46,52,24},["surface"]={20,24,12},["group"]={24,28,14},["separator"]={52,60,28},["accent"]={214,220,96},["text"]={236,236,214},["muted"]={140,146,100},["hover"]={236,236,214},["on_accent"]={14,16,8},["icon"]={180,186,130},["icon_hover"]={236,236,214}},{["name"]="Eclipse",["backdrop"]={10,8,8},["panel"]={14,10,10},["panel_border"]={48,32,24},["surface"]={18,14,12},["group"]={22,16,14},["separator"]={56,36,26},["accent"]={240,168,80},["text"]={242,230,214},["muted"]={150,130,110},["hover"]={242,230,214},["on_accent"]={12,8,8},["icon"]={190,160,130},["icon_hover"]={242,230,214}},{["name"]="Apple",["backdrop"]={16,16,18},["panel"]={22,22,24},["panel_border"]={48,48,54},["surface"]={26,26,30},["group"]={30,30,34},["separator"]={54,54,62},["accent"]={150,196,255},["text"]={240,240,244},["muted"]={140,140,150},["hover"]={240,240,244},["on_accent"]={18,18,20},["icon"]={170,170,184},["icon_hover"]={240,240,244}},{["name"]="Samsung",["backdrop"]={8,12,18},["panel"]={12,16,22},["panel_border"]={28,52,72},["surface"]={16,22,30},["group"]={18,26,36},["separator"]={32,56,78},["accent"]={72,186,255},["text"]={226,238,246},["muted"]={120,146,166},["hover"]={226,238,246},["on_accent"]={10,14,20},["icon"]={140,176,200},["icon_hover"]={226,238,246}},{["name"]="Ember",["backdrop"]={16,10,8},["panel"]={20,12,10},["panel_border"]={64,34,24},["surface"]={26,16,12},["group"]={30,18,14},["separator"]={72,40,28},["accent"]={255,122,64},["text"]={246,230,216},["muted"]={160,130,110},["hover"]={246,230,216},["on_accent"]={18,10,8},["icon"]={200,160,130},["icon_hover"]={246,230,216}},{["name"]="Dusk",["backdrop"]={16,12,20},["panel"]={20,14,24},["panel_border"]={52,36,64},["surface"]={26,18,32},["group"]={30,22,38},["separator"]={58,42,72},["accent"]={240,150,186},["text"]={244,228,236},["muted"]={156,130,150},["hover"]={244,228,236},["on_accent"]={18,12,20},["icon"]={196,160,180},["icon_hover"]={244,228,236}}}
 
-local Holy = {Version = "1.1.1", Build = "1.1.1+20261214.3", Themes = {}, Windows = {}}
+local Holy = {Version = "1.1.1", Build = "1.1.1+holy.1", Themes = {}, Windows = {}}
 local Window, Container, Control = {}, {}, {}
 Window.__index, Container.__index, Control.__index = Window, Container, Control
 local inputBeganConnection
@@ -22,8 +22,9 @@ local LOGO_ASPECT = 167 / 168
 -- New controls share the same typography, spacing and time-based motion.
 local GROUP_HEADER, GROUP_GAP, ROW_GAP = 36, 12, 8
 local GROUP_DURATION, PRESS_DURATION = 0.22, 0.14
-local TAB_SIZE = 18
-local SLIDER_HEIGHT, SLIDER_TRACK_Y = 44, 33
+local TAB_SIZE, ROW_SIZE, ACTION_SIZE = 20, 20, 20
+local SLIDER_HEIGHT, SLIDER_TRACK_Y, SLIDER_TRACK_H = 48, 34, 8
+local BOX_SIZE, SWATCH_WIDTH = 23, 29.9
 local COMPACT_WIDTH = 500
 local EXTRAS_WIDTH = 224
 local C, V, U = Color3.fromRGB, Vector2.new, UDim2.fromOffset
@@ -462,10 +463,14 @@ local function text(parent, name, value, x, y, w, h, size, weight)
         RichText = false,
     }, parent)
 end
--- A truncated label can report only its shortened width. Measure uncut text for layout.
-local function textMeasure(parent, name, value, size)
-    local label = text(parent, name, value, 0, 0, 1024, 32, size)
-    label.Visible = false
+-- TextBounds and CanvasPosition use screen pixels. UDim offsets use unscaled layout units.
+local function textWidth(label, scale)
+    return label.TextBounds.X / scale
+end
+-- Keep the untruncated text in layout so late font loads refresh its bounds.
+local function textMeasure(parent, name, value, size, weight)
+    local label = text(parent, name, value, 0, 0, 1024, 32, size, weight)
+    label.TextTransparency, label.Interactable = 1, false
     return label
 end
 local function image(parent, name, x, y, w, h, customImg)
@@ -696,6 +701,19 @@ local function dimText(object, surface, requested)
     object.TextTransparency = readableFade(color, surface, requested)
 end
 
+local function accentHighlight(theme, amount)
+    local ink = relativeLight(theme.on_accent)
+    if contrastRatio(ink, relativeLight(light(theme.accent, amount))) >= 4.5 then
+        return light(theme.accent, amount)
+    end
+    local lo, hi = 0, amount
+    for _ = 1, 8 do
+        local mid = (lo + hi) * 0.5
+        if contrastRatio(ink, relativeLight(light(theme.accent, mid))) >= 4.5 then lo = mid else hi = mid end
+    end
+    return light(theme.accent, lo)
+end
+
 local function styleTheme(t)
     -- Resolve text once per palette. Keep the original accent on fills.
     local group = luminance(t.group) > 0.5 and t.group or light(t.group, 0.018)
@@ -706,12 +724,21 @@ local function styleTheme(t)
     t.accentText = readableInk(readableInk(t.accent, group), surface)
     t.panelAccent = readableInk(t.accent, fieldcolor(t, 1))
     local accentLight = relativeLight(t.accent)
+    if contrastRatio(relativeLight(t.on_accent), accentLight) < 4.5 then
+        t.on_accent = accentLight > 0.179 and Color3.new() or Color3.new(1, 1, 1)
+    end
     local lowContrast = contrastRatio(accentLight, relativeLight(surface)) < 3
-    t.tabEdgeFade = lowContrast and 0.2 or 1
     t.tabAccent = lowContrast and t.text or readableInk(t.accent, surface)
-    t.tabHover = surface:Lerp(t.tabAccent, 0.095)
+    t.tabHover = t.surface:Lerp(t.text, 0.055)
     t.tabHoverText = readableInk(t.text, t.tabHover)
-    t.detail = readableInk(t.companion or t.accent, group)
+    -- The moving highlight can cross other labels, which stay neutral until selected.
+    local tabFill = t.accent
+    local tabTop = accentHighlight(t, 0.16)
+    t.tabGradient = ColorSequence.new(tabTop, tabFill)
+    t.tabSelected = t.on_accent
+    t.tabPassing = t.on_accent
+    t.tabEdgeFade = lowContrast and 0.57 or 1
+    t.detail = t.accent
     t.trackAccent = readableInk(t.accent, t.separator)
     t.fieldHint = readableInk(t.muted, fieldcolor(t, 1))
     t.fieldText = readableInk(t.text, fieldcolor(t, 1))
@@ -732,24 +759,37 @@ local function styleTheme(t)
     local focusSurface = fieldcolor(t, 1):Lerp(t.accent, 0.12)
     t.focusText = readableInk(t.text, focusSurface)
     t.focusHint = readableInk(t.muted, focusSurface)
-    -- Reversing a palette's usual brightness calls for a full-contrast label.
-    if contrastRatio(relativeLight(t.on_accent), accentLight) < 4.5 then
-        t.on_accent = accentLight > 0.179 and Color3.new() or Color3.new(1, 1, 1)
-    end
-    t.accentLightText = relativeLight(t.on_accent) > accentLight
     t.panelGradient = ColorSequence.new(light(t.surface, 0.03), t.surface)
     t.groupGradient = ColorSequence.new(light(t.group, 0.018), t.group)
-    t.boxGradient = ColorSequence.new(light(t.panel, 0.07), t.panel)
-    t.toggleGradient = ColorSequence.new(t.accentLightText and dark(t.accent, 0.06) or light(t.accent, 0.08), t.accent)
-    t.sliderGradient = ColorSequence.new(t.companion or t.accent:Lerp(t.group, 0.32), t.accent)
+    t.sliderGradient = ColorSequence.new(t.accent:Lerp(t.group, 0.4), t.accent)
+    t.rowText = t.text
+    t.actionBase = t.accent
+    t.actionHover = accentHighlight(t, 0.26)
+    t.actionText = t.on_accent
+    t.actionGradient = ColorSequence.new(tabTop, t.accent)
     t.dividerGradient = ColorSequence.new(t.accent)
 end
 
-local function primaryGradient(t, hover)
-    if t.accentLightText then
-        return ColorSequence.new(t.accent, dark(t.accent, 0.16 - 0.10 * hover))
+local function styleAction(b, t, primary, hover, _disabled)
+    b.Edge.Transparency = 1
+    if b.Gradient then b.Gradient.Enabled = primary end
+    if primary then
+        b.Gui.BackgroundColor3 = Color3.new(1, 1, 1)
+        if b.LastTheme ~= t or b.LastHover ~= hover then
+            b.Gradient.Color = ColorSequence.new(accentHighlight(t, 0.16 + 0.1 * hover), accentHighlight(t, 0.08 * hover))
+        end
+        b.LastHover, b.LastTheme = hover, t
+        b.Text.TextColor3 = t.actionText
+    else
+        b.Gui.BackgroundColor3 = fieldcolor(t, hover)
+        b.Text.TextColor3 = t.muted:Lerp(t.text, 0.55 + 0.45 * hover)
     end
-    return ColorSequence.new(light(t.accent, 0.16 + 0.1 * hover), light(t.accent, 0.08 * hover))
+    if b.Glow then
+        local p, s = b.Gui.Position, b.Gui.Size
+        size(b.Glow, p.X.Offset - 14, p.Y.Offset - 11, s.X.Offset + 28, s.Y.Offset + 28)
+        b.Glow.ImageColor3 = t.accent
+        b.Glow.ImageTransparency = primary and 1 - (0.3 + 0.2 * hover) or 1
+    end
 end
 
 local function styleBadge(badge, theme)
@@ -777,8 +817,7 @@ function Control:SetRisky(value)
     if self.Risky and not self.Badge then self.Badge = riskBadge(self.Gui, self.Window.Theme) end
     if self.Risky and not self.RiskMeasure and (self.Kind == "Toggle" or self.Kind == "ColorToggle" or self.Kind == "Label") then
         -- Measure the full label independently of the space left by the badge.
-        self.RiskMeasure = text(self.Gui, "Measure", self.Kind == "Label" and self.Value or self.Label, 0, 0, 0, 0, 20)
-        self.RiskMeasure.Visible = false
+        self.RiskMeasure = textMeasure(self.Gui, "Measure", self.Kind == "Label" and self.Value or self.Label, ROW_SIZE)
         self.RiskMeasure:GetPropertyChangedSignal("TextBounds"):Connect(function()
             if self.Risky and not self.Destroyed and not self.Window.Destroyed then relayout(self) end
         end)
@@ -1253,7 +1292,6 @@ function Window:SetTheme(value)
     self.Theme = table.clone(Holy.Themes[index])
     if self.Settings.override_accent then self.Theme.accent, self.Theme.companion = self.Accent, nil end
     styleTheme(self.Theme)
-    self.Theme.primaryGradient = primaryGradient(self.Theme, 0)
     self:_syncFooter()
     return self
 end
@@ -1607,36 +1645,32 @@ local function header(window, parent, label, icon, width, height, opts)
     local textNudge = opts.TextNudge or 0
     local shiftX = opts.Shift or 0
     local kIcon = (small and 17 or 15) * math.max(0.5, iconScale)
-    local cap = small and 15 or 14
-    local weight = small and 400 or 600
+    local cap, weight = small and 15 or 13, small and 400 or 600
     local textStr = sentenceCase(label)
     local title = text(parent, "Title", textStr, 0, 0, width, h, cap, weight)
+    local measure = textMeasure(parent, "TitleMeasure", textStr, cap, weight)
     local mark = image(parent, icon or "Folder", 0, (h - kIcon) * 0.5, kIcon, kIcon, opts.IconUri)
     local rule = frame(parent, "Rule", pad, h - 0.5, width - pad * 2, 2, window.Theme.separator)
-    local data = {Title = title, Icon = mark, Rule = rule}
-    function data:Update(theme, w, surface, leftInset, rightInset)
-        title.TextColor3 = small and theme.text or theme.muted:Lerp(theme.text, 0.25)
-        mark.ImageColor3 = theme.detail
-        local tw = title.TextBounds.X
+    local data = {Title = title, Measure = measure, Icon = mark, Rule = rule}
+    function data:Update(theme, w, surface, rightInset)
+        title.TextColor3 = small and theme.text or readableInk(theme.muted:Lerp(theme.text, 0.25), surface or theme.group)
+        mark.ImageColor3 = theme.accent
+        local right = w - (rightInset or pad)
+        local tw = math.min(textWidth(measure, window.DisplayScale), math.max(0, right - pad - kIcon - 8))
         local iconX = pad
         local textX = iconX + kIcon + 8 + textNudge
         if centered and centerOnText then
-            textX = round((w - tw) * 0.5 + shiftX)
-            iconX = round(textX - 6 - kIcon)
+            textX = clamp(round((w - tw) * 0.5 + shiftX), textX, math.max(textX, right - tw))
+            iconX = textX - 6 - kIcon
         elseif centered then
-            local lockup = kIcon + 8 + tw
-            iconX = round((w - lockup) * 0.5 + shiftX)
+            iconX = math.max(pad, round((w - kIcon - 8 - tw) * 0.5 + shiftX))
             textX = iconX + kIcon + 8 + textNudge
         end
-        if leftInset then
-            iconX = math.max(iconX, leftInset)
-            textX = iconX + kIcon + 6
-            title.TextTruncate = Enum.TextTruncate.AtEnd
-            mark.Visible = textX < w - rightInset
-        end
+        title.TextTruncate = Enum.TextTruncate.AtEnd
+        mark.Visible = textX < right
         size(mark, iconX, (h - kIcon) * 0.5, kIcon, kIcon)
-        size(title, textX, 0, rightInset and w - textX - rightInset or math.max(tw + 4, w - textX), h)
-        size(rule, pad, h - 1, w - pad * 2, 1)
+        size(title, textX, 0, math.max(0, right - textX), h)
+        size(rule, pad, h - 0.5, w - pad * 2, 2)
         rule.BackgroundColor3 = (surface or theme.group):Lerp(theme.separator, 0.8)
     end
     return data
@@ -1650,15 +1684,14 @@ function Window:AddTab(name)
         Name = "Page_" .. name, BackgroundTransparency = 1, BorderSizePixel = 0,
         GroupTransparency = 1, Visible = false, Size = UDim2.fromScale(1, 1),
     }, self.PageLayer)
-    tab.HoverFill = frame(self.TabStrip, "TabHover", 0, 7, 60, 32, self.Theme.tabHover, 6)
+    tab.HoverFill = frame(self.TabStrip, "TabHover", 0, 8, 60, 32, self.Theme.tabHover, 3)
     tab.HoverFill.BackgroundTransparency = 1
-    tab.Label = text(self.TabStrip, "Tab_" .. name, name, 0, 0, 60, 46, TAB_SIZE)
+    tab.Label = text(self.TabStrip, "Tab_" .. name, name, 0, 0, 60, 48, TAB_SIZE)
     tab.Label.TextTruncate, tab.Label.TextXAlignment = Enum.TextTruncate.AtEnd, Enum.TextXAlignment.Center
     -- Reserve the heavier weight on every tab so selection never changes the strip width.
-    tab.Measure = text(self.TabStrip, "Measure", name, 0, 0, 0, 0, TAB_SIZE, 600)
-    tab.Measure.Visible = false
+    tab.Measure = textMeasure(self.TabStrip, "Measure", name, TAB_SIZE, 600)
     -- The moving fill masks the second copy so even a half-covered word stays legible.
-    tab.Ink = text(self.Pill, "Ink_" .. name, name, 0, 0, 60, 46, TAB_SIZE)
+    tab.Ink = text(self.Pill, "Ink_" .. name, name, 0, 0, 60, 48, TAB_SIZE)
     tab.Ink.TextTruncate, tab.Ink.TextXAlignment = Enum.TextTruncate.AtEnd, Enum.TextXAlignment.Center
     tab.Hit = button(self, self.TabStrip, "Select_" .. name, 0, 0, 60, 48, function() self:SelectTab(tab.Index) end)
     tab.Hit.ZIndex = 4
@@ -1684,7 +1717,7 @@ function Window:SelectTab(value)
     local scroll = self.TabStrip.CanvasPosition.X
     self:_revealTab()
     -- Keep the moving fill at its screen position when the strip scrolls.
-    local shiftX = self.TabStrip.CanvasPosition.X - scroll
+    local shiftX = (self.TabStrip.CanvasPosition.X - scroll) / self.DisplayScale
     if self.PillLeft then
         self.PillLeft += shiftX
         self.PillRight += shiftX
@@ -1762,7 +1795,7 @@ function Container:AddGroup(title, icon, column, opts)
     g.Shadow.ZIndex = 1
     g.Shadow.ImageTransparency = 0.74
     g.Gradient = gradient(g.Gui, light(w.Theme.group, 0.018), w.Theme.group)
-    g.Header = header(w, g.Gui, title, g.Icon, 278, 36, {Centered = true, CenterOnText = true, Shift = 2, IconUri = iconUri})
+    g.Header = header(w, g.Gui, title, g.Icon, 278, GROUP_HEADER, {Centered = true, CenterOnText = true, Shift = 2, IconUri = iconUri})
     g.View = transparent(g.Gui, "ContentView", 0, 36, 278, 164)
     g.View.Active = true
     g.View.ClipsDescendants = true
@@ -1784,14 +1817,14 @@ function Container:AddGroup(title, icon, column, opts)
 end
 
 local function rowButtonsWidth(c)
-    local space = c.Kind == "ColorToggle" and 66 or c.Kind == "Toggle" and 31 or 0
+    local space = c.Kind == "ColorToggle" and BOX_SIZE + SWATCH_WIDTH + 16 or c.Kind == "Toggle" and BOX_SIZE + 8 or 0
     return space + (c.Dots and 25 or 0)
 end
 
 local function reserveRisk(c, width)
     if not c.Risky then return 0 end
     if c.RiskMeasure then
-        c.InlineRisk = width - rowButtonsWidth(c) >= math.max(148, c.RiskMeasure.TextBounds.X + 54)
+        c.InlineRisk = width - rowButtonsWidth(c) >= math.max(148, textWidth(c.RiskMeasure, c.Window.DisplayScale) + 54)
     else
         c.InlineRisk = false
     end
@@ -1816,10 +1849,12 @@ local function measureRows(group, width, animate)
             count += 1
         end
     end
-    return total + math.max(0, count - 1) * ROW_GAP
+    group.GapCount = math.max(0, count - 1)
+    return total + group.GapCount * ROW_GAP
 end
 
-local function placeRows(group, width, progress)
+local function placeRows(group, width, progress, gap)
+    gap = gap or ROW_GAP
     local y = 0
     for _, c in ipairs(group.Controls) do
         if c.FromReveal then
@@ -1834,9 +1869,9 @@ local function placeRows(group, width, progress)
         c.Gui.ClipsDescendants = amount < 1
         size(c.Gui, 0, y + c.RowInset * amount, width, c.Height * amount)
         if c.Risky and not c.InlineRisk then size(c.Badge, 0, -20, 44, 16) end
-        y += (c.RowInset + c.Height + ROW_GAP) * amount
+        y += (c.RowInset + c.Height + gap) * amount
     end
-    return math.max(0, y - ROW_GAP)
+    return math.max(0, y - gap)
 end
 
 function Container:NaturalHeight()
@@ -1872,11 +1907,15 @@ local function planColumn(tab, col, holder, width, space, animate, stacked)
         -- Keep a trailing collapsed header beside the previous group.
         if g == groups[#groups] and not g.Collapsed then goal += math.max(0, spare - extra) end
         g.GoalHeight, g.GoalOpen = goal, g.Collapsed and 0 or 1
+        -- Recover a few pixels from the gaps before making the final row scroll.
+        local deficit = math.max(0, g:NaturalHeight() - goal)
+        g.GoalTighten = g.Collapsed and (g.Tighten or 0) or math.min(3, deficit / (g.GapCount + 2))
+        g.FromTighten = animate and g.Tighten or g.GoalTighten
         g.FromHeight = animate and g.Height or goal
         g.FromOpen = animate and g.Expansion or g.GoalOpen
-        if g.FromHeight ~= goal or g.FromOpen ~= g.GoalOpen or g.MovingRows then moving = true end
+        if g.FromHeight ~= goal or g.FromOpen ~= g.GoalOpen or g.FromTighten ~= g.GoalTighten or g.MovingRows then moving = true end
     end
-    return {Groups = groups, Holder = holder, Space = space, Moving = moving}
+    return {Groups = groups, Holder = holder, Space = space, Moving = moving, Scale = tab.Window.DisplayScale}
 end
 
 local function placeColumn(column, progress)
@@ -1892,13 +1931,14 @@ local function placeColumn(column, progress)
         g.Arrow.Rotation = -90 * (1 - open)
         g.View.Visible = open > 0
         g.View.Interactable = not g.Collapsed and open > 0.5
-        local rows = placeRows(g, g.Width - 28, progress)
+        g.Tighten = g.FromTighten + (g.GoalTighten - g.FromTighten) * progress
+        local rows = placeRows(g, g.Width - 28, progress, ROW_GAP - g.Tighten)
         if not g.Collapsed then
-            g.MaxScroll = math.max(0, rows + 62 - h)
+            g.MaxScroll = math.max(0, rows + 62 - 2 * g.Tighten - h)
             g.Scroll = clamp(g.Scroll, 0, g.MaxScroll)
             g.ScrollTarget = clamp(g.ScrollTarget, 0, g.MaxScroll)
         end
-        size(g.Content, 14, 12 - g.Scroll, g.Width - 28, rows)
+        size(g.Content, 14, 12 - g.Tighten - g.Scroll, g.Width - 28, rows)
         y += h + GROUP_GAP
     end
     local holder = column.Holder
@@ -1907,7 +1947,8 @@ local function placeColumn(column, progress)
     holder.CanvasSize = U(0, column.Space + overflow)
     holder.ScrollingEnabled = scrollable
     holder.ScrollBarThickness = scrollable and 3 or 0
-    if holder.CanvasPosition.Y > overflow then holder.CanvasPosition = V(0, overflow) end
+    local maxY = overflow * column.Scale
+    if holder.CanvasPosition.Y > maxY then holder.CanvasPosition = V(0, maxY) end
 end
 
 function Container:_stepLayout(dt, finish)
@@ -1937,9 +1978,8 @@ function Container:_stepExtras(dt)
     self.ScrollView.CanvasSize = U(0, full)
     self.ScrollView.ScrollingEnabled = full > popup.Height
     self.ScrollView.ScrollBarImageColor3 = self.Window.Theme.muted
-    if self.ScrollView.CanvasPosition.Y > full - popup.Height then
-        self.ScrollView.CanvasPosition = V(0, full - popup.Height)
-    end
+    local maxY = (full - popup.Height) * self.Window.DisplayScale
+    if self.ScrollView.CanvasPosition.Y > maxY then self.ScrollView.CanvasPosition = V(0, maxY) end
 end
 
 function Container:Layout(animate)
@@ -1974,7 +2014,7 @@ function Window:_revealTab()
     local tab = self.Tabs[self.ActiveTab]
     if not tab or not tab.MarkX then return end
     local strip, width = self.TabStrip, self.TabViewWidth
-    local x = strip.CanvasPosition.X
+    local x = strip.CanvasPosition.X / self.DisplayScale
     local left = tab.TabX
     local right = left + tab.TabWidth
     x = clamp(x, math.max(0, right - width), left)
@@ -1987,7 +2027,7 @@ function Window:_revealTab()
         end
         x = round((left + right - width) / 2)
     end
-    strip.CanvasPosition = V(clamp(x, 0, math.max(0, strip.CanvasSize.X.Offset - width)), 0)
+    strip.CanvasPosition = V(clamp(x, 0, math.max(0, strip.CanvasSize.X.Offset - width)) * self.DisplayScale, 0)
 end
 
 function Window:_layoutTabs()
@@ -1999,7 +2039,7 @@ function Window:_layoutTabs()
     local available = math.floor(self.Width) - start - 16
     local span = 0
     for _, t in ipairs(self.Tabs) do
-        local n = t.Measure.TextBounds.X
+        local n = textWidth(t.Measure, self.DisplayScale)
         if n < 1 then n = #t.Name * 10 end
         t.TextWidth = n
         t.TabWidth = math.min(math.max(46, math.ceil(n) + 28), available)
@@ -2015,7 +2055,7 @@ function Window:_layoutTabs()
     self.TabStrip.ScrollingEnabled = overflow and not single
     size(self.TabStrip, start + pad, 0, viewWidth, 48)
     size(self.DragHit, 0, 0, overflow and start or self.Width - 16 - span, 48)
-    self.Pill.Visible, self.PillShadow.Visible = #self.Tabs > 0, #self.Tabs > 0
+    self.Pill.Visible = #self.Tabs > 0
     for i, arrow in ipairs(self.TabArrows) do
         arrow.Hit.Visible, arrow.Icon.Visible = overflow, overflow
         local ax = i == 1 and start or self.Width - 40
@@ -2040,11 +2080,11 @@ function Window:_layoutTabs()
         local natural = math.min(t.TabWidth, viewWidth)
         t.TabX, t.TabWidth = x, single and viewWidth or natural
         size(t.Hit, x, 0, t.TabWidth, 48)
-        size(t.Label, x + 8, 0, t.TabWidth - 16, 46)
+        size(t.Label, x + 8, 0, t.TabWidth - 16, 48)
         t.Ink.Size = t.Label.Size
         t.MarkX = x + (t.TabWidth - natural) * 0.5 + 2
         t.MarkWidth = natural - 4
-        size(t.HoverFill, t.MarkX, 7, t.MarkWidth, 32)
+        size(t.HoverFill, t.MarkX, 8, t.MarkWidth, 32)
         x += t.TabWidth + 2
     end
     self.TabStrip.CanvasSize = U(math.max(viewWidth, x - 2 + tail), 0)
@@ -2061,7 +2101,7 @@ function Window:Layout()
     self.Scale.Scale, self.PopupScale.Scale, self.HudScale.Scale, self.ToastScale.Scale = scale, scale, scale, scale
     size(self.Panel, 0, 0, self.Width, self.Height)
     size(self.Header, 0, 0, self.Width, 48)
-    size(self.HeaderDivider, 0, 47, self.Width, 1)
+    size(self.HeaderDivider, 0, 46.5, self.Width, 2)
     size(self.Footer, 0, self.Height - 42, self.Width, 42)
     size(self.PageLayer, 0, 0, self.Width, self.Height)
     if not self.UserMoved then
@@ -2124,7 +2164,7 @@ local function createcontrol(parent, kind, label, options)
         c.Height = 8
     end
     c.Gui = transparent(parent.Content, "Control_" .. kind, 0, 0, (parent.Width or 278) - 28, c.Height)
-    c.LabelGui = text(c.Gui, "Label", label, 0, 0, 200, c.Height, 20)
+    c.LabelGui = text(c.Gui, "Label", label, 0, 0, 200, c.Height, ROW_SIZE)
     c.Hit = button(w, c.Gui, "Interact", 0, 0, 0, 0, function()
         if c.Disabled then return end
         if kind == "Toggle" or kind == "ColorToggle" then
@@ -2162,7 +2202,6 @@ local function checkbox(c)
     c.BoxGlow.ImageColor3 = c.Window.Theme.accent
     c.Box = frame(c.Gui, "Box", 0, 3.5, 23, 23, c.Window.Theme.panel, 5)
     c.Box.ZIndex = 2
-    c.BoxEdge = outline(c.Box)
     c.BoxGradient = gradient(c.Box, light(c.Window.Theme.panel, 0.07), c.Window.Theme.panel)
     c.BoxShine = frame(c.Box, "BoxGloss", 2.76, 2.76, 17.48, 9.66, light(c.Window.Theme.panel, 0.55), 4)
     c.BoxShine.BackgroundTransparency = 0.84
@@ -2170,8 +2209,6 @@ local function checkbox(c)
     c.FillGradient = gradient(c.Fill, light(c.Window.Theme.accent, 0.07), c.Window.Theme.accent)
     c.Shine = frame(c.Fill, "Gloss", 2.76, 2.76, 17.48, 9.66, light(c.Window.Theme.accent, 0.55), 4)
     c.Shine.BackgroundTransparency = 0.58
-    c.Check = image(c.Fill, "Check", 3, 3, 17, 17)
-    c.Check.ZIndex, c.Check.Visible = 3, c.Value
     c.Knob = c.Value and 1 or 0
 end
 
@@ -2195,12 +2232,12 @@ function Container:ColorToggle(label, enabled, color, callbackfn)
     c.SwatchGlow = glow(c.Gui, 5, 4)
     c.SwatchGlow.ZIndex = 1
     c.SwatchGlow.ImageColor3 = c.Color
-    c.Swatch = frame(c.Gui, "Swatch", 0, 3.5, 29.9, 23, c.Color, 5)
+    c.Swatch = frame(c.Gui, "Swatch", 0, 3.5, SWATCH_WIDTH, BOX_SIZE, c.Color, 5)
     c.Swatch.ZIndex = 2
     c.SwatchGradient = gradient(c.Swatch, light(c.Color, 0.07), c.Color)
     c.SwatchShine = frame(c.Swatch, "Gloss", 3.6, 2.76, 22.7, 9.66, light(c.Color, 0.55), 4)
     c.SwatchShine.BackgroundTransparency = 0.62
-    c.SwatchHit = button(c.Window, c.Gui, "PickColor", 0, 3.5, 29.9, 23, function()
+    c.SwatchHit = button(c.Window, c.Gui, "PickColor", 0, 0, SWATCH_WIDTH + 4, 30, function()
         if not c.Disabled then c:_colorpopup() end
     end)
     c.SwatchHit.ZIndex = 3
@@ -2223,9 +2260,11 @@ function Container:Slider(label, value, min, max, callbackfn)
     o.Value = sliderValue(o.Value or o.Min, o.Min, o.Max, o.Step)
     local c = createcontrol(self, "Slider", label, o)
     c.Shown = o.Value
+    c.LabelGui.Text = label .. " / "
+    c.LabelMeasure = textMeasure(c.Gui, "LabelMeasure", c.LabelGui.Text, ROW_SIZE)
     c.Editor = instance("TextBox", {
         Name = "Value", Text = sliderText(c.Value), ClearTextOnFocus = false,
-        TextXAlignment = Enum.TextXAlignment.Right, TextSize = 16 * FONT_SCALE, FontFace = fonts()[600],
+        TextXAlignment = Enum.TextXAlignment.Left, TextSize = ROW_SIZE * FONT_SCALE, FontFace = fonts()[400],
         TextColor3 = c.Window.Theme.text, BackgroundTransparency = 1, BorderSizePixel = 0,
         Size = U(80, 24), ZIndex = 4,
     }, c.Gui)
@@ -2233,7 +2272,7 @@ function Container:Slider(label, value, min, max, callbackfn)
     c.Editor.TextTruncate = Enum.TextTruncate.AtEnd
     radius(c.Editor, 3)
     c.EditorEdge = outline(c.Editor)
-    instance("UIPadding", {PaddingRight = UDim.new(0, 6)}, c.Editor)
+    instance("UIPadding", {PaddingLeft = UDim.new(0, 4), PaddingRight = UDim.new(0, 4)}, c.Editor)
     c.Editor.MouseEnter:Connect(function() c.OverValue = true end)
     c.Editor.MouseLeave:Connect(function() c.OverValue = false end)
     c.Editor.Focused:Connect(function()
@@ -2259,14 +2298,11 @@ function Container:Slider(label, value, min, max, callbackfn)
     c.FillGlow = glow(c.Gui, 4, 5)
     c.FillGlow.ZIndex = 1
     c.FillGlow.ImageColor3 = c.Window.Theme.accent
-    c.Track = frame(c.Gui, "Track", 0, SLIDER_TRACK_Y, c.Width or 250, 6, c.Window.Theme.separator, 4)
+    c.Track = frame(c.Gui, "Track", 0, SLIDER_TRACK_Y, c.Width or 250, SLIDER_TRACK_H, c.Window.Theme.separator, 4)
     c.Track.ZIndex = 2
     c.Hit.ZIndex = 4
-    c.Fill = frame(c.Track, "Fill", 0, 0, 1, 8, c.Window.Theme.accent, 4)
+    c.Fill = frame(c.Track, "Fill", 0, 0, 1, SLIDER_TRACK_H, c.Window.Theme.accent, 4)
     c.FillGradient = gradient(c.Fill, c.Window.Theme.accent:Lerp(c.Window.Theme.group, 0.4), c.Window.Theme.accent, false)
-    c.Thumb = frame(c.Track, "Handle", 0, -3, 12, 12, c.Window.Theme.trackAccent, 9)
-    c.Thumb.ZIndex = 2
-    c.ThumbCenter = frame(c.Thumb, "Center", 3, 3, 6, 6, c.Window.Theme.group, 5)
     c.Hit.InputBegan:Connect(function(i)
         if not c.Disabled and c.Window:_beginDrag(i, c.Hit, {Kind = "Slider", Control = c}) then
             c:_frompointer(inputPosition(i))
@@ -2296,11 +2332,11 @@ function Container:Dropdown(label, options, value, callbackfn)
     c.Field.ClipsDescendants = true
     c.Hit.ZIndex = 3
     c.FieldEdge = outline(c.Field)
-    c.FieldText = text(c.Field, "Selected", "", 10, 0, 100, 28, 20)
+    c.FieldText = text(c.Field, "Selected", "", 10, 0, 100, 28, ROW_SIZE)
     c.FieldText.TextTruncate = Enum.TextTruncate.AtEnd
     if not c.FullField then
-        c.LabelMeasure = textMeasure(c.Gui, "LabelMeasure", label, 20)
-        c.FieldMeasure = textMeasure(c.Gui, "FieldMeasure", "", 20)
+        c.LabelMeasure = textMeasure(c.Gui, "LabelMeasure", label, ROW_SIZE)
+        c.FieldMeasure = textMeasure(c.Gui, "FieldMeasure", "", ROW_SIZE)
     end
     c.Chevron = image(c.Field, "ChevronDown", 108, 6, 16, 16)
     return c
@@ -2311,19 +2347,18 @@ function Container:TextField(label, placeholder, value, callbackfn)
     o.Value = tostring(o.Value or "")
     local c = createcontrol(self, "TextField", label, o)
     c.FullField = o.FullField == true
-    if not c.FullField then c.LabelMeasure = textMeasure(c.Gui, "LabelMeasure", label, 20) end
-    c.FieldGlow = glow(c.Gui, 3, 5)
-    c.FieldGlow.ZIndex = 1
-    c.FieldGlow.ImageColor3 = c.Window.Theme.accent
-    c.FieldGlow.ImageTransparency = 1
+    if not c.FullField then c.LabelMeasure = textMeasure(c.Gui, "LabelMeasure", label, ROW_SIZE) end
     c.Field = frame(c.Gui, "Field", 0, 2, 130, 28, c.Window.Theme.panel, 3)
     c.Field.ZIndex = 2
     c.Field.ClipsDescendants = true
     c.FieldEdge = outline(c.Field)
+    c.FieldGlow = glow(c.Gui, 3, 5)
+    c.FieldGlow.ZIndex = 1
+    c.FieldGlow.ImageTransparency = 1
     c.Input = instance("TextBox", {
         Name = "Input", Text = c.Value, PlaceholderText = o.Placeholder or "",
         ClearTextOnFocus = false, MultiLine = o.MultiLine == true, TextEditable = true,
-        FontFace = fonts()[400], TextSize = 20 * FONT_SCALE,
+        FontFace = fonts()[400], TextSize = ROW_SIZE * FONT_SCALE,
         TextColor3 = c.Window.Theme.text, PlaceholderColor3 = c.Window.Theme.muted,
         BackgroundTransparency = 1, Size = UDim2.new(1, -20, 1, 0), Position = U(10, 0),
         TextXAlignment = Enum.TextXAlignment.Left, TextYAlignment = Enum.TextYAlignment.Center,
@@ -2387,19 +2422,18 @@ function Container:ButtonRow(labels, handler)
         local flash = frame(b, "Flash", 0, 0, 100, 30, Color3.new(1, 1, 1), 3)
         flash.BackgroundTransparency = 1
         flash.ZIndex = 2
-        local tx = text(b, "Text", label, 0, 0, 100, 30, 20, 600)
+        local tx = text(b, "Text", label, 0, 0, 100, 30, ACTION_SIZE, 600)
         tx.TextXAlignment = Enum.TextXAlignment.Center
         tx.TextTruncate = Enum.TextTruncate.AtEnd
         tx.ZIndex = 3
-        local gr = gradient(b, c.Window.Theme.accent, c.Window.Theme.accent)
-        gr.Enabled = c.Primary and i == 1
+        local gr = i == 1 and c.Primary and gradient(b, c.Window.Theme.actionBase, c.Window.Theme.actionBase) or nil
         local hit = button(c.Window, b, "Press", 0, 0, 100, 30, function() return c:Press(i) end)
         hit.ZIndex = 4
         hit.MouseEnter:Connect(function() c.ButtonHover[i] = 1 end)
         hit.MouseLeave:Connect(function() c.ButtonHover[i] = 0; c.ButtonDown[i] = false end)
         hit.MouseButton1Down:Connect(function() c.ButtonDown[i] = true end)
         hit.MouseButton1Up:Connect(function() c.ButtonDown[i] = false end)
-        c.Buttons[i] = {Gui = b, Flash = flash, Text = tx, Gradient = gr, Glow = gl, Hit = hit}
+        c.Buttons[i] = {Gui = b, Flash = flash, Text = tx, Gradient = gr, Edge = outline(b), Glow = gl, Hit = hit}
         c.Flash[i] = 0
     end
     return c
@@ -2516,7 +2550,9 @@ end
 
 function Popup:_fitOptions(anchorY)
     local width, height, top, bottom = optionSize(self.Window, self.Anchor, #self.Rows, self.Search, self.All, anchorY)
-    if self.Width == width and self.Height == height and not self.RevealOption then return end
+    local scale = self.Window.DisplayScale
+    if self.Width == width and self.Height == height and self.OptionScale == scale and not self.RevealOption then return end
+    self.OptionScale = scale
     local resized = width ~= self.Width
     self.Width, self.Height = width, height
     if self.Search then size(self.Search, 8, 8, width - 16, 28) end
@@ -2529,7 +2565,7 @@ function Popup:_fitOptions(anchorY)
     if self.IsThemeList and self.Search.Text == "" then
         local shown = (height - top - bottom - 8) / 26
         local start = clamp(self.Window.ThemeIndex - 1 - math.floor(shown / 2), 0, math.max(0, self.Matches - shown))
-        self.OptionScroll.CanvasPosition = V(0, start * 26)
+        self.OptionScroll.CanvasPosition = V(0, start * 26 * scale)
         self.RevealOption = nil
     end
     if not resized then return end
@@ -2596,7 +2632,7 @@ function Control:_dropdown()
         for i, opt in ipairs(self.Options) do
             local row = frame(scroll, "Option_" .. i, 4, 4, width - 8, 26, popcolor(w.Theme), 3)
             row.BackgroundTransparency = 1
-            local label = text(row, "Text", self.OptionLabels[opt], 8, 0, width - 42, 26, 18)
+            local label = text(row, "Text", self.OptionLabels[opt], 8, 0, width - 42, 26, ROW_SIZE)
             label.TextTruncate = Enum.TextTruncate.AtEnd
             local check = image(row, "Check", width - 30, 6, 14, 14)
             check.Visible = false
@@ -2678,7 +2714,7 @@ function Control:_update(dt)
     local kind = self.Kind
     self.Hover = approach(self.Hover, self.Disabled and 0 or self.HoverTarget or 0, 14, dt)
     self.Dim = approach(self.Dim or 0, self.Disabled and 1 or 0, 14, dt)
-    self.LabelGui.TextColor3 = t.text
+    self.LabelGui.TextColor3 = t.rowText
     self.LabelGui.TextTransparency = self.Dim * 0.5
     self.LabelGui.TextTruncate = Enum.TextTruncate.AtEnd
     size(self.LabelGui, 0, 0, width, self.Height)
@@ -2705,39 +2741,31 @@ function Control:_update(dt)
         if not self.Risky or not self.InlineRisk then
             size(self.LabelGui, 0, 0, width - rowButtonsWidth(self), 30)
         end
-        local shellSz = 23 * (1 - 0.12 * self.PressAmount)
-        local bx = width - 23 + (23 - shellSz) * 0.5
-        local by = 3.5 + (23 - shellSz) * 0.5
+        local shellSz = BOX_SIZE * (1 - 0.12 * self.PressAmount)
+        local bx = width - (BOX_SIZE + shellSz) * 0.5
+        local by = (self.Height - shellSz) * 0.5
         size(self.Box, bx, by, shellSz, shellSz)
-        self.BoxEdge.Color = t.muted:Lerp(t.accentText, self.Hover)
-        self.BoxEdge.Transparency = 1 - (0.36 + self.Hover * 0.55) * (1 - k) * (1 - self.Dim * 0.5)
         local off = fieldcolor(t, self.Hover)
         self.Box.BackgroundColor3 = Color3.new(1, 1, 1)
-        self.BoxGradient.Color = self.Hover == 0 and t.boxGradient or ColorSequence.new(light(off, 0.07), off)
+        self.BoxGradient.Color = ColorSequence.new(light(off, 0.07), off)
         local boxInset = math.max(1.5, shellSz * 0.12)
         size(self.BoxShine, boxInset, boxInset, math.max(0, shellSz - boxInset * 2), shellSz * 0.42)
-        self.BoxShine.BackgroundColor3 = light(off, 0.36)
+        self.BoxShine.BackgroundColor3 = light(off, 0.55)
         size(self.BoxGlow, bx - 14, by - 14, shellSz + 28, shellSz + 28)
         self.BoxGlow.ImageColor3 = t.accent
         self.BoxGlow.ImageTransparency = 1 - 0.34 * k
         local sz = shellSz * k
         size(self.Fill, (shellSz - sz) * 0.5, (shellSz - sz) * 0.5, sz, sz)
         self.Fill.BackgroundColor3 = Color3.new(1, 1, 1)
-        self.Fill.BackgroundTransparency = 1 - k
-        self.FillGradient.Color = t.toggleGradient
+        self.Fill.BackgroundTransparency = 1 - k * (1 - self.Dim * 0.42)
+        self.FillGradient.Color = ColorSequence.new(light(t.accent, 0.07), t.accent)
         local inset = math.max(1.5, sz * 0.12)
         size(self.Shine, inset, inset, math.max(0, sz - inset * 2), sz * 0.42)
         self.Shine.BackgroundColor3 = light(t.accent, 0.55)
-        self.Shine.BackgroundTransparency = 1 - 0.12 * k
-        local check = ease((k - 0.32) / 0.68)
-        self.Check.Visible = check > 0
-        self.Check.ImageColor3 = t.on_accent
-        self.Check.ImageTransparency = 1 - check * (1 - 0.25 * self.Dim)
-        local side = round(shellSz * 0.78 * check)
-        size(self.Check, (sz - side) * 0.5, (sz - side) * 0.5, side, side)
+        self.Shine.BackgroundTransparency = 1 - 0.42 * k
         if self.Dots then
             self.DotsHover = approach(self.DotsHover or 0, self.DotsHoverTarget or 0, 14, dt)
-            local dotsX = (kind == "ColorToggle" and (width - 23 - 6 - 29.9) or (width - 23)) - 8 - 15.6
+            local dotsX = width - rowButtonsWidth(self) + 9
             size(self.DotsHolder, dotsX, 0, 16, 30)
             size(self.DotsHit, dotsX - 4, 0, 24, 30)
             local dotCol = t.muted:Lerp(t.text, math.max(self.DotsHover, self.ExtrasPopup and self.ExtrasPopup.Shown or 0))
@@ -2745,17 +2773,14 @@ function Control:_update(dt)
         end
         if kind == "ColorToggle" then
             self.SwatchHover = approach(self.SwatchHover or 0, (self.SwatchHoverTarget == 1 or (self.Popup and self.Popup.Open)) and 1 or 0, 14, dt)
-            local sx = width - 23 - 6 - 29.9
-            size(self.Swatch, sx, 3.5, 29.9, 23)
-            size(self.SwatchHit, sx, 3.5, 29.9, 23)
+            local sx = width - BOX_SIZE - 8 - SWATCH_WIDTH
+            size(self.Swatch, sx, (self.Height - BOX_SIZE) * 0.5, SWATCH_WIDTH, BOX_SIZE)
+            size(self.SwatchHit, sx - 2, 0, SWATCH_WIDTH + 4, self.Height)
             local sc = light(self.Color, 0.1 * self.SwatchHover)
             self.Swatch.BackgroundColor3 = Color3.new(1, 1, 1)
-            if self.SwatchColor ~= sc then
-                self.SwatchColor = sc
-                self.SwatchGradient.Color = ColorSequence.new(light(sc, 0.07), sc)
-            end
+            self.SwatchGradient.Color = ColorSequence.new(light(sc, 0.07), sc)
             self.SwatchShine.BackgroundColor3 = light(sc, 0.55)
-            size(self.SwatchGlow, sx - 8, 3.5 - 6, 29.9 + 16, 23 + 16)
+            size(self.SwatchGlow, sx - 8, (self.Height - BOX_SIZE) * 0.5 - 6, SWATCH_WIDTH + 16, BOX_SIZE + 16)
             self.SwatchGlow.ImageColor3 = self.Color
             self.SwatchGlow.ImageTransparency = 1 - (0.25 + 0.2 * self.SwatchHover)
             if self.Popup and (self.Popup.Open or self.Popup.Shown > 0.005) then
@@ -2775,39 +2800,34 @@ function Control:_update(dt)
         local overValue = self.Editing or (self.OverValue and not self.Disabled)
         self.ValueHover = approach(self.ValueHover or 0, overValue and 1 or 0, 14, dt)
         self.Shown = dragging and self.Value or approach(self.Shown, self.Value, 12, dt)
-        size(self.Hit, 0, SLIDER_TRACK_Y - 5, width, 16)
+        local center = SLIDER_TRACK_Y + SLIDER_TRACK_H * 0.5
+        size(self.Hit, 0, center - 8, width, 16)
         if not self.Editing then self.ValueGui.Text = sliderText(self.Value) end
-        local valueWidth = math.min(width * 0.58, math.max(self.Editing and 84 or 42, self.Editor.TextBounds.X + 12))
-        size(self.LabelGui, 0, 0, width - valueWidth - 8, 26)
-        size(self.ValueGui, width - valueWidth, 1, valueWidth, 24)
-        self.ValueGui.TextColor3 = t.accentText:Lerp(t.panelAccent, self.ValueHover)
+        local valueWidth = math.min(width * 0.58, math.max(self.Editing and 84 or 42, textWidth(self.Editor, w.DisplayScale) + 12))
+        local labelWidth = math.min(width - valueWidth - 8, textWidth(self.LabelMeasure, w.DisplayScale))
+        size(self.LabelGui, 0, 0, labelWidth, 26)
+        size(self.ValueGui, labelWidth + 2, 0, valueWidth, 26)
+        self.ValueGui.TextColor3 = t.text:Lerp(t.accentText, self.Active)
         self.ValueGui.TextTransparency = self.Dim * 0.5
         self.ValueGui.BackgroundColor3 = t.panel
         self.ValueGui.BackgroundTransparency = 1 - self.ValueHover * 0.85
         self.EditorEdge.Color = t.panelAccent
         self.EditorEdge.Transparency = 1 - math.max(self.ValueHover * 0.45, self.Editing and self.Active or 0)
-        size(self.Track, 0, SLIDER_TRACK_Y, width, 6)
-        self.Track.BackgroundColor3 = t.separator:Lerp(shift(t, t.separator, 0.06), self.Hover)
+        size(self.Track, 0, SLIDER_TRACK_Y, width, SLIDER_TRACK_H)
+        self.Track.BackgroundColor3 = t.separator
         local frac = clamp((self.Shown - self.Min) / (self.Max - self.Min), 0, 1)
         local fw = width * frac
-        size(self.Fill, 0, 0, fw, 6)
+        size(self.Fill, 0, 0, fw, SLIDER_TRACK_H)
         self.Fill.Visible = frac > 0.002
         self.Fill.BackgroundColor3 = Color3.new(1, 1, 1)
         self.FillGradient.Color = t.sliderGradient
         self.FillGlow.Visible = frac > 0.002
-        size(self.FillGlow, -10, SLIDER_TRACK_Y - 9, fw + 20, 6 + 20)
+        size(self.FillGlow, -10, SLIDER_TRACK_Y - 9, fw + 20, SLIDER_TRACK_H + 20)
         self.FillGlow.ImageColor3 = t.accent
-        self.FillGlow.ImageTransparency = 0.84 - 0.16 * math.max(self.Hover, self.Active)
-        local grip = math.max(self.Hover * 0.65, self.Active)
-        local r = round(5 + grip * 2)
-        self.Thumb.BackgroundColor3 = t.trackAccent
-        self.ThumbCenter.BackgroundColor3 = t.group
-        self.ThumbCenter.BackgroundTransparency = 0.22 * (1 - grip)
-        size(self.Thumb, clamp(round(fw), r, width - r) - r, 3 - r, r * 2, r * 2)
-        size(self.ThumbCenter, 3, 3, r * 2 - 6, r * 2 - 6)
+        self.FillGlow.ImageTransparency = 0.7 - 0.2 * self.Hover
     elseif kind == "Dropdown" or kind == "TextField" then
         local compact = not self.FullField and width < 240
-        local fieldSize = (compact and (width < 216 and 16 or 18) or 20) * FONT_SCALE
+        local fieldSize = (compact and (width < 216 and 16 or 18) or ROW_SIZE) * FONT_SCALE
         self.LabelGui.TextSize = fieldSize
         local summary
         if kind == "Dropdown" then
@@ -2824,13 +2844,13 @@ function Control:_update(dt)
         local fw = width
         if not self.FullField then
             self.LabelMeasure.TextSize = fieldSize
-            local desired = width * (compact and 0.70 or 0.52)
+            local desired = math.max(138, width * 0.52)
             if self.FieldMeasure then
                 self.FieldMeasure.TextSize = fieldSize
                 if self.FieldMeasure.Text ~= self.FieldText.Text then self.FieldMeasure.Text = self.FieldText.Text end
-                desired = math.max(desired, math.min(width * 0.75, self.FieldMeasure.TextBounds.X + 38))
+                desired = math.max(desired, math.min(width * 0.75, textWidth(self.FieldMeasure, w.DisplayScale) + 38))
             end
-            fw = clamp(math.min(desired, width - self.LabelMeasure.TextBounds.X - 12), 96, math.max(96, width - 8))
+            fw = clamp(math.min(desired, width - textWidth(self.LabelMeasure, w.DisplayScale) - 12), 96, math.max(96, width - 8))
         end
         size(self.Field, width - fw, (32 - 28) * 0.5, fw, 28)
         self.LabelGui.Visible = not self.FullField
@@ -2884,7 +2904,7 @@ function Control:_update(dt)
                     table.clear(marks)
                     for _, key in ipairs(self.Value) do marks[key] = true end
                 end
-                local top = p.OptionScroll.CanvasPosition.Y
+                local top = p.OptionScroll.CanvasPosition.Y / w.DisplayScale
                 local first = math.max(1, math.floor(top / 26) - 1)
                 local last = math.min(p.Matches, math.ceil((top + p.OptionScroll.Size.Y.Offset) / 26) + 2)
                 for index = first, last do
@@ -2913,16 +2933,16 @@ function Control:_update(dt)
             self.Input.TextColor3 = t.fieldText
             self.Input.TextTransparency = self.Dim * 0.5
             self.Input.PlaceholderColor3 = t.fieldHint
-            size(self.FieldGlow, width - fw - 10, 2 - 10, fw + 20, 28 + 20)
+            size(self.FieldGlow, width - fw - 10, -8, fw + 20, 48)
             self.FieldGlow.ImageColor3 = t.accent
-            self.FieldGlow.ImageTransparency = 1 - self.FocusShown * 0.4
+            self.FieldGlow.ImageTransparency = 1 - 0.4 * self.FocusShown
         end
     elseif kind == "Keybind" then
         self.Pulse += dt
         self.WaitShown = approach(self.WaitShown, self.Waiting and 1 or 0, 14, dt)
         local conflict = self.ConflictUntil and os.clock() < self.ConflictUntil
         self.ChipText.Text = self.Waiting and "PRESS KEY" or conflict and "IN USE" or Holy.KeyName(self.Value)
-        local target = math.max(64, self.ChipText.TextBounds.X + 24)
+        local target = math.max(64, textWidth(self.ChipText, w.DisplayScale) + 24)
         self.ChipWidth = math.min(width, approach(self.ChipWidth, math.min(width, target), 18, dt))
         self.ChipText.TextTruncate = Enum.TextTruncate.AtEnd
         size(self.Field, width - self.ChipWidth, 3, self.ChipWidth, 26)
@@ -2932,13 +2952,13 @@ function Control:_update(dt)
         self.Field.BackgroundColor3 = fieldcolor(t, math.max(self.Hover, self.WaitShown))
         self.ConflictShown = approach(self.ConflictShown or 0, conflict and not self.Waiting and 1 or 0, 18, dt)
         self.FieldEdge.Color = t.muted:Lerp(t.panelAccent, self.WaitShown):Lerp(t.conflictText, self.ConflictShown)
-        self.FieldEdge.Transparency = 1 - math.max(0.18 + self.Hover * 0.32, self.WaitShown, self.ConflictShown)
+        self.FieldEdge.Transparency = 1 - math.max(self.WaitShown, self.ConflictShown)
         local chipInk = t.muted:Lerp(t.text, 0.35 + 0.65 * self.Hover):Lerp(t.panelAccent, self.WaitShown)
         self.ChipText.TextColor3 = chipInk:Lerp(t.conflictText, self.ConflictShown)
         self.ChipText.TextTransparency = self.Dim * 0.5
-        size(self.ChipGlow, width - self.ChipWidth - 12, 3 - 12, self.ChipWidth + 24, 26 + 24)
-        self.ChipGlow.ImageColor3 = t.accent:Lerp(warningInk(t.panel), self.ConflictShown)
-        self.ChipGlow.ImageTransparency = 1 - math.max(0.26 * self.ConflictShown, (0.375 + 0.125 * math.sin(self.Pulse * 5)) * self.WaitShown)
+        size(self.ChipGlow, width - self.ChipWidth - 12, -9, self.ChipWidth + 24, 50)
+        self.ChipGlow.ImageColor3 = t.accent
+        self.ChipGlow.ImageTransparency = 1 - (0.25 + 0.25 * (0.5 + 0.5 * math.sin(self.Pulse * 5))) * self.WaitShown
     elseif kind == "ButtonRow" then
         local bw = (width - 8 * (#self.Buttons - 1)) / math.max(1, #self.Buttons)
         for i, b in ipairs(self.Buttons) do
@@ -2953,23 +2973,10 @@ function Control:_update(dt)
             size(b.Text, 0, 0, bw - inset * 2, 30 - inset * 2)
             size(b.Hit, 0, 0, bw - inset * 2, 30 - inset * 2)
             self.Flash[i] = approach(self.Flash[i], 0, 5, dt)
+            b.Flash.BackgroundColor3 = t.text
             b.Flash.BackgroundTransparency = 1 - 0.16 * self.Flash[i]
-            b.Text.TextSize = math.clamp(math.floor((bw - 10) / 3.35), 13, 20) * FONT_SCALE
-            b.Gradient.Enabled = primary
-            if primary then
-                b.Gui.BackgroundColor3 = Color3.new(1, 1, 1)
-                b.Gradient.Color = hover == 0 and t.primaryGradient or primaryGradient(t, hover)
-                b.Text.TextColor3 = t.on_accent
-                if b.Glow then
-                    size(b.Glow, (i - 1) * (bw + 8) + inset - 14, 3 + inset - 11, bw - inset * 2 + 28, 30 - inset * 2 + 28)
-                    b.Glow.ImageColor3 = t.accent
-                    b.Glow.ImageTransparency = 1 - (0.3 + 0.2 * hover)
-                end
-            else
-                b.Gui.BackgroundColor3 = fieldcolor(t, hover)
-                b.Text.TextColor3 = t.muted:Lerp(t.text, 0.55 + 0.45 * hover)
-                if b.Glow then b.Glow.ImageTransparency = 1 end
-            end
+            b.Text.TextSize = math.clamp(math.floor((bw - 10) / 3.35), 13, ACTION_SIZE) * FONT_SCALE
+            styleAction(b, t, primary, hover, disabled)
             b.Dim = approach(b.Dim or 0, disabled and 1 or 0, 14, dt)
             if primary then
                 b.Text.TextTransparency = 0
@@ -3095,7 +3102,7 @@ function Window:_pushToast(kind, lead, emphasis, rest, life)
     local plain = lead .. emphasis .. rest
     local measure = text(self.ToastLayer, "Measure", plain, 0, 0, 1000, 42, 15)
     local logoW = math.min(64, 16 * self.LogoAspect)
-    local width = clamp(12 + logoW + 10 + measure.TextBounds.X + 18, 220, 520)
+    local width = clamp(12 + logoW + 10 + textWidth(measure, self.DisplayScale) + 18, 220, 520)
     measure:Destroy()
     local toast = {Age = 0, Life = finite(life) and math.max(0.22, life) or 4.2, Y = -28,
         Width = width, NaturalWidth = width, Kind = kind}
@@ -3190,7 +3197,7 @@ local function retargetRoll(cols, str, dir, animate)
     end
 end
 
-local function updateRoll(cols, x, y, lineH, digitW, textCol, accentCol, dt, useOpen)
+local function updateRoll(cols, x, y, lineH, digitW, textCol, accentCol, dt, useOpen, scale)
     for i = 1, #cols do
         local c = cols[i]
         c.T = approach(c.T, 1, 14, dt)
@@ -3202,7 +3209,7 @@ local function updateRoll(cols, x, y, lineH, digitW, textCol, accentCol, dt, use
             c.ToLbl.TextColor3 = isLetter and accentCol or textCol
             c.ToLbl.Visible = true
             c.FromLbl.Visible = false
-            local w = ch == " " and (digitW * 0.45) or math.max(4, c.ToLbl.TextBounds.X)
+            local w = ch == " " and (digitW * 0.45) or math.max(4, math.ceil(textWidth(c.ToLbl, scale)))
             size(c.Slot, x, y, w, lineH)
             size(c.ToLbl, 0, 0, w, lineH)
             c.Slot.Visible = true
@@ -3262,7 +3269,7 @@ local function hud(window, name, width, height, icon, x, y)
     }, h.Surface)
     if icon then
         h.Header = header(window, h.Surface, name, icon, width, 40, {
-            Small = true, Pad = 14, Centered = true, CenterOnText = false,
+            Small = true, Pad = 14, Centered = true,
             IconScale = 1.3, TextNudge = -2, Shift = -3,
         })
         h.Header.Rule.Visible = false
@@ -3292,8 +3299,7 @@ function Window:_huds()
     mark.Stats = transparent(mark.Surface, "Stats", 0, 0, 0, 32)
     mark.ClockRoll = makeRoll(mark.Stats, 11, {true, true, false, true, true, false, true, true, false, false, false})
     mark.FpsRoll = makeRoll(mark.Stats, 5, true)
-    mark.DigitMeasure = text(mark.Surface, "DigitMeasure", "0", 0, 0, 20, 20, 15)
-    mark.DigitMeasure.Visible = false
+    mark.DigitMeasure = textMeasure(mark.Surface, "DigitMeasure", "0", 15)
     mark.FpsTag = text(mark.Stats, "FPSUnit", "fps", 0, 0, 30, 32, 15)
     mark.Rules = {
         frame(mark.Stats, "Rule1", 0, 10, 1, 12, self.Theme.accent, 0.5),
@@ -3393,12 +3399,12 @@ function Window:_updatehuds(dt, elapsed)
     if self.Huds.spectators.Gui.Visible then self:_drawSpectators(dt) end
 end
 
-local function watermarkLabel(label, measure, value, color, x, available)
+local function watermarkLabel(label, measure, value, color, x, available, scale)
     label.Text, label.TextColor3 = value, color
     label.Visible = value ~= "" and available > 0
     if measure.Text ~= value then measure.Text = value end
     if not label.Visible then return 0 end
-    local natural = math.ceil(measure.TextBounds.X)
+    local natural = math.ceil(textWidth(measure, scale))
     if natural == 0 then natural = #value * 9 end
     local fits = natural <= available
     label.TextTruncate = fits and Enum.TextTruncate.None or Enum.TextTruncate.AtEnd
@@ -3416,25 +3422,25 @@ function Window:_drawWatermark(dt)
         return x + 15
     end
     local logoW = math.min(64, 16 * self.LogoAspect)
-    local digitW = math.max(8, mark.DigitMeasure.TextBounds.X)
+    local digitW = math.max(8, math.ceil(textWidth(mark.DigitMeasure, scale)))
     local lineH = 19
     local textY = (32 - lineH) * 0.5
     local logoH = logoW / self.LogoAspect
     size(mark.Logo, 8, (32 - logoH) / 2, logoW, logoH)
     mark.Logo.ImageColor3 = t.panelAccent
     local x = rule(mark.Rules[1], 0)
-    x = updateRoll(mark.ClockRoll, x, textY, lineH, digitW, t.text, t.panelAccent, dt, false)
+    x = updateRoll(mark.ClockRoll, x, textY, lineH, digitW, t.text, t.panelAccent, dt, false, scale)
     x = rule(mark.Rules[2], x)
-    x = updateRoll(mark.FpsRoll, x, textY, lineH, digitW, t.text, t.accent, dt, true)
+    x = updateRoll(mark.FpsRoll, x, textY, lineH, digitW, t.text, t.accent, dt, true, scale)
     x += 4
     mark.FpsTag.TextColor3 = t.panelAccent
-    local tagWidth = math.max(20, math.ceil(mark.FpsTag.TextBounds.X))
+    local tagWidth = math.max(20, math.ceil(textWidth(mark.FpsTag, scale)))
     size(mark.FpsTag, x, 0, tagWidth + 2, 32)
     local statsWidth = math.ceil(x + tagWidth) + 8
     local limit = math.floor(self.Viewport.X / scale) - statsWidth
     x = round(logoW) + 15
-    x += watermarkLabel(mark.Brand, mark.BrandMeasure, self.Brand, t.text, x, limit - x)
-    x += watermarkLabel(mark.Domain, mark.DomainMeasure, self.BrandAccent, t.panelAccent, x, limit - x)
+    x += watermarkLabel(mark.Brand, mark.BrandMeasure, self.Brand, t.text, x, limit - x, scale)
+    x += watermarkLabel(mark.Domain, mark.DomainMeasure, self.BrandAccent, t.panelAccent, x, limit - x, scale)
     size(mark.Stats, x, 0, statsWidth, 32)
     x += statsWidth
     if not self.WatermarkSized or x > mark.Width then
@@ -3467,7 +3473,7 @@ function Window:_drawHotkeys(dt)
         r.Key.TextColor3 = t.panelAccent
         r.Label.TextTransparency = 1 - slot.Shown
         r.Key.TextTransparency = 1 - slot.Shown
-        local keyWidth = clamp(r.Key.TextBounds.X + 2, 44, 94)
+        local keyWidth = clamp(textWidth(r.Key, self.DisplayScale) + 2, 44, 94)
         size(r.Label, 14, y - 40, 174 - keyWidth, 26)
         size(r.Key, 196 - keyWidth, y - 40, keyWidth, 26)
         y += slot.Shown * 26
@@ -3505,7 +3511,7 @@ function Window:_drawSpectators(dt)
         r.Time.Text = type(s) == "table" and tostring(s.Time or s.time or "") or ""
         r.Label.TextColor3 = t.text
         r.Time.TextColor3 = t.panelAccent
-        local timeWidth = r.Time.Text == "" and 0 or clamp(r.Time.TextBounds.X + 2, 30, 62)
+        local timeWidth = r.Time.Text == "" and 0 or clamp(textWidth(r.Time, self.DisplayScale) + 2, 30, 62)
         size(r.Label, 14, 6 + (i - 1) * 22, 140 - timeWidth, 22)
         size(r.Time, 162 - timeWidth, 6 + (i - 1) * 22, timeWidth, 22)
         r.Label.Visible = true
@@ -4172,13 +4178,7 @@ function Window:_stepDialog(dt)
     end
     for i, action in ipairs(d.Actions) do
         local hover = updateHover(action, not d.Closing, dt)
-        if i == 1 then
-            action.Gradient.Color = hover == 0 and t.primaryGradient or primaryGradient(t, hover)
-            action.Text.TextColor3 = t.on_accent
-        else
-            action.Gui.BackgroundColor3 = fieldcolor(t, hover)
-            action.Text.TextColor3 = t.muted:Lerp(t.text, 0.55 + 0.45 * hover)
-        end
+        styleAction(action, t, i == 1, hover, false)
     end
 end
 
@@ -4254,7 +4254,7 @@ function Window:Dialog(title, message, onAccept, withInput)
     for i, label in ipairs({options.Confirm or "Confirm", "Cancel"}) do
         local b = frame(box, label, 16 + (i - 1) * 183, y, 175, 32, i == 1 and self.Theme.accent or self.Theme.panel, 3)
         b.ZIndex = 502
-        local tx = text(b, "Label", label, 0, 0, 175, 32, 20, 600)
+        local tx = text(b, "Label", label, 0, 0, 175, 32, ACTION_SIZE, 600)
         tx.TextXAlignment = Enum.TextXAlignment.Center
         tx.TextColor3 = i == 1 and self.Theme.on_accent or self.Theme.text
         tx.ZIndex = 503
@@ -4277,10 +4277,10 @@ function Window:Dialog(title, message, onAccept, withInput)
         end)
         hit.ZIndex = 504
         local state = trackHover(hit)
-        state.Gui, state.Text = b, tx
+        state.Gui, state.Text, state.Edge = b, tx, outline(b)
         if i == 1 then
             b.BackgroundColor3 = Color3.new(1, 1, 1)
-            state.Gradient = gradient(b, light(self.Theme.accent, 0.16), self.Theme.accent)
+            state.Gradient = gradient(b, self.Theme.actionBase, self.Theme.actionBase)
         end
         d.Actions[i] = state
     end
@@ -4457,14 +4457,13 @@ function Window:_drawMenu(dt)
     self.Header.BackgroundColor3 = Color3.new(1, 1, 1)
     self.HeaderGradient.Color = t.panelGradient
     self.Footer.BackgroundColor3 = t.surface
-    self.HeaderDivider.BackgroundColor3 = Color3.new(1, 1, 1)
+    self.HeaderDivider.BackgroundColor3 = t.accent
     self.HeaderDividerGradient.Color = t.dividerGradient
-    self.HeaderDivider.BackgroundTransparency = 0.65
     if self.HeaderDividerGlow then self.HeaderDividerGlow.ImageColor3 = t.accent end
     self.Logo.ImageColor3 = t.accentText
 
     for _, tab in ipairs(self.Tabs) do
-        local tb = tab.Measure.TextBounds.X
+        local tb = textWidth(tab.Measure, self.DisplayScale)
         if tb > 0 and math.abs(tb - (tab.TextWidth or 0)) > 0.5 then
             self:_layoutTabs()
             break
@@ -4483,14 +4482,16 @@ function Window:_drawMenu(dt)
         self.PillRight = approach(self.PillRight, targetR, near and 24 or targetmid > mid and 26 or 8, dt)
         local pw = math.max(12, self.PillRight - self.PillLeft)
         local ph = clamp(32 * math.sqrt(selected.MarkWidth / pw), 16, 38)
-        local py = (46 - ph) * 0.5
+        local py = (48 - ph) * 0.5
         size(self.Pill, self.PillLeft, py, pw, ph)
         self.Pill.BackgroundColor3 = Color3.new(1, 1, 1)
-        self.PillGradient.Color = t.primaryGradient
-        self.PillEdge.Color, self.PillEdge.Transparency = t.tabAccent, t.tabEdgeFade
-        size(self.PillShadow, self.PillLeft - 14, py - 12, pw + 28, ph + 28)
+        self.PillGradient.Color = t.tabGradient
+        size(self.PillShadow, self.PillLeft - 16, py - 13, pw + 32, ph + 32)
         self.PillShadow.ImageColor3 = t.accent
-        self.PillShadow.ImageTransparency = 0.83 - 0.15 * math.min(1, math.abs(mid - targetmid) / selected.MarkWidth)
+        -- Bring the border back inside the label padding once both edges settle.
+        local remaining = math.max(math.abs(self.PillLeft - targetL), math.abs(self.PillRight - targetR))
+        self.PillEdge.Color = t.tabAccent
+        self.PillEdge.Transparency = 1 - (1 - t.tabEdgeFade) * clamp(1 - remaining / 10, 0, 1)
     end
 
     local mouse = UIS:GetMouseLocation()
@@ -4502,13 +4503,13 @@ function Window:_drawMenu(dt)
         arrow.Icon.ImageColor3 = t.muted:Lerp(t.tabAccent, arrow.Hover)
         arrow.Icon.ImageTransparency = (i == 1 and self.ActiveTab == 1 or i == 2 and self.ActiveTab == #self.Tabs) and 0.55 or 0
     end
-    local viewLeft = self.TabStrip.CanvasPosition.X
+    local viewLeft = self.TabStrip.CanvasPosition.X / self.DisplayScale
     local viewRight = viewLeft + self.TabViewWidth
     for _, tab in ipairs(self.Tabs) do
         local active = tab == selected
         -- During manual scrolling a very wide tab can occupy the entire viewport.
         local overlap = math.min(viewRight, tab.TabX + tab.TabWidth) - math.max(viewLeft, tab.TabX)
-        local visible = active or overlap >= tab.TabWidth - 0.5 or overlap >= self.TabViewWidth * 0.5
+        local visible = active or overlap >= tab.TabWidth - 0.5 / self.DisplayScale or overlap >= self.TabViewWidth * 0.5
         tab.Hit.Visible, tab.Label.Visible = visible, visible
         tab.Shown = approach(tab.Shown, active and 1 or 0, 9, dt)
         tab.Gui.GroupTransparency = 1 - ease(tab.Shown)
@@ -4520,7 +4521,7 @@ function Window:_drawMenu(dt)
         tab.Ink.Visible = visible and tab.TabX < self.PillRight and tab.TabX + tab.TabWidth > self.PillLeft
         if tab.Ink.Visible then
             tab.Ink.Position = tab.Label.Position - self.Pill.Position
-            tab.Ink.TextColor3 = t.on_accent
+            tab.Ink.TextColor3 = active and t.tabSelected or t.tabPassing
         end
     end
 
@@ -4531,20 +4532,23 @@ function Window:_drawMenu(dt)
             group.Gui.BackgroundColor3 = Color3.new(1, 1, 1)
             group.Gradient.Color = t.groupGradient
             group.Gui.Parent.ScrollBarImageColor3 = t.muted
-            group.Header:Update(t, group.Width, t.group, group.Risky and 64 or 8, group.Arrow.Visible and 32 or 8)
+            group.Header:Update(t, group.Width, t.group, (group.Arrow.Visible and 34 or 14) + (group.Risky and 52 or 0))
             local hovering = group.OverHeader and group.CollapseHit.Visible and self.Open
             group.HeaderHover = approach(group.HeaderHover, hovering and 1 or 0, 14, dt)
             group.Arrow.ImageColor3 = t.muted:Lerp(t.accent, group.HeaderHover)
             group.Header.Title.TextColor3 = group.Header.Title.TextColor3:Lerp(t.text, group.HeaderHover)
             group.Header.Rule.BackgroundTransparency = 1 - group.Expansion
-            if group.Risky then styleBadge(group.Badge, t) end
+            if group.Risky then
+                size(group.Badge, group.Width - (group.Arrow.Visible and 78 or 58), 10, 44, 16)
+                styleBadge(group.Badge, t)
+            end
             if group.Collapsed then
                 group.ThumbShown, group.Thumb.BackgroundTransparency = 0, 1
                 continue
             end
             local swiping = self.Drag and self.Drag.Group == group
             group.Scroll = swiping and group.ScrollTarget or approach(group.Scroll, group.ScrollTarget, 14, dt)
-            group.Content.Position = U(14, 12 - group.Scroll)
+            group.Content.Position = U(14, 12 - group.Tighten - group.Scroll)
             local over = swiping or (inside(group.Gui.Parent, mouse) and inside(group.Gui, mouse))
             group.ThumbShown = approach(group.ThumbShown, over and group.MaxScroll > 0.5 and group.Expansion == 1 and 1 or 0, 12, dt)
             group.Thumb.BackgroundColor3 = t.muted
@@ -4588,9 +4592,7 @@ function Window:_drawMenu(dt)
         if over then hoverIndex = i end
         b.Hover = approach(b.Hover, over and 1 or 0, 16, dt)
         local shown = self.FooterPopupIndex == i and self.FooterPopup and self.FooterPopup.Shown or 0
-        b.Icon.ImageColor3 = t.icon:Lerp(t.tabAccent, math.max(b.Hover, shown))
-        b.Highlight.BackgroundColor3 = t.tabAccent
-        b.Highlight.BackgroundTransparency = 1 - math.max(0.09 * b.Hover, 0.17 * shown)
+        b.Icon.ImageColor3 = t.icon:Lerp(t.accent, math.max(b.Hover, shown))
     end
     if hoverIndex then
         if self.TooltipIndex == hoverIndex then self.TooltipTimer += dt else self.TooltipIndex = hoverIndex; self.TooltipTimer = 0 end
@@ -4608,7 +4610,7 @@ function Window:_drawMenu(dt)
         self.TooltipText.Text = ({"Display", "Themes", "Settings"})[index]
         self.TooltipText.TextColor3 = t.tooltipText
         self.TooltipSurface.BackgroundColor3 = shift(t, popcolor(t), 0.05)
-        local tw = self.TooltipText.TextBounds.X
+        local tw = textWidth(self.TooltipText, self.DisplayScale)
         local width = tw + 18
         local ap, az = guiPosition(self.FooterButtons[index].Icon), self.FooterButtons[index].Icon.AbsoluteSize
         local scale = self.DisplayScale
@@ -4877,7 +4879,7 @@ function Holy.new(options)
     w.HeaderGradient = gradient(w.Header, light(w.Theme.surface, 0.03), w.Theme.surface)
     w.TabStrip = instance("ScrollingFrame", {
         Name = "Tabs", BackgroundTransparency = 1, BorderSizePixel = 0, CanvasSize = U(0, 0),
-        ScrollingDirection = Enum.ScrollingDirection.X, ScrollBarThickness = 0,
+        ScrollingDirection = Enum.ScrollingDirection.X, ScrollBarThickness = 0, ScrollBarImageTransparency = 1,
         ElasticBehavior = Enum.ElasticBehavior.Never, ScrollingEnabled = false, ZIndex = 3,
     }, w.Header)
     w.TabArrows = {}
@@ -4890,15 +4892,15 @@ function Holy.new(options)
         hit.ZIndex = 5
         w.TabArrows[i] = {Hit = hit, Icon = icon, Hover = 0}
     end
-    w.Pill = frame(w.TabStrip, "ActiveTab", 0, 7, 70, 32, w.Theme.accent, 6)
-    w.Pill.ZIndex = 2
-    w.Pill.ClipsDescendants = true
-    w.PillEdge = outline(w.Pill)
-    w.PillGradient = gradient(w.Pill, light(w.Theme.accent, 0.16), w.Theme.accent)
     w.PillShadow = glow(w.TabStrip, 3, 8)
     w.PillShadow.ZIndex = 1
     w.PillShadow.ImageColor3 = w.Theme.accent
-    w.PillShadow.ImageTransparency = 0.82
+    w.PillShadow.ImageTransparency = 0.6
+    w.Pill = frame(w.TabStrip, "ActiveTab", 0, 8, 70, 32, w.Theme.accent, 3)
+    w.Pill.ZIndex = 2
+    w.Pill.ClipsDescendants = true
+    w.PillEdge = outline(w.Pill)
+    w.PillGradient = gradient(w.Pill, w.Theme.surface, w.Theme.surface)
     w.Logo = image(w.Header, "Logo", 16, 9, 30 * w.LogoAspect, 30, w.LogoAsset)
     w.Logo.ZIndex = 3
     w.HeaderDivider, w.HeaderDividerGradient, w.HeaderDividerGlow = divider(w.Header, 0, 46.5, 600, w.Theme.accent)
@@ -4913,9 +4915,7 @@ function Holy.new(options)
     w.Footer.Active = true
     w.Footer.ZIndex = 2
     for i, icon in ipairs({"Monitor", "Brush", "Settings"}) do
-        local b = {Hover = 0, Highlight = frame(w.Footer, "Highlight", 11 + (i - 1) * 38, 5, 32, 32, w.Theme.tabAccent, 6)}
-        b.Highlight.BackgroundTransparency = 1
-        b.Icon = image(w.Footer, icon, 16 + (i - 1) * 38, 10 + (i == 1 and 2 or 1), 22, 22)
+        local b = {Hover = 0, Icon = image(w.Footer, icon, 16 + (i - 1) * 38, 10 + (i == 1 and 2 or 1), 22, 22)}
         b.Hit = button(w, w.Footer, "Open_" .. icon, 12 + (i - 1) * 38, 0, 30, 42, function() w:_footerpopup(i) end)
         w.FooterButtons[#w.FooterButtons + 1] = b
     end
